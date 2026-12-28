@@ -1,0 +1,16 @@
+{
+  "name": "OBS Step Brothers Ultimate Builders Guide",
+  "short_name": "OBS Builders",
+  "description": "Learn, fix and build your 1988-98 Chevy or GMC OBS truck.",
+  "start_url": "/?source=homescreen",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ebe7df",
+  "theme_color": "#1d1d1f",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

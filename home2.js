@@ -1,0 +1,99 @@
+/* Home screen 2: what's new, the hero truck, the four doors, the pack badge, the Build page,
+   and the parallax that runs across the app. Loaded after app.js. */
+(()=>{
+const $=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const still=()=>matchMedia("(prefers-reduced-motion:reduce)").matches;
+const J=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch{return d}};
+
+/* ---------- what's new: add a date block on top each time something goes in ---------- */
+const UPD=[
+ {d:"2026-12-27",n:"December 27, 2026",l:[
+  ["garage","The OBS map is coming","See the preview in My garage and tell us what you think","My garage"],
+  ["wiring-tirewear","Eating front tires after lowering","Read the tire, the knockouts, and how to tell if something's bent","Fix it"],
+  ["builder","Stance builder: 11 body styles","Regular, extended and crew cabs, long beds and duallys","Build"],
+  ["parts-billet","Billet parts","71 billet pieces from LG Billet USA and Spare Time Billet","Parts"],
+  ["crew","LG Billet USA is a partner","Next to Auto Metal Direct on the Step Brothers page","Step Brothers"],
+  ["sbh","El Matador build","Hector's bagged LS 1990 stepside","Step Brothers"],
+  ["sbg","Project Nomad build","Gary's cammed LS 1988 stepside","Step Brothers"],
+  ["guide","Every OBS pickup at the same scale","Now with crew cabs and duallies","Learn"],
+  ["cards","Card collections and My garage cards","Group your cards any way you like","Cards"],
+  ["crew","Made by the Step Brothers","Our own parts, our trucks and partners","Step Brothers"],
+  ["garage","My garage","Save your trucks and see what fits","Garage"],
+  ["parts","Find a part","Auto Metal Direct parts by area of the truck","Parts"],
+  ["wiring-clsw","Needle gauges in an 88 to 91","The moonie cluster swap","Build"]]},
+ {d:"2026-12-24",n:"December 24, 2026",l:[
+  ["wiring-gascap","Runs a while, then dies","The gas cap check","Fix"]]}
+];
+const NEWK="obsnewseen",isNew=()=>(localStorage.getItem(NEWK)||"")<UPD[0].d;
+window.newV=()=>{$("newout").innerHTML=`<div class="phead" style="--img:url(door-learn.webp)"><div class="phi" data-px=".18"></div><div class="pht"><p class="kick">Updates</p><h1>What's new</h1><p>Everything we've added, newest first. Tap a line to go straight to it.</p></div></div>
+ ${UPD.map(u=>`<section class="nwd"><h2>${esc(u.n)}</h2><ul>${u.l.map(([v,t,s,where])=>`<li><a href="#${esc(v)}"><span><b>${esc(t)}</b><small>${esc(s)} · ${esc(where)}</small></span><i aria-hidden="true">›</i></a></li>`).join("")}</ul></section>`).join("")}
+ <p class="sm">The banner on the home screen goes away once you've seen this page, and comes back the next time we add something.</p>`;
+ try{localStorage.setItem(NEWK,UPD[0].d)}catch{}banner()};
+function banner(){const b=$("hnew");if(b)b.hidden=!isNew()}
+
+/* ---------- the hero: their truck first, or one of ours ---------- */
+const OURS=[{v:"sb",ym:"1994 C1500 Sportside",img:"gtruck.webp",cut:1,name:"Redemption",line:"Garren's 1994 Sportside · 4/6 on 22s"},{v:"sbj",ym:"1990 C1500 Stepside",img:"juston.webp",cut:1,name:"Grandpa's Hand Me Down",line:"Juston's bagged 1990 stepside"},{v:"sbg",ym:"1988 C1500 Stepside",img:"gary-new.webp",cut:1,name:"Project Nomad",line:"Gary's cammed LS 1988 stepside · 4/6 on 18s"},{v:"sbh",ym:"1990 Cheyenne Stepside",img:"hector-cut.webp",cut:1,name:"El Matador",line:"Hector's bagged LS 1990 stepside"}];
+let pick=null;
+function cardImg(gid){return new Promise(ok=>{if(!gid)return ok(null);try{const q=indexedDB.open("obscards",2);q.onupgradeneeded=()=>{q.transaction.abort();ok(null)};q.onerror=()=>ok(null);q.onsuccess=()=>{const db=q.result;try{const r=db.transaction("cards").objectStore("cards").getAll();r.onsuccess=()=>{const x=(r.result||[]).filter(c=>c&&c.gid===gid&&c.c&&c.c.img).sort((a,b)=>b.t-a.t)[0];ok(x?{img:x.c.img,cut:!!x.c.cut}:null)};r.onerror=()=>ok(null)}catch{ok(null)}}}catch{ok(null)}})}
+async function hero(){const h=$("hhero");if(!h)return;const m=window.LOOK?.mine?.(),g=(window.garage?.()||[]).find(t=>m&&window.sameT?.(t,m))||m;
+ let o;if(g){const p=await cardImg(g.id),nm=window.gName?.(g)||"My truck",ln=[g.y,g.model,g.bed&&/Sportside/.test(g.bed)?"Sportside":g.cab,(g.df||g.dr)?`${g.df||"stock"}/${g.dr||"stock"}`:"",g.fw?`on ${String(g.fw).split("x")[0]}s`:""].filter(Boolean).join(" · ");
+  o={kick:"From My garage",name:nm,ym:[g.y,g.model,g.bed&&/Sportside/.test(g.bed)?"Sportside":""].filter(Boolean).join(" "),line:ln,img:p?.img||null,cut:p?.cut,btn:["#garage","Switch truck"],none:!p}}
+ else{pick=pick||OURS[Math.floor(Math.random()*OURS.length)];o={kick:"Step Brothers build",name:pick.name,ym:pick.ym,line:pick.line,img:pick.img,cut:pick.cut,sk:pick.sk,btn:["#"+pick.v,"See the build"]}}
+ const nw=String(o.name).split(" "),ln1=nw.length>1?nw.slice(0,Math.ceil(nw.length/2)).join(" "):nw[0],ln2=nw.length>1?nw.slice(Math.ceil(nw.length/2)).join(" "):"";
+ h.innerHTML=`<div class="hwall"></div><div class="htitle"><h2 class="ht1">${esc(ln1)}${ln2?`<br><em>${esc(ln2)}.</em>`:"."}</h2><div class="hstripe"><i></i><i></i><i></i><span>${esc(o.ym||"")}</span></div></div>${o.img?`<img class="htrk${o.cut?"":" ph"}${o.sk?" sk":""}" src="${esc(o.img)}" alt="${esc(o.name)}"><div class="hnote" aria-hidden="true">${esc(String(o.line).split(" · ").slice(-1)[0])}<svg viewBox="0 0 70 60" fill="none" stroke="#cf1f25" stroke-width="2.4" stroke-linecap="round"><path d="M60 6 C50 22 38 34 14 50"/><path d="M14 50 L26 47 M14 50 L19 39"/></svg></div>`:`<a class="hmk" href="#cards" data-gmk="1"><b>Make its card</b><span>Add a photo of ${esc(o.name)} and it shows up right here</span></a>`}<div class="hfloor"></div>
+ <div class="hcap"><div><small>${esc(o.kick)}</small><b>${esc(o.name)}</b><span>${esc(o.line)}</span></div><a class="hbtn" href="${o.btn[0]}">${o.btn[1]}</a></div>`;px()}
+
+/* ---------- the four doors ---------- */
+const DICO={"guide": "<svg viewBox=\"0 0 64 40\" fill=\"none\" stroke=\"#1d1d1f\" stroke-width=\"1.7\"><path d=\"M32 8 C24 3 12 3 4 6 V36 C12 33 24 33 32 38 C40 33 52 33 60 36 V6 C52 3 40 3 32 8 Z\"/><path d=\"M32 8 V38\"/><path d=\"M10 14h14M10 20h14M40 14h14M40 20h10\" stroke-width=\"1.1\"/></svg>", "wiring": "<svg viewBox=\"0 0 64 40\" fill=\"none\" stroke=\"#1d1d1f\" stroke-width=\"1.7\" stroke-linecap=\"round\"><path d=\"M6 20h10\"/><rect x=\"16\" y=\"13\" width=\"30\" height=\"14\" rx=\"4\"/><path d=\"M22 17v6M27 17v6M32 17v6\" stroke-width=\"1.1\"/><rect x=\"37\" y=\"15.5\" width=\"7\" height=\"9\" rx=\"1.5\" fill=\"rgba(207,31,37,.3)\" stroke=\"#cf1f25\"/><path d=\"M46 20 C54 20 52 32 60 32\"/><path d=\"M40 9 l2 -5 M44 10 l4 -4 M36 9 l-1 -5\" stroke=\"#cf1f25\" stroke-width=\"1.3\"/></svg>", "build": "<svg viewBox=\"0 0 64 40\" fill=\"none\" stroke=\"#1d1d1f\" stroke-width=\"1.7\"><path d=\"M12 5h40M12 35h40\"/><path d=\"M16 5 L48 9 L16 13 L48 17 L16 21 L48 25 L16 29 L48 35\"/></svg>", "parts": "<svg viewBox=\"0 0 64 40\" fill=\"none\" stroke=\"#1d1d1f\" stroke-width=\"1.7\"><path d=\"M20 4 L34 4 L41 16 L34 28 L20 28 L13 16 Z\"/><circle cx=\"27\" cy=\"16\" r=\"5\"/><path d=\"M47 9 V36 M43 13 H51 M43 19 H51 M43 25 H51 M43 31 H51\" stroke-width=\"1.2\"/></svg>"};
+const DOORS=[["wiring","Fix","Something's wrong","door-fix.webp","A hand holding a lit test light on the wiring under an OBS dash"],["guide","Learn","Know your truck","door-learn.webp","A factory manual open to a blueprint of an OBS pickup, with headlights and a gray Chevy behind"],["build","Build","Change it","door-build.webp","A lowered OBS Chevy on jack stands with a front wheel off"],["parts","Parts","Where to get it","door-parts.webp","A new grille, headlights, bumper and trim laid out on a carport floor"]];
+function doors(){const hx=$("hx");if(!hx||$("hdoors"))return;const d=document.createElement("section");d.id="hdoors";d.setAttribute("aria-label","What are you here to do?");
+ d.innerHTML=`<h2>What are you here to do?</h2><p>Pick one. Everything else is a tap away from inside.</p><div class="dg">${DOORS.map(([v,n,s],i)=>`<a class="door sh" href="#${v}"><small class="shl">Sheet 0${i+2}</small><b>${n}</b><span class="dsub">${s}</span><span class="dic" aria-hidden="true"><img src="dr-${({guide:"learn",wiring:"fix",build:"build",parts:"parts"})[v]}.webp" alt="" loading="lazy"></span><span class="dopen">Open</span></a>`).join("")}</div>`;
+ hx.after(d);const ar=$("hareas");if(ar&&!$("harh")){const t=document.createElement("div");t.id="harh";t.innerHTML=`<h2>Or start from a part of the truck</h2><p>How it works, what goes wrong, what changes and where to get parts, all in one place.</p>`;ar.before(t)}px()}
+
+/* ---------- unopened packs: a badge on Cards ---------- */
+async function badge(){const a=document.querySelector('nav a[href="#cards"]');if(!a)return;let n=0;try{const o=J("obspk",[]);let pk=[];try{pk=(await(await fetch("packs.json",{cache:"no-cache"})).json()).packs||[]}catch{}const ids=new Set([...pk.map(p=>p.id),...(window.OBSDBP||[]).map(p=>p.id)]);n=[...ids].filter(i=>!o.includes(i)).length;n=Math.max(n,+localStorage.getItem("obswait")||0)}catch{}
+ let b=a.querySelector(".nb");if(!b){b=document.createElement("span");b.className="nb";a.querySelector("svg").after(b)}b.textContent=n>9?"9+":n;b.hidden=!n;a.setAttribute("aria-label",n?`Cards, ${n} unopened pack${n>1?"s":""}`:"Cards")}
+window.obsPacks=()=>badge();addEventListener("obspacks",badge);addEventListener("storage",e=>{if(e.key==="obswait"||e.key==="obspk")badge()});
+
+/* ---------- Build: everything about changing the truck, in one place ---------- */
+const BG=[["Stance",[["builder","Stance builder","Drop, spindles, arms and what fits"],["area-suspension","Suspension and stance","Get it low, and know why it works"],["wiring-lean","Fix the Chevy lean","Level it side to side"]]],
+ ["Wheels and tires",[["area-wheels","Wheels and tires","Size, offset, backspacing and fit"],["tires","Tire size and gears","Height, speedometer and gears"],["offset","Offset and backspacing","Where a wheel will sit"]]],
+ ["Brakes",[["area-brakes","Brakes","Rotors, big brakes and wheel room"],["wiring-rdsc","Rear disc conversion","Drums to discs"],["wiring-mcsw","Newer master cylinder","Why some love it and some hate it"]]],
+ ["Engine swaps",[["wiring-lsb","LS swap, start to finish","Every step and what goes wrong"],["lsp","LS parts list","What a swap needs"],["wiring-e80","4L80E behind an LS","1991 to 93 4L80E"],["ttool","Transmission check","Is that 4L60E right for an LS?"],["wiring-gls","Stock gauges on an LS swap","Keep the factory cluster working"]]],
+ ["Inside",[["wiring-clsw","Needle gauges in an 88 to 91","The moonie cluster swap"],["parts-billet","Billet parts","Dash vents, handles, knobs, pedals and trim"]]],
+ ["Step Brothers builds",[["sb","Redemption","Garren's 1994 Sportside"],["sbj","Grandpa's Hand Me Down","Juston's bagged 1990 stepside"],["sbg","Project Nomad","Gary's cammed LS 1988 stepside"],["sbh","El Matador","Hector's bagged LS 1990 stepside"]]]];
+window.buildV=()=>{$("buildout").innerHTML=`<div class="phead" style="--img:url(door-build.webp)"><div class="phi" data-px=".18"></div><div class="pht"><p class="kick">Build</p><h1>Change it</h1><p>Pick what you want to change. Each one teaches you how before it shows you parts.</p></div></div>
+ ${BG.map(([g,l])=>`<section class="bgp"><h2>${g}</h2><div class="bgl">${l.map(([v,n,s])=>`<a href="#${v}"><b>${esc(n)}</b><span>${esc(s)}</span><i aria-hidden="true">›</i></a>`).join("")}</div></section>`).join("")}
+ <section class="bgp"><h2>From here you can also</h2><div class="xd">${DOORS.filter(d=>d[0]!=="build").map(([v,n,s,img])=>`<a href="#${v}" style="--img:url(${img})"><b>${n}</b><span>${s}</span></a>`).join("")}</div></section>`;px()};
+
+/* page photos at the top of Learn, Fix and Parts */
+function heads(){for(const[id,img,k,t,s]of[["v-guide","door-learn.webp","Learn","Know your truck","History, factory specs, sizes and how it all works."],["v-wiring","door-fix.webp","Fix","Something's wrong","Find out why, then trace the wire."],["v-parts","door-parts.webp","Parts","Where to get it","What it looks like, what it does and about what it costs."]]){const m=$(id);if(!m||m.querySelector(":scope>.phead"))continue;const d=document.createElement("div");d.className="phead";d.style.setProperty("--img",`url(${img})`);d.innerHTML=`<div class="phi" data-px=".18"></div><div class="pht"><p class="kick">${k}</p><h2>${t}</h2><p>${s}</p></div>`;m.prepend(d)}}
+
+/* ---------- one shop photo behind everything; the page scrolls over it ---------- */
+const DARK=new Set(["home","area","tools","lsp","sb","sbj","sbg","sbh","ttool","maint","build","new","parts","garage","wiring"]);
+function bgLayer(){let b=$("bgimg");if(!b){b=document.createElement("div");b.id="bgimg";b.setAttribute("aria-hidden","true");document.body.prepend(b)}
+ const h=(location.hash.slice(1)||"home"),v=/^wiring(-|$)/.test(h)?"wiring":/^parts([-.]|$)/.test(h)?"parts":/^area-/.test(h)?"area":h;document.body.classList.toggle("dk",DARK.has(v)&&!document.querySelector("main.sheet"))}
+/* ---------- parallax: anything marked data-px drifts slower than the page ---------- */
+let tick=0;
+function px(){if(tick)return;tick=requestAnimationFrame(()=>{tick=0;const vh=innerHeight,y=scrollY,on=!still();document.documentElement.style.setProperty("--py",on?(y*.25).toFixed(1):0);document.documentElement.style.setProperty("--bgy",on?(-Math.min(y,4000)*.12).toFixed(1)+"px":"0px");
+ for(const e of document.querySelectorAll("[data-px]")){const r=e.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200||!e.offsetParent&&e.tagName!=="DIV")continue;const k=+e.dataset.px||.1,off=on?((r.top+r.height/2)-vh/2)*-k:0;e.style.setProperty("--pxy",off.toFixed(1)+"px")}
+ /* build page photos */
+ for(const i of document.querySelectorAll(".sbh>img:not([data-px])")){const w=document.createElement("span");w.className="pxw";i.before(w);w.append(i);i.dataset.px=".12"}})}
+addEventListener("scroll",px,{passive:true});addEventListener("resize",px);matchMedia("(prefers-reduced-motion:reduce)").addEventListener?.("change",px);
+
+document.addEventListener("click",e=>{const a=e.target.closest("#hhero [data-gmk]");if(!a)return;const m=window.LOOK?.mine?.(),g=(window.garage?.()||[]).find(t=>m&&window.sameT?.(t,m))||m;if(!g)return;try{sessionStorage.setItem("obscardfrom",JSON.stringify({...g,name:window.gName?.(g)}))}catch{}setTimeout(()=>window.obsCardFrom&&window.obsCardFrom(),500)});
+/* manual-style touches on the home page: same sections, same order, only dressing */
+function deco(){const hm=document.querySelector("#v-home .hm");if(!hm)return;
+ const dim=(before,txt)=>{const t=$(before);if(!t||t.previousElementSibling?.classList.contains("dimln"))return;const d=document.createElement("div");d.className="dimln";d.setAttribute("aria-hidden","true");d.innerHTML='<i class="l"></i><span>'+txt+'</span><i class="r"></i>';t.before(d)};
+ dim("hdoors","Sheet 02");dim("harh","Sheet 03");dim("hsb","Sheet 04");
+ document.querySelectorAll("#hdoors .door").forEach(d=>{if(!d.querySelector(".dopen")){const s=document.createElement("span");s.className="dopen";s.setAttribute("aria-hidden","true");s.textContent="Open";d.append(s)}});
+ const q=$("sq");if(q&&!q.parentNode.querySelector(".sgo")){const g=document.createElement("button");g.type="button";g.className="sgo";g.textContent="GO";g.setAttribute("aria-label","Search");g.onclick=()=>{q.focus();q.dispatchEvent(new Event("input",{bubbles:true}));q.dispatchEvent(new KeyboardEvent("keydown",{key:"Enter",bubbles:true}))};q.after(g)}
+ if(!hm.querySelector(".tblk")){const t=document.createElement("div");t.className="tblk";t.innerHTML='<div class="wide"><b>Ultimate Builders Guide</b><span>for 88–98 trucks</span></div><div><small>Drawn</small><b>OBS Step Brothers</b></div><div class="cl"><small>Checked</small><b>Claude</b></div><div><small>Rev</small><b>'+(UPD[0]?UPD[0].d.slice(5).replace("-",".")+"."+UPD[0].d.slice(2,4):"")+'</b></div><div><small>Covers</small><b>1988–1998</b></div><div><small>Scale</small><b>Not to scale</b></div><div><small>Sheet</small><b>01 of 05</b></div>';hm.append(t)}else hm.append(hm.querySelector(".tblk"))}
+/* run with the app's own router */
+function homeBtn(){const hd=document.querySelector("header .in");if(!hd)return;let a=$("hhome");if(!a){a=document.createElement("a");a.id="hhome";a.href="#home";a.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5.500 9.500V20h13V9.500"/><path d="M10 20v-5.500h4V20"/></svg><span>Home</span>';const lg=hd.querySelector(".logo");lg?lg.after(a):hd.append(a)}const h=location.hash.slice(1);a.hidden=!h||h==="home"}
+function onRoute(){bgLayer();homeBtn();const h=location.hash.slice(1)||"home";if(h==="home"||h===""){banner();hero();doors();badge();deco();setTimeout(deco,400)}if(h==="new")window.newV();if(h==="build")window.buildV();heads();px();setTimeout(px,300)}
+addEventListener("hashchange",()=>setTimeout(onRoute,0));
+addEventListener("storage",e=>{if(e.key==="obsgarage"||e.key==="obsmine")hero()});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden){badge();if(!$("v-home").hidden)hero()}});
+onRoute();setInterval(()=>{if(!document.hidden)badge()},60000);
+})();

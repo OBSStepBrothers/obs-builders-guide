@@ -1,0 +1,10 @@
+{
+ "packs": [
+  {
+   "id": "crew",
+   "name": "Step Brothers crew",
+   "from": "OBS Step Brothers",
+   "file": "pack-crew.json"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "checked": "2026-12-22",
+ "latest": {
+  "title": "We Traveled 1,000 Miles to a C10 Show On A Farm!",
+  "url": "https://www.youtube.com/watch?v=24LxFPEzHOU",
+  "img": "latest.jpg",
+  "all": "https://www.youtube.com/@CarportCustoms/videos"
+ },
+ "builds": [
+  {
+   "name": "LG Billet dually",
+   "note": "The next big one. Get in at the start.",
+   "url": "https://www.youtube.com/@CarportCustoms"
+  }
+ ],
+ "shows": [
+  {
+   "from": "2027-04-02",
+   "to": "2027-04-03",
+   "name": "C10 Nationals",
+   "place": "Texas Motor Speedway, Fort Worth, TX",
+   "url": "https://c10nationals.com/"
+  },
+  {
+   "from": "2027-04-30",
+   "to": "2027-05-01",
+   "name": "Rio Heat",
+   "place": "Mercedes, TX",
+   "url": "https://www.rioheatshow.com/"
+  },
+  {
+   "from": "2027-05-14",
+   "to": "2027-05-15",
+   "name": "Relaxin' in the Park",
+   "place": "Festus, MO",
+   "url": "https://www.relaxininthepark.com/"
+  },
+  {
+   "from": "2027-06-25",
+   "to": "2027-06-27",
+   "name": "Scrapin' the Coast",
+   "place": "Biloxi, MS",
+   "url": "https://www.scrapinthecoast.com/"
+  },
+  {
+   "from": "2027-07-23",
+   "to": "2027-07-25",
+   "name": "Slamboree",
+   "place": "Tulsa, OK",
+   "url": "https://www.facebook.com/slamboreeshow/"
+  },
+  {
+   "name": "OBS Summit",
+   "when": "TBD August",
+   "place": "All 88-98 trucks"
+  },
+  {
+   "from": "2027-08-20",
+   "to": "2027-08-21",
+   "name": "Lowered Limits",
+   "place": "L'Auberge Casino Resort, Lake Charles, LA",
+   "url": "https://www.facebook.com/profile.php?id=61578416218266"
+  },
+  {
+   "from": "2027-09-17",
+   "to": "2027-09-19",
+   "name": "The Freakin' Weekend",
+   "place": "Biloxi, MS",
+   "url": "http://www.thefreakinweekend.com"
+  },
+  {
+   "from": "2027-10-01",
+   "to": "2027-10-02",
+   "name": "C10 Nationals Nashville",
+   "place": "Nashville Superspeedway, Lebanon, TN",
+   "url": "https://c10nationals.com/"
+  }
+ ],
+ "stats": [
+  [
+   "32,000,000+",
+   "views"
+  ],
+  [
+   "1,800,000+",
+   "likes, comments and shares"
+  ],
+  [
+   "135,000+",
+   "new followers"
+  ],
+  [
+   "35+",
+   "Slim Jims eaten"
+  ]
+ ],
+ "statsLabel": "2026 so far",
+ "crew": [
+  {
+   "name": "Garren",
+   "tag": "The Visionary",
+   "brand": "OBS Step Brothers",
+   "note": "88-98 Chevy trucks, the shows and the people behind them.",
+   "mine": true,
+   "links": [
+    [
+     "Instagram",
+     "https://www.instagram.com/obs_step_brothers/"
+    ],
+    [
+     "TikTok",
+     "https://www.tiktok.com/@obs_step_brothers"
+    ]
+   ]
+  },
+  {
+   "name": "Juston",
+   "tag": "The Builder",
+   "brand": "Carport Customs",
+   "note": "Hands-on builds and how-to, under an actual carport. His truck is Grandpa's Hand Me Down, a bagged 1990 C1500 stepside.",
+   "links": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@CarportCustoms"
+    ],
+    [
+     "Instagram",
+     "https://www.instagram.com/carport_customs_/"
+    ],
+    [
+     "TikTok",
+     "https://www.tiktok.com/@carport_custom"
+    ],
+    [
+     "Facebook",
+     "https://www.facebook.com/CarportCustomsYouTube"
+    ]
+   ]
+  },
+  {
+   "name": "Gary",
+   "brand": "Project Nomad",
+   "note": "Project Nomad: a cammed LS and 4L80E 1988 stepside.",
+   "links": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@project_nomad_obs"
+    ],
+    [
+     "Instagram",
+     "https://www.instagram.com/nomads_grindhouse/"
+    ],
+    [
+     "TikTok",
+     "https://www.tiktok.com/@project_nomad_obs"
+    ],
+    [
+     "Facebook",
+     "https://www.facebook.com/TheOneG/"
+    ]
+   ]
+  },
+  {
+   "name": "Hector",
+   "brand": "Part of the crew",
+   "note": "El Matador: a bagged, LS swapped 1990 stepside. His first vehicle, and he's building it.",
+   "links": [
+    [
+     "Instagram",
+     "https://www.instagram.com/hectorinspector1/"
+    ],
+    [
+     "TikTok",
+     "https://www.tiktok.com/@justanotherpainter"
+    ],
+    [
+     "Facebook",
+     "https://www.facebook.com/hectorivan.flores.90/"
+    ]
+   ]
+  }
+ ],
+ "press": {
+  "url": "https://www.streettrucksmag.com/beyond-the-metal-obs/"
+ }
+}
