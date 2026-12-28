@@ -791,7 +791,7 @@ window.__b={get S(){return S},judge,text,LIST,way,fitF,get L(){return L}};
 (()=>{
 const J=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch{return d}},PUT=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 const SV=p=>`<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
-const IC={tire:SV('<circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l3.2-3.2M12 2.5v2M21.5 12h-2M4.500 12h-2"/>'),
+const IC={engine:SV('<path d="M7 8h7l2 2h3v3h2v-2h1v6h-1v-2h-2v3h-3l-2 2H8l-2-2H4v-3H2v-3h2V9h3Z"/><path d="M9 8V5.500h5V8M10 5.500h3"/>'),tire:SV('<circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l3.2-3.2M12 2.5v2M21.5 12h-2M4.500 12h-2"/>'),
  offset:SV('<path d="M5 4h14M5 20h14M14 4v16M5 12h9M7.500 9.500 5 12l2.500 2.500"/>'),
  list:SV('<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.500h6V4M8.500 10h7M8.500 14h7M8.500 18h4"/>'),
  truck:SV('<path d="M2 16V11l4-1 3-4h5v5h8v5h-2.500M9.500 16h5M2 16h2.500"/><circle cx="7" cy="16.500" r="2.300"/><circle cx="17" cy="16.500" r="2.300"/>'),
@@ -799,7 +799,7 @@ const IC={tire:SV('<circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="4
  star:SV('<path d="m12 3 2.700 5.600 6.100.8-4.500 4.200 1.100 6.100L12 16.800 6.600 19.700l1.100-6.100L3.200 9.400l6.100-.8Z"/>'),
  gear:SV('<circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.300 5.300l2.100 2.100M16.600 16.600l2.100 2.100M5.300 18.700l2.100-2.100M16.600 7.400l2.100-2.100"/><circle cx="12" cy="12" r="6.500"/>'),bolt:ICON.wiring,book:ICON["wiring-truck"],codes:ICON.codes,bulb:ICON.bulbs};
 const SHORT={sbj:"Grandpa's Hand Me Down",sbg:"Project Nomad",sbh:"El Matador",maint:"Maintenance",ttool:"Trans check",lsp:"LS parts list",tires:"Tire size",gears:"Gears",offset:"Offset",codes:"Glove box code and VIN lookup",bulbs:"Bulb finder",wiring:"Fix it",lists:"My lists",builder:"Stance builder",guide:"Learn",sb:"Redemption","wiring-truck":"History and specs"};
-const icoFor=k=>/^parts/.test(k)?IC.truck:k==="tires"||k==="gears"?IC.tire:k==="offset"?IC.offset:k==="codes"?IC.codes:k==="bulbs"?IC.bulb:k==="lists"?IC.list:k==="builder"?IC.stance:k==="sb"||k==="sbj"||k==="sbg"||k==="sbh"?IC.star:k==="lsp"?IC.list:k==="ttool"?IC.gear:k==="maint"?IC.list:/^area-/.test(k)?IC.truck:k==="guide"||/^wiring-(h-|truck$)/.test(k)?IC.book:/^wiring/.test(k)?IC.bolt:IC.book;
+const icoFor=k=>/^parts/.test(k)?IC.truck:k==="tires"||k==="gears"?IC.tire:k==="offset"?IC.offset:k==="codes"?IC.codes:k==="bulbs"?IC.bulb:k==="lists"?IC.list:k==="builder"?IC.stance:k==="sb"||k==="sbj"||k==="sbg"||k==="sbh"?IC.star:k==="lsp"?IC.list:/^wiring-(rough|cool|codes|codes2)$/.test(k)?IC.engine:k==="ttool"?IC.gear:k==="maint"?IC.list:/^area-/.test(k)?IC.truck:k==="guide"||/^wiring-(h-|truck$)/.test(k)?IC.book:/^wiring/.test(k)?IC.bolt:IC.book;
 const nm=k=>{if(SHORT[k]&&k!=="wiring-truck"&&k!=="sb")return SHORT[k];if(k==="sb")return"Redemption's build";if(k==="wiring-truck")return"History and specs";
  if(k.startsWith("area-")){const a=AREAS.find(x=>"area-"+x.k===k);return a?a.n:k}
  if(k.startsWith("wiring-")){const x=window.__D?.P?.find(p=>p.k===k.slice(7));if(x)return x.n;const h=$("whost")?.shadowRoot?.querySelector("h1");return h?h.textContent.trim():"Guide"}
