@@ -804,7 +804,7 @@ const nm=k=>{if(SHORT[k]&&k!=="wiring-truck"&&k!=="sb")return SHORT[k];if(k==="s
  if(k.startsWith("area-")){const a=AREAS.find(x=>"area-"+x.k===k);return a?a.n:k}
  if(k.startsWith("wiring-")){const x=window.__D?.P?.find(p=>p.k===k.slice(7));if(x)return x.n;const h=$("whost")?.shadowRoot?.querySelector("h1");return h?h.textContent.trim():"Guide"}
  if(/^parts/.test(k)){const z=PZ.find(x=>"parts-"+x[0]===k.split(".")[0]);return z?z[1]+" parts":"Find a part"}
- const h=document.querySelector(`#v-${k} h1`);return h?h.textContent.trim():k};
+ let h=null;try{h=document.querySelector(`#v-${CSS.escape(k)} h1`)}catch{}return h?h.textContent.trim():k};
 const cur=()=>sheet||location.hash.slice(1)||"home";
 const favable=k=>!["home","cards","crew","tools","area","lists",""].includes(k);
 const DEF=[["tires","Tire size"],["wiring-rough","Runs rough"],["wiring","Fix it"],["codes","Glove box code and VIN lookup"]];
