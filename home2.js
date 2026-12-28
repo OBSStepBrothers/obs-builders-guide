@@ -6,7 +6,7 @@ const still=()=>matchMedia("(prefers-reduced-motion:reduce)").matches;
 const J=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch{return d}};
 
 /* ---------- what's new: add a date block on top each time something goes in ---------- */
-const UPD=[
+let UPD=[
  {d:"2026-12-27",n:"December 27, 2026",l:[
   ["garage","The OBS map is coming","See the preview in My garage and tell us what you think","My garage"],
   ["wiring-tirewear","Eating front tires after lowering","Read the tire, the knockouts, and how to tell if something's bent","Fix it"],
@@ -24,6 +24,9 @@ const UPD=[
  {d:"2026-12-24",n:"December 24, 2026",l:[
   ["wiring-gascap","Runs a while, then dies","The gas cap check","Fix"]]}
 ];
+/* posts from the owner's Control room arrive here and go on top */
+const BASE=UPD.map(u=>({...u,l:[...u.l]}));window.obsUPD=()=>BASE;
+window.obsNews=posts=>{const g=BASE.map(u=>({...u,l:[...u.l]}));for(const p of posts){if(!/^\d{4}-\d\d-\d\d$/.test(p.d))continue;let u=g.find(x=>x.d===p.d);if(!u){u={d:p.d,n:p.n||p.d,l:[]};g.push(u)}if(!u.l.some(x=>x[1]===p.l[1]))u.l.unshift(p.l)}g.sort((a,b)=>a.d<b.d?1:a.d>b.d?-1:0);UPD=g;banner();if(location.hash==="#new")window.newV()};
 const NEWK="obsnewseen",isNew=()=>(localStorage.getItem(NEWK)||"")<UPD[0].d;
 window.newV=()=>{$("newout").innerHTML=`<div class="phead" style="--img:url(door-learn.webp)"><div class="phi" data-px=".18"></div><div class="pht"><p class="kick">Updates</p><h1>What's new</h1><p>Everything we've added, newest first. Tap a line to go straight to it.</p></div></div>
  ${UPD.map(u=>`<section class="nwd"><h2>${esc(u.n)}</h2><ul>${u.l.map(([v,t,s,where])=>`<li><a href="#${esc(v)}"><span><b>${esc(t)}</b><small>${esc(s)} · ${esc(where)}</small></span><i aria-hidden="true">›</i></a></li>`).join("")}</ul></section>`).join("")}
@@ -88,7 +91,7 @@ function deco(){const hm=document.querySelector("#v-home .hm");if(!hm)return;
  dim("hdoors","Sheet 02");dim("harh","Sheet 03");dim("hsb","Sheet 04");
  document.querySelectorAll("#hdoors .door").forEach(d=>{if(!d.querySelector(".dopen")){const s=document.createElement("span");s.className="dopen";s.setAttribute("aria-hidden","true");s.textContent="Open";d.append(s)}});
  const q=$("sq");if(q&&!q.parentNode.querySelector(".sgo")){const g=document.createElement("button");g.type="button";g.className="sgo";g.textContent="GO";g.setAttribute("aria-label","Search");g.onclick=()=>{q.focus();q.dispatchEvent(new Event("input",{bubbles:true}));q.dispatchEvent(new KeyboardEvent("keydown",{key:"Enter",bubbles:true}))};q.after(g)}
- if(!hm.querySelector(".tblk")){const t=document.createElement("div");t.className="tblk";t.innerHTML='<div class="wide"><b>Ultimate Builders Guide</b><span>for 88–98 trucks</span></div><div><small>Drawn</small><b>OBS Step Brothers</b></div><div class="cl"><small>Checked</small><b>Claude</b></div><div><small>Rev</small><b>'+(UPD[0]?UPD[0].d.slice(5).replace("-",".")+"."+UPD[0].d.slice(2,4):"")+'</b></div><div><small>Covers</small><b>1988–1998</b></div><div><small>Scale</small><b>Not to scale</b></div><div><small>Sheet</small><b>01 of 05</b></div>';hm.append(t)}else hm.append(hm.querySelector(".tblk"))}
+ if(!hm.querySelector(".tblk")){const t=document.createElement("div");t.className="tblk";t.innerHTML='<div class="wide"><b>Ultimate Builders Guide</b><span>for 88–98 trucks</span></div><div><small>Drawn</small><b>OBS Step Brothers</b></div><div class="cl"><small>Checked</small><b>Community of Builders &amp; AI</b></div><div><small>Rev</small><b>'+(UPD[0]?UPD[0].d.slice(5).replace("-",".")+"."+UPD[0].d.slice(2,4):"")+'</b></div><div><small>Covers</small><b>1988–1998</b></div><div><small>Scale</small><b>Not to scale</b></div><div><small>Sheet</small><b>01 of 05</b></div>';hm.append(t)}else hm.append(hm.querySelector(".tblk"))}
 /* run with the app's own router */
 function homeBtn(){const hd=document.querySelector("header .in");if(!hd)return;let a=$("hhome");if(!a){a=document.createElement("a");a.id="hhome";a.href="#home";a.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5.500 9.500V20h13V9.500"/><path d="M10 20v-5.500h4V20"/></svg><span>Home</span>';const lg=hd.querySelector(".logo");lg?lg.after(a):hd.append(a)}const h=location.hash.slice(1);a.hidden=!h||h==="home"}
 function onRoute(){bgLayer();homeBtn();const h=location.hash.slice(1)||"home";if(h==="home"||h===""){banner();hero();doors();badge();deco();setTimeout(deco,400)}if(h==="new")window.newV();if(h==="build")window.buildV();heads();px();setTimeout(px,300)}

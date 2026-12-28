@@ -843,7 +843,7 @@ function garageV(){const o=$("gout");if(!o)return;const g=garage(),m=LOOK.mine()
 function gbar(){let d=$("gbar");const m=LOOK.mine(),h=location.hash.slice(1);if(!d){d=document.createElement("div");d.id="gbar";const b=$("backbar")||document.querySelector("header.band");b.after(d)}
  if(!m||/^(garage|crew|cards|sb|sbj|sbg|sbh)$/.test(h)){d.hidden=true;return}d.hidden=false;d.innerHTML=`<span>Showing what fits <b>${esc(gName(m))}</b> from My garage.</span><a href="#garage">Change</a>`}
 function gApply(t){if(!t)return;if(t.cab==="Regular cab")S.cab="reg";else if(t.cab==="Extended cab")S.cab="ext";if(t.bed)S.bed=/Sportside/.test(t.bed)?"step":/Long/.test(t.bed)?"long":"short";if(t.y&&S.cab==="reg")S.early=t.y<=1991}
-window.obsGarage={mine:()=>LOOK.mine(),name:gName};window.garage=garage;window.sameT=sameT;window.PUT=PUT;window.garageV=garageV;window.gbar=gbar;window.gName=gName;window.isSUV=isSUV;window.gApply=gApply;
+window.obsGarage={mine:()=>LOOK.mine(),name:gName};window.garage=garage;window.sameT=sameT;window.PUT=PUT;window.garageV=(...a)=>{const r=garageV(...a);window.acctBox?.();return r};window.gbar=gbar;window.gName=gName;window.isSUV=isSUV;window.gApply=gApply;
 
 const tname=m=>esc(m.nm||[LOOK.mineName(m),m.eng].filter(Boolean).join(", ")||"Truck");
 const ENGS=["4.3 V6 TBI","5.0 V8 TBI","5.7 V8 TBI","7.4 V8 TBI (454)","4.3 V6 Vortec","5.0 V8 Vortec","5.7 V8 Vortec","7.4 V8 Vortec (454)","LS swap"];
