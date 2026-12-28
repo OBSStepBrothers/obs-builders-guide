@@ -519,6 +519,15 @@ main img[src="logo.webp"]{content:url(logo-ink.webp)}
 .gmapb p{margin:0 0 8px;font-size:15px;line-height:1.4}
 .gmapb .gmapn{font-weight:700}
 .gmapb .btn{display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;margin-top:10px}
+/* desktop home: words on the left, big truck on the right, lined up with the search box below */
+@media (min-width:1000px){
+#v-home #hnew,#v-home #hhero{max-width:1180px;margin-left:auto!important;margin-right:auto!important}
+#v-home #hhero{display:grid!important;grid-template-columns:380px minmax(0,1fr);grid-template-rows:auto 1fr auto auto 1fr;column-gap:24px;align-items:center;padding:10px 0 20px}
+#v-home #hhero .htitle{grid-column:1;grid-row:3}
+#v-home #hhero .hcap{grid-column:1;grid-row:4;flex-direction:column!important;align-items:flex-start!important;gap:16px;margin-top:22px!important}
+#v-home #hhero .htrk{grid-column:2;grid-row:2/6;max-width:780px!important;width:100%!important;margin:0 auto!important}
+#v-home #hhero .hmk{grid-column:2;grid-row:2/6;margin:0 auto!important}
+#v-home #hhero .hnote{grid-column:2;grid-row:1;align-self:end;justify-self:end;position:relative!important;margin:0 10px -14px 0!important;max-width:340px;z-index:3}}
 </style>
 <footer class="band"><div class="in"><p>By OBS Step Brothers, whose own parts are listed here too. Prices and specs were read from the linked pages on <span id="cd"></span> and can change. Confirm fitment with the maker before ordering. Brand names belong to their owners, and a listing does not mean they endorse this app. <a href="#brands" style="color:inherit">For brands</a></p></div></footer>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])'))c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex]?.textContent||''}).observe(document,{childList:true,subtree:true})</script>
