@@ -31,14 +31,13 @@ function tinted(k,top){const A=ok[k];if(!top)return A.body;if(A.pc===top&&A.pain
  x.drawImage(p,0,0);p.width=p.height=0;A.paint=c;A.pc=top;return c}
 function wheel(x,im,cx,gy,dia,rim,lip,P,plain){const R=dia/2*P,cy=gy-R;
  x.save();x.drawImage(im,cx-R-2,cy-R-2,2*R+4,2*R+4);
- if(!plain&&rim>15.5){const rr=rim/2*P*.98;
-  const mg=x.createRadialGradient(cx-rr*.3,cy-rr*.35,rr*.1,cx,cy,rr);mg.addColorStop(0,"#f7f7f5");mg.addColorStop(.6,"#c9cacb");mg.addColorStop(1,"#8d8f92");
-  x.beginPath();x.arc(cx,cy,rr,0,7);x.fillStyle=mg;x.fill();x.lineWidth=2;x.strokeStyle="#2b2c2e";x.stroke();
-  if(lip){x.beginPath();x.arc(cx,cy,rr*.86,0,7);x.lineWidth=rr*.16;x.strokeStyle="#eceded";x.stroke();x.lineWidth=1.4;x.strokeStyle="#1d1d1f";x.beginPath();x.arc(cx,cy,rr*.78,0,7);x.stroke()}
-  const inner=lip?rr*.76:rr*.9;x.fillStyle="#1f2022";
-  for(let s=0;s<5;s++){const a0=s*1.2566+.2,a1=a0+.78;x.beginPath();x.moveTo(cx+Math.cos(a0)*inner*.36,cy+Math.sin(a0)*inner*.36);x.arc(cx,cy,inner,a0,a1);x.lineTo(cx+Math.cos(a1)*inner*.36,cy+Math.sin(a1)*inner*.36);x.arc(cx,cy,inner*.36,a1,a0,true);x.fill()}
-  x.beginPath();x.arc(cx,cy,inner*.3,0,7);x.fillStyle=mg;x.fill();x.lineWidth=1.6;x.strokeStyle="#1d1d1f";x.stroke();
-  for(let s=0;s<5;s++){const a=s*1.2566;x.beginPath();x.arc(cx+Math.cos(a)*inner*.17,cy+Math.sin(a)*inner*.17,2.2,0,7);x.fillStyle="#1d1d1f";x.fill()}}
+ /* bigger wheels keep the factory wheel: the stock rim face is blown up to the new rim size and the tire around it gets thinner.
+    In the stock picture the rim face (flange to flange) is 60% of the tire's height, about 1.155 x the 15 in rim size. */
+ if(!plain&&rim>15.5){const rv=Math.min(R*.95,rim*1.155/2*P),D=rv/.30;
+  x.beginPath();x.arc(cx,cy,rv+1.5,0,7);x.fillStyle="#141416";x.fill();
+  x.save();x.beginPath();x.arc(cx,cy,rv,0,7);x.clip();x.drawImage(im,cx-D/2,cy-D/2,D,D);x.restore();
+  x.beginPath();x.arc(cx,cy,rv,0,7);x.lineWidth=1.6;x.strokeStyle="#2b2c2e";x.stroke();
+  if(lip){x.beginPath();x.arc(cx,cy,rv*.93,0,7);x.lineWidth=rv*.1;x.strokeStyle="rgba(236,237,237,.9)";x.stroke()}}
  x.restore();return R}
 /* OBS trucks sit about 2 in higher in the rear from the factory. A 2/4, 3/5, 4/6 or 5/7 drop takes that rake out and
    sits level, and the rake is gone by the time the rear is down 10 in (laid out). */
