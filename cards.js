@@ -113,7 +113,7 @@ $("send").onclick=()=>{$("ov").hidden=false;document.body.style.overflow="hidden
 /* ---------- saving, in this browser ---------- */
 let DB=null;const BIND=[];
 const ready=new Promise(r=>{try{const q=indexedDB.open("obscards",2);q.onupgradeneeded=()=>{for(const n of["cards","draft","packs"])if(!q.result.objectStoreNames.contains(n))q.result.createObjectStore(n)};q.onsuccess=()=>{DB=q.result;r()};q.onerror=q.onblocked=()=>r()}catch{r()}});
-const put=(s,k,v)=>new Promise(r=>{if(!DB)return r(false);try{const x=DB.transaction(s,"readwrite");v===null?x.objectStore(s).delete(k):x.objectStore(s).put(v,k);x.oncomplete=()=>r(true);x.onerror=x.onabort=()=>r(false)}catch{r(false)}});
+const put=(s,k,v)=>new Promise(r=>{if(!DB)return r(false);try{const x=DB.transaction(s,"readwrite");v===null?x.objectStore(s).delete(k):x.objectStore(s).put(v,k);x.oncomplete=()=>{r(true);if(s!=="draft")try{window.obsCardPut?.(s,k,v)}catch{}};x.onerror=x.onabort=()=>r(false)}catch{r(false)}});
 const all=s=>new Promise(r=>{if(!DB)return r([]);try{const q=DB.transaction(s).objectStore(s).getAll();q.onsuccess=()=>r(q.result);q.onerror=()=>r([])}catch{r([])}});
 /* ---------- where you are: gallery, one card (or a pack to rip), or the maker ---------- */
 let scr="";
@@ -286,6 +286,10 @@ function fill(d){for(const k in d)if(k!=="ex"&&k!=="tag"&&$("f-"+k))$("f-"+k).va
 async function home(){const W=waiting();if(!BIND.length&&W.length)await startPack(W[0].id);else go("gal")}
 draw();ready.then(async()=>{const l=await all("cards");for(const x of l)if(x.c.g)x.c={...G};BIND.push(...l.sort((a,b)=>b.t-a.t));INBOX=(await all("packs")).filter(p=>p&&p.cards);const[d]=await all("draft");if(d?.pic){fill(d.d);const i=new Image();i.onload=()=>{take(i,true);cut=d.pic.cut;["zs","zy","zr"].forEach((k,n)=>$(k).value=d.z[n]);ui();view()};i.src=d.pic.img}
  await loadOurs();await upOurs();tally();if(!window.obsCrewGo?.())await home()});
+/* signed-in builders: cards saved on another phone or computer land here */
+window.obsCardsReload=async()=>{await ready;const l=await all("cards");for(const x of l)if(x.c&&x.c.g)x.c={...G};BIND.length=0;BIND.push(...l.filter(x=>x&&x.c).sort((a,b)=>b.t-a.t));INBOX=(await all("packs")).filter(p=>p&&p.cards);tally();if(scr==="gal")binder()};
+/* a finished picture of one card (front, or front and back), for "Download everything" */
+window.obsCardPic=async(x,two)=>{const a=await paint(front(x.look||"chrome",x.c));if(!two)return a.toDataURL("image/jpeg",.9);const b=await paint(backOf(x.c)),o=mk(2120,1460),g=o.getContext("2d");g.fillStyle="#121317";g.fillRect(0,0,o.width,o.height);g.drawImage(a,30,30);g.drawImage(b,1090,30);return o.toDataURL("image/jpeg",.9)};
 /* a card started from a truck in My garage */
 let GID=null;window.obsCardFrom=()=>{let t=null;try{t=JSON.parse(sessionStorage.getItem("obscardfrom"))}catch{}if(!t)return;GID=typeof t.id==="string"?t.id:null;try{sessionStorage.removeItem("obscardfrom")}catch{}go("make");
  const set=(id,v)=>{const e=$(id);if(!e||v==null||v==="")return;if(e.tagName==="SELECT"){const o=[...e.options].find(o=>o.value===String(v)||o.textContent===String(v));if(o)e.value=o.value}else e.value=String(v).slice(0,e.maxLength>0?e.maxLength:99)};
