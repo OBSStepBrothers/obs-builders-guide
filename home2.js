@@ -7,8 +7,12 @@ const J=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catc
 
 /* ---------- what's new: add a date block on top each time something goes in ---------- */
 let UPD=[
+ {d:"2026-12-28",n:"December 28, 2026",l:[
+  ["map","The OBS map is live","Find OBS owners and shops near you. City only, never an address","Map"],
+  ["cards","Trade cards","Share in person with a code, or send by screen name","Cards"],
+  ["cards","Edit your own cards","Change the details or photo when the truck changes","Cards"],
+  ["garage","Sign in to save your garage","Your trucks and lists on your phone and your computer","My garage"]]},
  {d:"2026-12-27",n:"December 27, 2026",l:[
-  ["garage","The OBS map is coming","See the preview in My garage and tell us what you think","My garage"],
   ["wiring-tirewear","Eating front tires after lowering","Read the tire, the knockouts, and how to tell if something's bent","Fix it"],
   ["builder","Stance builder: 11 body styles","Regular, extended and crew cabs, long beds and duallys","Build"],
   ["parts-billet","Billet parts","71 billet pieces from LG Billet USA and Spare Time Billet","Parts"],
