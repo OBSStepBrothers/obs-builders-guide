@@ -101,7 +101,7 @@
   {
    "look": "chrome",
    "c": {
-    "img": "gary-cut.webp",
+    "img": "gary-new.webp",
     "cut": true,
     "tag": "Owner's card",
     "name": "Project Nomad",
@@ -179,7 +179,7 @@
       "Through-body exhaust, 3.73 gears with Yukon limited-slip"
      ]
     ],
-    "s": 1,
+    "s": 0.9,
     "y": 0,
     "r": 0,
     "fit": {
