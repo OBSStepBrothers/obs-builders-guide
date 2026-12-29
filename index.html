@@ -546,7 +546,8 @@ header .fav[aria-pressed=true] svg{fill:#1d1d1f!important;stroke:#1d1d1f!importa
 #prt .pcard a.pso{display:inline-block!important;padding:7px 12px!important;border:1.5px solid #8a857b;border-radius:16px!important;background:#faf8f3!important;color:#1d1d1f!important;font:700 12.5px/1 AR,sans-serif;box-shadow:none!important;width:auto!important}
 #prt .pcard a:hover{filter:brightness(.95)}
 /* home screen app on iPhone: the black header reaches up under the clock and battery, so the logo never sits under the status bar */
-header{padding-top:env(safe-area-inset-top,0px)!important}
+/* only on phones with a notch: inset + 12px; on everything else the inset is 0, so nothing changes */
+header{padding-top:calc(env(safe-area-inset-top,0px) + min(12px,calc(env(safe-area-inset-top,0px) * 12)))!important}
 html{background:#141416}
 /* iPhone Safari (iOS 26) colors the strip behind the clock from the page's background color, so make that color black and paint the paper on top */
 html,body,body.dk{background-color:#141416!important}
