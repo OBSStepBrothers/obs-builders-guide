@@ -551,6 +551,8 @@ header{padding-top:calc(env(safe-area-inset-top,0px) + min(26px,calc(env(safe-ar
 html{background:#141416}
 /* iPhone Safari (iOS 26) colors the strip behind the clock from the page's background color, so make that color black and paint the paper on top */
 html,body,body.dk{background-color:#141416!important}
+/* home screen app on iPhone: iOS draws its own soft blur over the top ~30px of the app, below the clock. Give the header empty black space there so the logo sits under it. */
+@media (display-mode:standalone){header{padding-top:calc(env(safe-area-inset-top,0px) + 30px)!important}}
 </style>
 <footer class="band"><div class="in"><p>By OBS Step Brothers, whose own parts are listed here too. Prices and specs were read from the linked pages on <span id="cd"></span> and can change. Confirm fitment with the maker before ordering. Brand names belong to their owners, and a listing does not mean they endorse this app. <a href="#brands" style="color:inherit">For brands</a></p></div></footer>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])'))c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex]?.textContent||''}).observe(document,{childList:true,subtree:true})</script>
