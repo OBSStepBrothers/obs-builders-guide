@@ -536,6 +536,15 @@ header .fav{border-color:#ffd23f!important;background:rgba(255,210,63,.08)!impor
 header .fav svg{stroke:#ffd23f!important;stroke-width:2.2!important;width:22px!important;height:22px!important}
 header .fav[aria-pressed=true]{background:#ffd23f!important}
 header .fav[aria-pressed=true] svg{fill:#1d1d1f!important;stroke:#1d1d1f!important}
+/* partner cards: website, directions, socials */
+#prt{grid-template-columns:1fr!important}
+@media (min-width:900px){#prt{grid-template-columns:1fr 1fr!important}}
+#prt .pcard{display:block;text-align:left}
+#prt .pcard .pbtn,#prt .pcard .psos{display:flex!important;flex-wrap:wrap;gap:8px;background:none!important;padding:0!important;margin-top:12px}
+#prt .pcard a.pb{display:inline-block!important;padding:10px 14px!important;border:2px solid #1d1d1f;border-radius:8px!important;background:#fff!important;color:#1d1d1f!important;font:800 13px/1 AR,sans-serif;text-transform:uppercase;letter-spacing:.03em;box-shadow:none!important;width:auto!important}
+#prt .pcard a.pb.red{background:#cf1f25!important;border-color:#cf1f25;color:#fff!important}
+#prt .pcard a.pso{display:inline-block!important;padding:7px 12px!important;border:1.5px solid #8a857b;border-radius:16px!important;background:#faf8f3!important;color:#1d1d1f!important;font:700 12.5px/1 AR,sans-serif;box-shadow:none!important;width:auto!important}
+#prt .pcard a:hover{filter:brightness(.95)}
 </style>
 <footer class="band"><div class="in"><p>By OBS Step Brothers, whose own parts are listed here too. Prices and specs were read from the linked pages on <span id="cd"></span> and can change. Confirm fitment with the maker before ordering. Brand names belong to their owners, and a listing does not mean they endorse this app. <a href="#brands" style="color:inherit">For brands</a></p></div></footer>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])'))c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex]?.textContent||''}).observe(document,{childList:true,subtree:true})</script>
