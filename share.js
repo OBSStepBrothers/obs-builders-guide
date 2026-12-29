@@ -8,12 +8,16 @@
   const ico = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.8 15.7 6.3M8.3 13.2l7.4 4.5"/></svg>';
   const PHONE = /iPhone|iPad|iPod|Android/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   const info = () => { try { return window.obsShareInfo() } catch { return {name: "", signed: false, caps: {}} } };
-  const link = o => { const n = info().name; return URL0 + (o.page || "") + (n ? "?from=" + encodeURIComponent(n) : "") };
+  const link = o => { const n = info().name; return URL0 + (o.page || "") + (n ? "?from=" + encodeURIComponent(n) : "") + (o.hash || "") };
+  const PAGES = new Set(/*PAGES*/["brands","builder","bulbs","codes","gears","guide","offset","parts","parts-bed","parts-billet","parts-cab","parts-dash","parts-front","parts-inside","parts-under","tires","wiring","wiring-abs","wiring-ac","wiring-backup","wiring-basics","wiring-blow","wiring-brake","wiring-chg","wiring-chime","wiring-clsw","wiring-codes","wiring-codes2","wiring-comp","wiring-computer","wiring-cool","wiring-crank","wiring-cruise","wiring-dash","wiring-defog","wiring-dome","wiring-draw","wiring-drl","wiring-dual","wiring-e80","wiring-fog","wiring-fuel","wiring-fuse","wiring-fuses","wiring-fwd","wiring-gascap","wiring-gauge","wiring-gears4","wiring-gls","wiring-grounds","wiring-h-axle","wiring-h-bd","wiring-h-body","wiring-h-buy","wiring-h-conv","wiring-h-cult","wiring-h-dims","wiring-h-eng","wiring-h-first","wiring-h-fits","wiring-h-frame","wiring-h-front","wiring-h-g94","wiring-h-grille","wiring-h-inside","wiring-h-jbj","wiring-h-jcab","wiring-h-jdrop","wiring-h-jint","wiring-h-kits","wiring-h-known","wiring-h-mod","wiring-h-paint","wiring-h-story","wiring-h-tq","wiring-h-years","wiring-head","wiring-horn","wiring-hot","wiring-lean","wiring-look","wiring-loose","wiring-ls","wiring-lsb","wiring-mcsw","wiring-mirror","wiring-ns96","wiring-pedal","wiring-plas","wiring-plow","wiring-plug-abs2","wiring-plug-abs4","wiring-plug-acc","wiring-plug-alt","wiring-plug-amp","wiring-plug-blw","wiring-plug-brk","wiring-plug-cl91","wiring-plug-cl92","wiring-plug-cmp","wiring-plug-crz","wiring-plug-def","wiring-plug-dim","wiring-plug-dist","wiring-plug-dlc","wiring-plug-dome","wiring-plug-drac","wiring-plug-fog","wiring-plug-frl","wiring-plug-front","wiring-plug-fwd","wiring-plug-hdim","wiring-plug-horn","wiring-plug-hsw","wiring-plug-ign","wiring-plug-lock","wiring-plug-mir","wiring-plug-rad","wiring-plug-rad4","wiring-plug-seat","wiring-plug-sens","wiring-plug-t60","wiring-plug-t80","wiring-plug-tail","wiring-plug-trl","wiring-plug-turn","wiring-plug-win","wiring-plug-wip","wiring-radio","wiring-ragj","wiring-rair","wiring-rdsc","wiring-rly","wiring-roof","wiring-rough","wiring-rwin","wiring-rwip","wiring-seat","wiring-speed","wiring-swap-dakota","wiring-swap-relay","wiring-swaps","wiring-time","wiring-tirewear","wiring-trailer","wiring-trans","wiring-truck","wiring-turn","wiring-warm","wiring-win","wiring-wiper","wiring-wire"]/*END*/);
+  const FIRST = o => !!o.page && /^(badge|page)$/.test(o.kind); // these post as a link with its own picture
   let P = null; // what's being shared
 
   /* ---- the picture ---- */
   const load = src => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src });
   function fit(g, t, font, max, size) { do { g.font = font.replace("%", size); size -= 4 } while (g.measureText(t).width > max && size > 24) }
+  function wrap(g, t, max, size, most) { // biggest size that fits in a few lines
+    for (;; size -= 4) { g.font = `900 ${size}px BS, Impact, sans-serif`; const L = []; let c = ""; for (const w of t.split(" ")) { const n = c ? c + " " + w : w; if (g.measureText(n).width > max && c) { L.push(c); c = w } else c = n } L.push(c); if ((L.length <= most && L.every(l => g.measureText(l).width <= max)) || size < 40) return [L, size] } }
   async function draw(o, W, H) {
     const c = document.createElement("canvas"); c.width = W; c.height = H; const g = c.getContext("2d"), tall = H > 1500;
     try { await Promise.all(["900 60px BS", "800 40px AR", "600 40px AR", "700 30px B6"].map(f => document.fonts.load(f))) } catch {}
@@ -24,10 +28,11 @@
     try { const l = await load("logo.webp"), h = tall ? 120 : 92; g.drawImage(l, (W - l.width * h / l.height) / 2, top, l.width * h / l.height, h) } catch {}
     const n = info().name; g.textAlign = "center"; let y = bot;
     g.fillStyle = "#fff"; fit(g, SHORT, "900 %px BS, Impact, sans-serif", W - 150, 84); g.fillText(SHORT, W / 2, y - 6);
-    g.fillStyle = "#d3cec3"; g.font = "600 34px AR, sans-serif"; g.fillText(o.kind === "card" ? "Make yours. It's free." : "Get yours. It's free.", W / 2, y - 100);
+    g.fillStyle = "#d3cec3"; g.font = "600 34px AR, sans-serif"; g.fillText(o.kind === "card" ? "Make yours. It's free." : o.kind === "page" || o.kind === "app" ? "Free app for 88-98 OBS trucks" : "Get yours. It's free.", W / 2, y - 100);
     g.fillStyle = "#cf1f25"; g.fillRect(75, y - 166, W - 150, 8);
     let low = y - 190; if (n) { g.fillStyle = "#ffd23f"; g.font = "700 32px B6, monospace"; g.fillText((o.kind === "card" ? "BY @" : "@") + n.toUpperCase(), W / 2, low - 10); low -= 62 }
-    if (o.kind !== "card") { g.fillStyle = "#fff"; const t = o.name.toUpperCase(); fit(g, t, "900 %px BS, Impact, sans-serif", W - 130, tall ? 128 : 104); g.fillText(t, W / 2, low - 34); low -= tall ? 160 : 130; g.fillStyle = "#ffd23f"; g.font = "700 30px B6, monospace"; if (o.kind === "badge") { g.fillText("BADGE EARNED", W / 2, low - 6); low -= 46 } }
+    if (o.kind !== "card") { g.fillStyle = "#fff"; if (o.sub2) { g.fillStyle = "#d3cec3"; fit(g, o.sub2, "800 %px AR, sans-serif", W - 130, 42); g.fillText(o.sub2, W / 2, low - 26); low -= 66; g.fillStyle = "#fff" }
+      const [L, z] = wrap(g, String(o.big || o.name).toUpperCase(), W - 130, tall ? 128 : 104, tall ? 3 : 2); for (let i = L.length - 1; i >= 0; i--) { g.fillText(L[i], W / 2, low - 30); low -= z * .94 } low -= 34; const kick = o.kick || (o.kind === "badge" ? "BADGE EARNED" : ""); if (kick) { g.fillStyle = "#ffd23f"; g.font = "700 32px B6, monospace"; g.fillText(kick, W / 2, low - 4); low -= 46 } }
     const im = await load(o.img), y0 = top + (tall ? 160 : 118), bw = W - 110, bh = low - y0 - 16, k = Math.min(bw / im.width, bh / im.height), w = im.width * k, h = im.height * k;
     g.drawImage(im, (W - w) / 2, y0 + (bh - h) / 2, w, h);
     return new Promise(ok => c.toBlob(ok, "image/jpeg", .92));
@@ -41,14 +46,14 @@
   }
 
   /* ---- the words ---- */
-  const cap = (o, w) => { const c = info().caps, k = {card: "c", badge: "b", app: "a"}[o.kind] + (w === "brag" ? "b" : "i"); return w === "none" ? "" : String(c[k] || "").replace("{truck}", o.name).replace("{badge}", o.name) };
+  const cap = (o, w) => { const c = info().caps, k = {card: "c", badge: "b", app: "a", page: "p", show: "s", trip: "t", award: "w"}[o.kind] + (w === "brag" ? "b" : "i"); return w === "none" ? "" : String(c[k] || "").replace("{truck}", o.name).replace("{badge}", o.name).replace("{page}", o.name).replace("{show}", o.show || "the show").replace("{award}", o.name).replace("{run}", o.name) };
   function open(o) {
     shut(); P = {...o, w: "invite"}; const d = document.createElement("div"); d.id = "spost"; d.setAttribute("role", "dialog"); d.setAttribute("aria-modal", "true"); d.setAttribute("aria-labelledby", "sph"); d.tabIndex = -1; const me = info();
-    d.innerHTML = `<div class="spb"><button class="spx" data-sp="x" aria-label="Close">×</button><h2 id="sph">${o.made ? "Card's done.<br>Show it off?" : o.kind === "app" ? "Share<br>the app" : "Share it"}</h2><div id="spv"><p>Making your picture…</p></div>
+    d.innerHTML = `<div class="spb"><button class="spx" data-sp="x" aria-label="Close">×</button><h2 id="sph">${o.made ? "Card's done.<br>Show it off?" : o.kind === "app" ? "Share<br>the app" : o.kind === "page" ? "Send it to<br>a buddy" : o.kind === "award" ? "Show off<br>the win" : "Share it"}</h2><div id="spv"><p>Making your picture…</p></div>
       <p class="spl">Say something</p><div class="spw" role="group" aria-label="Pick your words"><button data-sp="w" data-w="invite" aria-pressed="true">Invite</button><button data-sp="w" data-w="brag" aria-pressed="false">Brag</button><button data-sp="w" data-w="none" aria-pressed="false">No words</button></div><textarea id="spt" rows="4" maxlength="400" aria-label="Your words. Change them if you want">${esc(cap(P, "invite"))}</textarea>
       <p class="spl">Where's it going?</p>
       <button class="spo" data-sp="txt"><i>TXT</i><span><b>Send to a buddy</b><small>Opens your texts with the link ready</small></span></button>
-      <button class="spo" data-sp="fb" data-need disabled><i>FB</i><span><b>Facebook</b><small>${o.page ? "A post they can tap to get here" : "Your picture. The words and link get copied"}</small></span></button>
+      <button class="spo" data-sp="fb" data-need disabled><i>FB</i><span><b>Facebook</b><small>${FIRST(o) ? "A post they can tap to get here" : "Your picture. The words and link get copied"}</small></span></button>
       <button class="spo" data-sp="ig" data-need disabled><i>IG</i><span><b>Instagram or TikTok</b><small>Tall picture. Your words get copied</small></span></button>
       <button class="spo" data-sp="more"><i>•••</i><span><b>Somewhere else</b><small>Messenger, email, anything on your phone</small></span></button>
       <p id="sps" role="status"></p>${me.name ? `<p class="spn">Your link carries <b>@${esc(me.name)}</b>, so you get credit when somebody new signs up.</p>` : `<p class="spn"><b>Want credit when somebody signs up?</b> ${me.signed ? `<a href="#cards-name" data-sp="x">Pick a screen name</a>` : `<a href="#signin" data-sp="x">Sign in</a> and pick a screen name`} first.</p>`}<button class="spc" data-sp="x">${o.made ? "Not now" : "Close"}</button></div>`;
@@ -71,7 +76,7 @@
     if (k === "txt") { location.href = (/iPhone|iPad|iPod/.test(navigator.userAgent) || navigator.maxTouchPoints > 1 && /Mac/.test(navigator.platform) ? "sms:&body=" : "sms:?body=") + encodeURIComponent(both); if (!PHONE) { await copy(both); say("Copied. Paste it in a text or an email.") } did(); return }
     if (k === "ig") return file(o.tall, w.trim(), "Your words are copied. Paste them in your post. For a story, add a link sticker with obsstepbrothers.com/app.");
     if (k === "fb") {
-      if (!o.page) return file(o.post, both, "Your words and link are copied. Paste them in your post so people can tap it.");
+      if (!FIRST(o)) return file(o.post, both, "Your words and link are copied. Paste them in your post so people can tap it.");
       const c = w.trim() ? copy(w.trim()) : Promise.resolve(false);
       if (PHONE && navigator.share) { try { await navigator.share({url: u}); say(await c ? "Your words are copied. Paste them in your post." : "Done."); did() } catch (e) { if (e && e.name !== "AbortError") say("That didn't open. Try Somewhere else.") } return }
       window.open("https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(u), "_blank", "noopener"); say("Your words are copied. Paste them in your post."); did(); return }
@@ -87,6 +92,8 @@
   addEventListener("hashchange", () => { if (P && !/^#share/.test(location.hash)) shut() });
 
   /* ---- the bar on the home page and in My garage ---- */
+  window.obsPostPage = () => { const p = window.obsPage && window.obsPage(); if (!p) return; const tool = !/^(wiring|parts|guide|brands)/.test(p.k), known = PAGES.has(p.k);
+    open({kind: "page", name: p.n, kick: /^parts/.test(p.k) ? "FIND A PART" : tool ? "FREE TOOL" : "FREE GUIDE", page: known ? "s/" + p.k + ".html" : "", hash: known ? "" : "#" + p.k, pic: async () => "share-truck.webp"}) };
   const app = () => open({kind: "app", name: "OBS Builders Guide", page: "", pic: async () => (window.obsMyCard && await window.obsMyCard()) || "share-truck.webp", alt: "share-truck.webp"});
   const bar = () => `<div class="sh-bar"><span class="sh-ic">${ico}</span><span class="sh-t"><b>Share the app with a buddy</b><small>When they sign up, you both get a badge.</small></span><button class="sh-btn" data-sh="go">Share</button></div>`;
   function place() {
@@ -98,7 +105,8 @@
         else { const gout = a.querySelector("#gout"); gout ? gout.after(el) : a.append(el) } }
     }
   }
-  document.addEventListener("click", e => { const b = e.target.closest && e.target.closest('[data-sh="go"],a[href="#share"]'); if (b) { e.preventDefault(); app() } });
+  document.addEventListener("click", e => { if (e.target.closest && e.target.closest("[data-postpage]")) { e.preventDefault(); window.obsPostPage(); return }
+    const b = e.target.closest && e.target.closest('[data-sh="go"],a[href="#share"]'); if (b) { e.preventDefault(); app() } });
   addEventListener("hashchange", () => setTimeout(place, 90));
   let t = 0; new MutationObserver(() => { clearTimeout(t); t = setTimeout(place, 130) }).observe(document.documentElement, {childList: true, subtree: true});
   const css = document.createElement("style");
@@ -106,7 +114,7 @@
 .sh-bar{display:flex;align-items:center;gap:10px}.sh-ic{flex:none;width:36px;height:36px;border-radius:9px;background:#cf1f25;display:grid;place-items:center}.sh-ic svg{width:20px;height:20px;fill:#fff;stroke:#fff;stroke-width:2;stroke-linecap:round}
 .sh-t{flex:1;min-width:0}.sh .sh-t b{display:block;font:700 15px/1.2 AR,system-ui,sans-serif!important;color:#1d1d1f!important;text-transform:none!important;letter-spacing:0!important}.sh .sh-t small{display:block;font:400 12.5px/1.3 AR,system-ui,sans-serif!important;color:#55524c!important;margin-top:2px}
 .sh-btn{flex:none;padding:10px 14px;border:0;border-radius:8px;background:#cf1f25;color:#fff;font:800 13px/1 AR,sans-serif;letter-spacing:.04em;text-transform:uppercase;cursor:pointer}
-html.spopen{overflow:hidden}#spost{position:fixed;inset:0;z-index:2147483645;background:rgba(5,5,7,.8);overflow-y:auto;-webkit-overflow-scrolling:touch;outline:0;color:#1d1d1f}#spost *{box-sizing:border-box}
+header .shpg svg{fill:none!important;stroke-linejoin:round;stroke-linecap:round}header .fav.shpg{margin-left:10px}@media(max-width:899px){header .fav.shpg{margin:0;right:58px}}html.spopen{overflow:hidden}#spost{position:fixed;inset:0;z-index:2147483645;background:rgba(5,5,7,.8);overflow-y:auto;-webkit-overflow-scrolling:touch;outline:0;color:#1d1d1f}#spost *{box-sizing:border-box}
 .spb{position:relative;max-width:460px;margin:calc(22px + env(safe-area-inset-top)) auto 0;min-height:calc(100% - 22px);background:#f3efe6;border-radius:22px 22px 0 0;padding:22px 18px calc(26px + env(safe-area-inset-bottom))}
 #spost h2{font:900 38px/.95 BS,Impact,sans-serif;text-transform:uppercase;margin:0 50px 14px 0;color:#1d1d1f;letter-spacing:0}.spx{position:absolute;right:12px;top:12px;width:46px;height:46px;border:0;background:none;font:400 34px/1 AR,sans-serif;color:#1d1d1f;cursor:pointer}
 #spv{display:grid;place-items:center;height:290px;background:#0b0b0d;border-radius:14px;color:#cfcac0;font:400 15px AR,sans-serif;text-align:center;padding:10px}#spv img{height:270px;width:auto;border-radius:8px;display:block}

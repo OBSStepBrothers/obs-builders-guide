@@ -817,8 +817,11 @@ const goK=k=>{if(STAND.includes(k))openTool(k);else if(location.hash.slice(1)===
 const money=v=>"$"+Math.round(v).toLocaleString("en-US"),amz=u=>/amzn\.to|amazon\.com/.test(u||""),url=u=>/^https?:\/\//.test(u)?u:/^[\w-]+\.(com|net|org)$/.test(u||"")?"https://"+u:null;
 const DISC=`<p class="sm disc">Some of these are affiliate links. As an Amazon Associate, OBS Step Brothers earns from qualifying purchases. That never changes what's listed. These are the parts on the truck.</p>`;
 
+/* what page somebody is on, for Send to a buddy */
+const sendable=k=>favable(k)&&!/^(owner|garage$|new$)/.test(k);window.obsPage=()=>{const k=cur();if(!sendable(k))return null;let n=k;try{n=nm(k)}catch{}return{k,n}};
 /* star in the header */
-function star(){let b=$("fav");if(!b){document.querySelector("header .in").insertAdjacentHTML("beforeend",`<button id="fav" class="fav" data-a="fav" aria-pressed="false">${IC.star}<span>Favorite</span></button>`);b=$("fav")}
+function star(){let b=$("fav");if(!b){document.querySelector("header .in").insertAdjacentHTML("beforeend",`<button id="fav" class="fav" data-a="fav" aria-pressed="false">${IC.star}<span>Favorite</span></button>`);document.querySelector("header .in").insertAdjacentHTML("beforeend",`<button id="shpg" class="fav shpg" data-postpage aria-label="Send this page to a buddy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></svg><span>Send</span></button>`);b=$("fav")}
+ const sp=$("shpg");if(sp)sp.hidden=!sendable(cur());
  const k=cur(),ok=favable(k)&&k!=="home";b.hidden=!ok;if(ok){const on=isFav(k);b.setAttribute("aria-pressed",on);b.setAttribute("aria-label",on?"Remove from favorites":"Add to favorites on the home screen");b.querySelector("span").textContent=on?"Saved":"Favorite"}}
 let recT=0;function rec(){clearTimeout(recT);recT=setTimeout(()=>{const k=cur();if(favable(k)&&k!=="home"&&!/^owner/.test(k))PUT("obslast",[k,nm(k)]);star()},900)}
 
