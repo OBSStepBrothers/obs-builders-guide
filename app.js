@@ -1100,6 +1100,16 @@ const TOPS=new Set(["","home","tools","guide","crew","cards","garage"]);
 const UP=h=>/^wiring-/.test(h)?"wiring":/^parts[-.]/.test(h)?"parts":h==="parts"?"tools":/^(sb|sbj|sbg|sbh)$/.test(h)?"crew":/^(tires|offset|codes|bulbs|lists|maint|ttool)$/.test(h)?"tools":"home";
 let BH=[location.hash.slice(1)];
 addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(BH.length>1&&BH[BH.length-2]===h)BH.pop();else if(BH[BH.length-1]!==h)BH.push(h);if(BH.length>80)BH=BH.slice(-80);bbar()});
+/* the SB button is the garage door opener: red opens it, black closes it and puts you back where you were */
+{const sbn=document.querySelector("nav a.sbn");let from="",busy=0;
+const lab=()=>sbn.setAttribute("aria-label",sbn.hasAttribute("aria-current")?"Close the garage":"OBS Step Brothers");
+new MutationObserver(lab).observe(sbn,{attributes:true,attributeFilter:["aria-current"]});lab();
+sbn.addEventListener("click",e=>{const here=location.hash.slice(1);if(here!=="crew"){from=here||"home";return}
+ e.preventDefault();if(busy)return;busy=1;
+ const go=()=>{busy=0;if(BH.length>1&&BH[BH.length-2]!=="crew")history.back();else location.hash=from&&from!=="crew"?from:"home"},d=$("door");
+ if(matchMedia("(prefers-reduced-motion:reduce)").matches){go();return}
+ d.hidden=false;d.classList.add("up");void d.offsetWidth;d.classList.remove("up");
+ setTimeout(go,900)})}
 window.obsBack=()=>{if(BH.length>1)history.back();else location.hash=UP(location.hash.slice(1))};
 function bbar(){let b=$("backbar");if(!b){b=document.createElement("div");b.id="backbar";b.innerHTML='<button type="button" class="bkb"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2 2 10l8 8"/></svg>Back</button>';b.querySelector("button").onclick=()=>window.obsBack();const hd=document.querySelector("header.band");if(hd)hd.after(b);else document.body.prepend(b)}b.hidden=TOPS.has(location.hash.slice(1))||["home","tools","guide","crew","cards","garage"].some(k=>$("v-"+k)&&!$("v-"+k).hidden)}
 bbar();setTimeout(bbar,0);
