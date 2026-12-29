@@ -310,6 +310,8 @@ draw();ready.then(async()=>{const l=await all("cards");for(const x of l)if(x.c.g
 window.obsCardsReload=async()=>{await ready;const l=await all("cards");for(const x of l)if(x.c&&x.c.g)x.c={...G};BIND.length=0;BIND.push(...l.filter(x=>x&&x.c).sort((a,b)=>b.t-a.t));INBOX=(await all("packs")).filter(p=>p&&p.cards);tally();if(scr==="gal")binder()};
 /* a card someone shared, kept: it becomes one of yours */
 window.obsAddCard=async(k,from)=>{await ready;const p=readPack({obspack:1,id:"s",cards:[k]},true);if(!p)return false;const id="sh_"+Date.now().toString(36)+Math.random().toString(36).slice(2,6),x={id,c:p.cards[0].c,look:p.cards[0].look,t:Date.now(),src:{name:"Shared with you",from:String(from||"").slice(0,26)},nu:true};BIND.unshift(x);await put("cards",id,x);tally();if(scr==="gal")binder();return id};
+/* a card saved from the map arrives as a sealed pack to rip open */
+window.obsAddPack=async x=>{await ready;const p=readPack(x,true);if(!p)return false;if(INBOX.some(y=>y.id===p.id)||BIND.some(y=>y.id===`pk_${p.id}_0`))return "have";INBOX=[p,...INBOX];await put("packs",p.id,p);tally();if(scr==="gal")binder();return true};
 window.obsCheck=k=>{const p=readPack({obspack:1,id:"s",cards:[k]},true);return p?p.cards[0]:null};
 /* community packs from the Control room join the packs waiting to be ripped */
 window.obsPacksReload=async()=>{await ready;await loadOurs();tally();if(scr==="gal")binder()};
