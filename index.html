@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#1d1d1f"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="OBS Builders"><link rel="icon" href="icon-192.png">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#1d1d1f"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="OBS Builders"><link rel="icon" href="icon-192.png">
 <title>OBS Step Brothers Ultimate Builders Guide</title>
 <meta name="claude:search" content="Guide and tool for building a 1988-98 Chevrolet or GMC OBS (GMT400) truck. Tap a part of the truck to learn it, see how low it sits, check wheel, tire and offset fit, and keep build lists. Turn a truck photo into a foil trading card and rip it from a pack. The OBS Step Brothers section has the crew, latest episode and show schedule behind a garage door. Also called a stance visualizer or lowering guide.">
 
@@ -545,6 +545,9 @@ header .fav[aria-pressed=true] svg{fill:#1d1d1f!important;stroke:#1d1d1f!importa
 #prt .pcard a.pb.red{background:#cf1f25!important;border-color:#cf1f25;color:#fff!important}
 #prt .pcard a.pso{display:inline-block!important;padding:7px 12px!important;border:1.5px solid #8a857b;border-radius:16px!important;background:#faf8f3!important;color:#1d1d1f!important;font:700 12.5px/1 AR,sans-serif;box-shadow:none!important;width:auto!important}
 #prt .pcard a:hover{filter:brightness(.95)}
+/* home screen app on iPhone: the black header reaches up under the clock and battery, so the logo never sits under the status bar */
+header{padding-top:env(safe-area-inset-top,0px)!important}
+html{background:#141416}
 </style>
 <footer class="band"><div class="in"><p>By OBS Step Brothers, whose own parts are listed here too. Prices and specs were read from the linked pages on <span id="cd"></span> and can change. Confirm fitment with the maker before ordering. Brand names belong to their owners, and a listing does not mean they endorse this app. <a href="#brands" style="color:inherit">For brands</a></p></div></footer>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])'))c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex]?.textContent||''}).observe(document,{childList:true,subtree:true})</script>
