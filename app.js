@@ -810,7 +810,7 @@ const nm=k=>{if(SHORT[k]&&k!=="wiring-truck"&&k!=="sb")return SHORT[k];if(k==="s
  if(/^parts/.test(k)){const z=PZ.find(x=>"parts-"+x[0]===k.split(".")[0]);return z?z[1]+" parts":"Find a part"}
  let h=null;try{h=document.querySelector(`#v-${CSS.escape(k)} h1`)}catch{}return h?h.textContent.trim():k};
 const cur=()=>sheet||location.hash.slice(1)||"home";
-const favable=k=>!["home","cards","crew","tools","area","lists",""].includes(k)&&!/^(map|cards-|control|signin|privacy|acct-|take=|install$|badges$|show=|showpage=|award=)/.test(k);
+const favable=k=>!["home","cards","crew","tools","area","lists",""].includes(k)&&!/^(map|cards-|control|signin|privacy|acct-|take=|install$|badges$|show=|showpage=|stop=|award=)/.test(k);
 const DEF=[["tires","Tire size"],["wiring-rough","Runs rough"],["wiring","Fix it"],["codes","Glove box code and VIN lookup"]];
 const favs=()=>J("obsfav",DEF).map(f=>f[0]==="codes"?[f[0],"Glove box & VIN",...f.slice(2)]:f),isFav=k=>favs().some(f=>f[0]===k);
 const goK=k=>{if(STAND.includes(k))openTool(k);else if(location.hash.slice(1)===k)route(true);else location.hash=k};
