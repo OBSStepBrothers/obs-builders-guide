@@ -1,3 +1,4 @@
+/* No timer: it only looks when the app comes back on screen, once a minute at most, so it costs almost no battery or data. */
 /* When someone comes back to the app, see if a newer version is out and refresh to it in the same spot.
    Never refreshes over something half done: typing, picking a photo, scanning, signing in or making a card. Those get a small bar instead. */
 (()=>{
@@ -17,7 +18,7 @@
     b.style.cssText="position:fixed;left:50%;transform:translateX(-50%);bottom:calc(96px + env(safe-area-inset-bottom));z-index:99999;display:flex;align-items:center;gap:14px;white-space:nowrap;background:#1d1d1f;color:#fff;border-radius:14px;padding:9px 9px 9px 16px;font:600 15px AR,Archivo,sans-serif;box-shadow:0 6px 20px #0006";
     b.lastChild.style.cssText="min-height:44px;border:0;border-radius:10px;background:#ffd23f;color:#1d1d1f;font:800 15px AR,Archivo,sans-serif;padding:0 16px;cursor:pointer";b.lastChild.onclick=()=>go(v);document.body.appendChild(b)};
   async function check(){
-    if(document.hidden||running||Date.now()-last<1000)return;running=true;last=Date.now();
+    if(document.hidden||running||Date.now()-last<60000)return;running=true;last=Date.now();
     try{const r=await fetch("/version.json?"+Date.now(),{cache:"no-store"});if(!r.ok)return;const v=(await r.json()).v;
       if(!v||v===V){return}
       if(hold())bar(v);else if(get("obsupd")!==v)go(v); // one try for each version, so it can never loop
