@@ -521,7 +521,9 @@ header .logo span small{font-family:B6!important;font-weight:400!important;font-
 body.dk #v-home .hm>:is(#hx,#hdoors,#harh,#hlook,#htruck,#hlists,#hmine):not(:empty){background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0 0 6px!important}
 body.dk #v-home #hareas{background:transparent!important;border:0!important;padding:0!important}
 #hx .seek::before{content:"LOOK IT UP";display:block;font:700 9px B6;letter-spacing:.14em;color:var(--ts);margin-bottom:5px}
-#hx .seek .sgo{top:calc(50% + 7px)}
+.seek{scroll-margin-top:110px}#sq{color-scheme:light}.sqw{position:relative}.sqw input{display:block}
+/* GO sits in the search bar itself, so open results never move it */
+#hx .seek .sgo{top:50%}
 #hfav{margin-top:16px}
 /* bottom bar like the mockup */
 @media(max-width:899px){header nav a{font-size:9px!important}header nav a[aria-current]{box-shadow:inset 0 3px 0 var(--red)}}
