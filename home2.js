@@ -9,6 +9,8 @@ const J=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catc
 let UPD=[
  {d:"2026-12-29",n:"December 29, 2026",l:[
   ["crew","Welcome to the AMD Garage","The Step Brothers area is now a real garage. Tap the SB button","Step Brothers"],
+  ["clubs","Clubs and groups","Find a club, join it, and go in on a group order","Map"],
+  ["allshows","Every 2027 show","Every custom truck and car show we could find, by month and state","Shows"],
   ["shows","Show calendar","Where we'll be in 2027 and the shows we partner with","Shows"],
   ["badges","Badge case","Earn badges at shows and in the app","My garage"],
   ["map","Shows on the map","Partner shows get their own pin","Map"]]},
