@@ -7,6 +7,10 @@ const J=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catc
 
 /* ---------- what's new: add a date block on top each time something goes in ---------- */
 let UPD=[
+ {d:"2026-12-30",n:"December 30, 2026",l:[
+  ["map","Show signs on the map","Real roadside signs mark the shows we're headed to","Map"],
+  ["my-club","Show off your truck club","Add your club and it goes on your pin and your cards","Garage"],
+  ["settings","A cleaner garage","The map and your badges come first. Your account moved to Settings","Garage"]]},
  {d:"2026-12-29",n:"December 29, 2026",l:[
   ["crew","Welcome to the AMD Garage","The Step Brothers area is now a real garage. Tap the SB button","Step Brothers"],
   ["clubs","Clubs and groups","Find a club, join it, and go in on a group order","Map"],
@@ -40,7 +44,7 @@ let UPD=[
 ];
 /* posts from the owner's Control room arrive here and go on top */
 const BASE=UPD.map(u=>({...u,l:[...u.l]}));window.obsUPD=()=>BASE;
-window.obsNews=posts=>{const g=BASE.map(u=>({...u,l:[...u.l]}));for(const p of posts){if(!/^\d{4}-\d\d-\d\d$/.test(p.d))continue;let u=g.find(x=>x.d===p.d);if(!u){u={d:p.d,n:p.n||p.d,l:[]};g.push(u)}if(!u.l.some(x=>x[1]===p.l[1]))u.l.unshift(p.l)}g.sort((a,b)=>a.d<b.d?1:a.d>b.d?-1:0);UPD=g;banner();if(location.hash==="#new")window.newV()};
+window.obsNews=posts=>{const g=BASE.map(u=>({...u,l:[...u.l]}));for(const p of posts){if(!/^\d{4}-\d\d-\d\d$/.test(p.d))continue;let u=g.find(x=>x.d===p.d);if(!u){u={d:p.d,n:p.n||p.d,l:[]};g.push(u)}if(!u.l.some(x=>x[1]===p.l[1]))u.l.unshift(p.l)}g.sort((a,b)=>a.d<b.d?1:a.d>b.d?-1:0);UPD=g;banner();navNews();if(location.hash==="#new")window.newV()};
 const NEWK="obsnewseen",isNew=()=>(localStorage.getItem(NEWK)||"")<UPD[0].d;
 window.newV=()=>{$("newout").innerHTML=`<div class="phead" style="--img:url(door-learn.webp)"><div class="phi" data-px=".18"></div><div class="pht"><p class="kick">Updates</p><h1>What's new</h1><p>Everything we've added, newest first. Tap a line to go straight to it.</p></div></div>
  ${UPD.map(u=>`<section class="nwd"><h2>${esc(u.n)}</h2><ul>${u.l.map(([v,t,s,where])=>`<li><a href="#${esc(v)}"><span><b>${esc(t)}</b><small>${esc(s)} · ${esc(where)}</small></span><i aria-hidden="true">›</i></a></li>`).join("")}</ul></section>`).join("")}
@@ -67,6 +71,18 @@ function doors(){const hx=$("hx");if(!hx||$("hdoors"))return;const d=document.cr
  d.innerHTML=`<h2>What are you here to do?</h2><p>Pick one. Everything else is a tap away from inside.</p><div class="dg">${DOORS.map(([v,n,s],i)=>`<a class="door sh" href="#${v}"><small class="shl">Sheet 02-${"ABCDEF"[i]}</small><b>${n}</b><span class="dsub">${s}</span><span class="dic" aria-hidden="true"><img src="dr-${({guide:"learn",wiring:"fix",build:"build",parts:"parts"})[v]}.webp" alt="" loading="lazy"></span><span class="dopen">Open</span></a>`).join("")}</div>`;
  hx.after(d);const ar=$("hareas");if(ar&&!$("harh")){const t=document.createElement("div");t.id="harh";t.innerHTML=`<h2>Or start from a part of the truck</h2><p>How it works, what goes wrong, what changes and where to get parts, all in one place.</p>`;ar.before(t)}px()}
 
+/* ---------- the red number on an icon ----------
+   Garage: things that need them (acct.js). Cards: unopened packs. Tools, SB and Learn: new things added since they last opened it. */
+function navN(k,n,lab){const a=document.querySelector(`nav a[href="#${k}"]`);if(!a)return;let b=a.querySelector(".nb");if(!b){b=document.createElement("span");b.className="nb";const s=a.querySelector("svg");s?s.after(b):a.append(b)}b.textContent=n>9?"9+":n;b.hidden=!n;a.setAttribute("aria-label",lab)}
+window.obsNav=navN;
+const SECT=v=>/^(parts|tires|offset|codes|bulbs|lists|maint|ttool|tools|builder)/.test(v)?"tools":/^(crew|sb|sbj|sbg|sbh|shows|allshows|showpage)/.test(v)?"crew":/^(guide|wiring|area)/.test(v)?"guide":"",SN={tools:"Tools",crew:"OBS Step Brothers",guide:"Learn"},NSK="obsnavseen";
+const nkey=(d,x)=>d+"|"+x[1],nseen=()=>{const v=J(NSK,null);if(v)return new Set(v);const all=UPD.flatMap(u=>localStorage.getItem(NEWK)&&u.d>="2026-12-30"?[]:u.l.map(x=>nkey(u.d,x)));try{localStorage.setItem(NSK,JSON.stringify(all))}catch{}return new Set(all)};
+const fresh=k=>{const s=nseen();return UPD.flatMap(u=>u.l.filter(x=>SECT(x[0])===k&&!s.has(nkey(u.d,x))).map(x=>[u.d,x]))};
+const nput=L=>{const s=nseen();L.forEach(([d,x])=>s.add(nkey(d,x)));const live=new Set(UPD.flatMap(u=>u.l.map(x=>nkey(u.d,x))));try{localStorage.setItem(NSK,JSON.stringify([...s].filter(x=>live.has(x))))}catch{}};
+function navNews(){for(const k in SN){const n=fresh(k).length;navN(k,n,n?`${SN[k]}, ${n} new`:SN[k])}const g=+localStorage.getItem("obsalerts")||0;navN("garage",g,g?`Garage, ${g} to check`:"Garage")}
+/* opening the section shows what's new at the top, and clears its number. Going straight to the new page clears that one */
+function navVisit(){const h=location.hash.slice(1),d=h.split(".")[0];document.querySelectorAll(".nwstrip").forEach(e=>e.remove());if(h in SN){const L=fresh(h),v=$("v-"+h);if(L.length&&v){const s=document.createElement("div");s.className="nwstrip";s.innerHTML=`<b class="nh">New in here</b>`+L.map(([,x])=>`<a href="#${esc(x[0])}"><span><b>${esc(x[1])}</b><small>${esc(x[2])}</small></span><i>›</i></a>`).join("");const at=h==="crew"?v.querySelector("#hero")||v.firstElementChild:h==="tools"?v.querySelector("h1"):null;at?at.after(s):v.prepend(s);nput(L)}}else if(SECT(h)){const L=fresh(SECT(h)).filter(([,x])=>x[0]===h||x[0]===d);if(L.length)nput(L)}navNews()}
+addEventListener("hashchange",()=>setTimeout(navVisit,30));setTimeout(navVisit,400);
 /* ---------- unopened packs: a badge on Cards ---------- */
 async function badge(){const a=document.querySelector('nav a[href="#cards"]');if(!a)return;let n=0;try{const o=J("obspk",[]);let pk=[];try{pk=(await(await fetch("packs.json",{cache:"no-cache"})).json()).packs||[]}catch{}const ids=new Set([...pk.map(p=>p.id),...(window.OBSDBP||[]).map(p=>p.id)]);n=[...ids].filter(i=>!o.includes(i)).length;n=Math.max(n,+localStorage.getItem("obswait")||0)}catch{}
  let b=a.querySelector(".nb");if(!b){b=document.createElement("span");b.className="nb";a.querySelector("svg").after(b)}b.textContent=n>9?"9+":n;b.hidden=!n;a.setAttribute("aria-label",n?`Cards, ${n} unopened pack${n>1?"s":""}`:"Cards")}
