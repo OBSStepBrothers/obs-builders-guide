@@ -140,5 +140,5 @@ function onRoute(){bgLayer();homeBtn();const h=location.hash.slice(1)||"home";if
 addEventListener("hashchange",()=>setTimeout(onRoute,0));
 addEventListener("storage",e=>{if(e.key==="obsgarage"||e.key==="obsmine")hero()});
 document.addEventListener("visibilitychange",()=>{if(!document.hidden){badge();if(!$("v-home").hidden)hero()}});
-onRoute();setInterval(()=>{if(!document.hidden)badge()},60000);
+onRoute();setInterval(()=>{if(!document.hidden)badge()},900000);
 })();
