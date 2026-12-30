@@ -10,6 +10,9 @@ let UPD=[
  {d:"2026-12-29",n:"December 29, 2026",l:[
   ["crew","Welcome to the AMD Garage","The Step Brothers area is now a real garage. Tap the SB button","Step Brothers"],
   ["clubs","Clubs and groups","Find a club, join it, and go in on a group order","Map"],
+  ["wiring-h-tuck","Will my wheels tuck?","How to tell before you buy","Learn"],
+  ["wiring-h-lugs","Lug nuts, studs and bearings","The right numbers at the parts counter","Learn"],
+  ["wiring-h-gears","Gears, sticks and swaps","Rear end codes, manual transmissions, Camaro IRS and electric","Learn"],
   ["allshows","Every 2027 show","Every custom truck and car show we could find, by month and state","Shows"],
   ["shows","Show calendar","Where we'll be in 2027 and the shows we partner with","Shows"],
   ["badges","Badge case","Earn badges at shows and in the app","My garage"],
@@ -81,8 +84,11 @@ window.buildV=()=>{$("buildout").innerHTML=`<div class="phead" style="--img:url(
  <section class="bgp"><h2>From here you can also</h2><div class="xd">${DOORS.filter(d=>d[0]!=="build").map(([v,n,s,img])=>`<a href="#${v}" style="--img:url(${img})"><b>${n}</b><span>${s}</span></a>`).join("")}</div></section>`;px()};
 
 /* page photos at the top of Learn, Fix and Parts */
-function heads(){for(const[id,img,k,t,s]of[["v-guide","door-learn.webp","Learn","Know your truck","History, factory specs, sizes and how it all works."],["v-wiring","door-fix.webp","Fix","Something's wrong","Find out why, then trace the wire."],["v-parts","door-parts.webp","Parts","Where to get it","What it looks like, what it does and about what it costs."]]){const m=$(id);if(!m||m.querySelector(":scope>.phead"))continue;const d=document.createElement("div");d.className="phead";d.style.setProperty("--img",`url(${img})`);d.innerHTML=`<div class="phi" data-px=".18"></div><div class="pht"><p class="kick">${k}</p><h2>${t}</h2><p>${s}</p></div>`;m.prepend(d)}}
+function heads(){for(const[id,img,k,t,s]of[["v-guide","door-learn.webp","Learn","Know your truck","History, factory specs, sizes and how it all works."],["v-wiring","door-fix.webp","Fix","Something's wrong","Find out why, then trace the wire."],["v-parts","door-parts.webp","Parts","Where to get it","What it looks like, what it does and about what it costs."]]){const m=$(id);if(!m||m.querySelector(":scope>.phead"))continue;const d=document.createElement("div");d.className="phead";d.style.setProperty("--img",`url(${img})`);d.innerHTML=`<div class="phi" data-px=".18"></div><div class="pht"><p class="kick">${k}</p><h2>${t}</h2><p>${s}</p></div>`;m.prepend(d)}wHead()}
 
+/* the guides, history and specs live beside the wiring pages, but they're for learning, so they wear the Learn header */
+function wHead(){const d=document.querySelector("#v-wiring>.phead");if(!d)return;const L=/^wiring-(h-|truck)/.test(location.hash.slice(1));if(d.dataset.l===String(L))return;d.dataset.l=L;d.style.setProperty("--img",`url(${L?"door-learn":"door-fix"}.webp)`);d.querySelector(".kick").textContent=L?"Learn":"Fix";d.querySelector("h2").textContent=L?"Know your truck":"Something's wrong";d.querySelector("p:last-child").textContent=L?"History, factory specs and how it all works.":"Find out why, then trace the wire."}
+addEventListener("hashchange",()=>setTimeout(wHead,30));setTimeout(wHead,300);setTimeout(wHead,1500);
 /* ---------- one shop photo behind everything; the page scrolls over it ---------- */
 const DARK=new Set(["home","area","tools","lsp","sb","sbj","sbg","sbh","ttool","maint","build","new","parts","garage","wiring"]);
 function bgLayer(){let b=$("bgimg");if(!b){b=document.createElement("div");b.id="bgimg";b.setAttribute("aria-hidden","true");document.body.prepend(b)}
