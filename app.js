@@ -505,7 +505,7 @@ function crew(){const D=NEWS||{},e=D.latest,n=new Date();n.setHours(0,0,0,0);
  const sh=(D.shows||[]).filter(s=>!s.from||dayOf(s.to||s.from)>=n),yr=(sh.find(s=>s.from)||{}).from?.slice(0,4)||"";
  $("cep").innerHTML=e&&okU(e.url)?`<a class="ep" href="${okU(e.url)}" target="_blank" rel="noopener"><span class="scr">${e.img?`<img src="${esc(e.img)}" alt="" onerror="this.remove()">`:""}<i class="ply"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></i></span><span class="tx"><small>Latest episode</small><b>${esc(e.title)}</b><u>Watch on YouTube</u></span></a>${okU(e.all)?`<p class="alle">${ext(e.all,"See every episode, newest first")}</p>`:""}`:`<p class="noep">${ext(YT,"Watch the latest on YouTube","bb")}</p>`;
  const b=(D.builds||[])[0];$("bigb").innerHTML=b?`<small>Now building</small><b>${esc(b.name)}</b><p>${esc(b.note)}</p>${okU(b.url)?ext(b.url,"Follow the build","bb"):""}`:"";
- $("crw").innerHTML="<span>Follow us</span>"+(D.crew||[]).map(c=>{const l=((c.links||[]).find(x=>x[0]==="Instagram")||(c.links||[])[0]||[])[1];return okU(l)?ext(l,esc(c.name)):""}).join("");;
+
  $("prs").hidden=!(D.press&&okU(D.press.url));if(D.press)$("prl").href=$("prl2").href=D.press.url;
  window.obsTour?.().catch(()=>{});$("tyr").textContent=yr;
  $("mine").innerHTML=SBSHOP.filter(x=>["fog-light-shrouds","88-94-obs-dash-speaker-grille","1988-1998-quad-headlight-h4-conversion"].includes(x[0])).map(([u,n,w,p])=>ext("https://shop-obssb.bigcartel.com/product/"+u,`<img src="sbp-${u}.webp" alt="" loading="lazy" width="520" height="520"><b>${n}</b><span>${w}</span><em>${p}<i> on our shop</i></em>`)).join("");
