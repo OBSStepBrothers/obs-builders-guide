@@ -1,4 +1,4 @@
-/* Put the app on the home screen or desktop.
+/* Put the guide on the home screen or desktop.
    Android and computer Chrome/Edge: a real Install button (the browser's own prompt).
    iPhone/iPad: Apple allows no button, so picture steps. In-app browsers (Facebook, Instagram, TikTok): open in the real browser first.
    A home-page card plus a page at #install that can be texted to testers. Nothing is sent anywhere. */
@@ -53,7 +53,7 @@
       ${step(3, I.ok, "It opens in its own window", "And shows up with your programs")}</ol>`;
   }
   const head = () => phone ? "Put it on your home screen" : "Put it on your computer";
-  const why = phone ? "Opens full screen with one tap, like any other app. Free. Nothing to download from a store." : "Opens in its own window with one click, like a program. Free. Nothing to download from a store.";
+  const why = phone ? "Opens full screen with one tap, like anything else on your phone. Free. Nothing to download from a store." : "Opens in its own window with one click, like a program. Free. Nothing to download from a store.";
 
   /* home-page card */
   function card() {
@@ -77,7 +77,7 @@
     o.innerHTML = `<div class="ins-in"><div class="ins-pt"><button class="ins-back" data-ins="close" aria-label="Back">&larr;</button><span><small>OBS Step Brothers · Ultimate Builders Guide</small><b>${head()}</b></span></div>
       <div class="ins-card big"><div class="ins-top"><img src="icon-192.png" alt="" width="64" height="64"><span><b>OBS Builders</b><small>${why}</small></span></div><div class="ins-body">${steps()}</div></div>
       <p class="ins-small">Sign in once on each phone or computer you use, and your garage and cards follow you.</p>
-      <a class="ins-btn ghost" href="#" data-ins="close">Go to the app</a></div>`;
+      <a class="ins-btn ghost" href="#" data-ins="close">Go to the guide</a></div>`;
   }
   function paint() { const c = $("hinst"); if (c) { const open = !c.querySelector(".ins-body").hidden; c.replaceWith(card()); if (open) toggle(true) } if ($("insov")) page() }
   function toggle(v) { const c = $("hinst"); if (!c) return; const bd = c.querySelector(".ins-body"), b = c.querySelector("[data-ins=open]"); bd.hidden = !v; if (b) { b.setAttribute("aria-expanded", v); b.textContent = v ? "Hide" : "How" } }

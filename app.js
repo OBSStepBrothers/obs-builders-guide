@@ -159,14 +159,17 @@ function svgFront(){const g=geo(),{hub,xi,xo,R,r,bx,f,gap,Hh,sd}=g,b=44,Z=z=>(b-
  return `<svg viewBox="-47 ${(Math.min(0,+Z(lip+17))-1)} 94 ${b+6-(Math.min(0,+Z(lip+17))-1)}" role="img" aria-label="Front suspension seen from ahead of the truck"><rect x="-47" y="${b}" width="94" height="6" fill="#101114"/><rect x="-15" y="${Z(13.4-f)}" width="30" height="4.4" rx="1" fill="#27323a" stroke="${INKC}" stroke-width=".6"/>${half(-1)}${half(1)}${gap<-.1?lab(0,+Z(lip+8),`Tire is ${q4(gap)} up inside the fender`,{s:2.6}):lab(0,+Z(lip+8),`${q4(gap)||"0 in"} between tire and lip`,{s:2.6})}${d}</svg>`}
 const pk=p=>Math.abs(p)<.06?"right at the lip":`${q4(p)} ${p>0?"outside":"inside"} the lip`;
 /* ---------- one connected page ---------- */
-const link=p=>`<a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(host(p.u))}</a>`;
+/* Only businesses that pay for placement get a link out. Everybody else's part, number, price and specs stay. Add a website here when a sponsor signs up. */
+const PAID=/^(autometaldirect\.com|lgbilletusa\.com|levelrideairsuspension\.com|amzn\.to|amazon\.com|obsstepbrothers\.com|shop-obssb\.bigcartel\.com)$/;
+const paid=u=>{try{return PAID.test(host(u))}catch{return false}};
+const link=p=>paid(p.u)?`<a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(host(p.u))}</a>`:"";
 const nm=p=>p.pn?(p.pn.startsWith(p.b)?p.pn:p.b+" "+p.pn):p.b+" "+p.n.charAt(0).toLowerCase()+p.n.slice(1);
 const BED={step:"Sportside",short:"short bed Fleetside",long:"long bed Fleetside",dually:"dually long bed"};
 const truckName=()=>((S.cab==="crew"?"crew cab ":"")+(BED[S.bed]||BED.short)).replace(/^./,c=>c.toUpperCase());
 const bt=(a,v,n,on,c="chip")=>`<button class="${c}" data-a="${a}" data-v="${v}" aria-pressed="${!!on}">${n}</button>`;
 const lk=(a,v,n)=>`<button class="lnk" data-a="${a}" data-v="${v}">${n}</button>`;
 const qi=v=>q4x(v)||"0 in", W=s=>way(s), tname=w=>w.f===w.r?w.f:`${w.f} front, ${w.r} rear`;
-const row=p=>`<div class="prow"><b>${esc(p.b)} ${p.pn?esc(p.pn):""}</b> ${ad([p.id])?'<span class="tag">Sponsored</span>':""}<span>${esc(p.n)}${KEYL[p.id]?". "+KEYL[p.id]:""}</span><details class="who" data-c="d-${p.id}"><summary>Specs and source</summary>${p.s.length?`<ul>${p.s.map(([a,b])=>`<li>${esc(a)}: ${esc(b)}</li>`).join("")}</ul>`:""}${p.w?`<p>${esc(p.w)}</p>`:""}<p>${p.p!=null?`${money(p.p)} when checked on ${CHECKED}. `:""}${link(p)}</p></details></div>`;
+const row=p=>`<div class="prow"><b>${esc(p.b)} ${p.pn?esc(p.pn):""}</b> ${ad([p.id])?'<span class="tag">Sponsored</span>':""}<span>${esc(p.n)}${KEYL[p.id]?". "+KEYL[p.id]:""}</span><details class="who" data-c="d-${p.id}"><summary>Specs and details</summary>${p.s.length?`<ul>${p.s.map(([a,b])=>`<li>${esc(a)}: ${esc(b)}</li>`).join("")}</ul>`:""}${p.w?`<p>${esc(p.w)}</p>`:""}<p>${p.p!=null?`${money(p.p)} when checked on ${CHECKED}. `:""}${link(p)}</p></details></div>`;
 
 /* ---------- does it work ---------- */
 /* tallest tire to run on a lowered 2WD, owner rule. .1 covers rounding */
@@ -291,7 +294,7 @@ const SEC=[
  <h4>Try a length, per side</h4><div class="lens">${[0,...NAL].map(v=>{const p=b-v;return `<button data-a="na" data-v="${v}" aria-pressed="${naE()===v}"><b>${v?armIn(v)+" shorter":"Factory"}</b><span class="${t&&p>.05?"no":""}">${!t?pk(p):p>.3?`${tucks()?"Hits by":"Sticks out"} ${qi(p)}`:p>.05?"Tight":"Tucks"}</span></button>`}).join("")}</div>
  <label class="str"><b>Now turn the wheel</b><input type="range" id="steer" min="0" max="35" value="${S.steer}" aria-label="Steering angle"></label><p class="sm" id="stx">${steerT()}</p>
  <p><b>If it's going to tuck, plan on trimming the inner fender.</b> Upper and lower arms get shortened together, the tie rods get adjusted to match, and it has to be aligned.</p><details class="illd"><summary>Where the inner fender gets trimmed</summary><figure class="ill"><img src="sus-trim.webp" alt="A lowered front wheel turned to full lock. The inner fender liner behind the tire is red." loading="lazy" width="900" height="660"><figcaption>Red: the inner fender, behind the tire and toward the back of the wheel well, where a tucked tire rubs at full lock. The painted fender stays. Illustration.</figcaption></figure></details>
- ${naE()?`<details class="who" data-c="mk"><summary>Who makes arms ${armIn(naE())} or more narrower</summary>${mk.map(a=>`<div class="prow"><b>${esc(a.b)}</b><span>${armIn(a.i)} per side. ${/^Factory/.test(a.on)?"Bolts in with factory or lowering springs":"Needs coilovers in place of your springs"}. ${a.id==="ihc"?"Also lowers it 3 in.":a.id==="cpp"?"Doesn't lower it.":a.id==="sfc"?"Also lowers it 2 in.":""} <a href="${esc(a.u)}" target="_blank" rel="noopener">Details</a></span></div>`).join("")}</details>`:""}
+ ${naE()?`<details class="who" data-c="mk"><summary>Who makes arms ${armIn(naE())} or more narrower</summary>${mk.map(a=>`<div class="prow"><b>${esc(a.b)}</b><span>${armIn(a.i)} per side. ${/^Factory/.test(a.on)?"Bolts in with factory or lowering springs":"Needs coilovers in place of your springs"}. ${a.id==="ihc"?"Also lowers it 3 in.":a.id==="cpp"?"Doesn't lower it.":a.id==="sfc"?"Also lowers it 2 in.":""}</span></div>`).join("")}</details>`:""}
  <details class="who" data-c="mv"><summary>Some arms move the wheel forward too</summary><p>The factory wheel sits a little toward the back of the fender opening. Choppin' Block says its arms move it forward to center it. CPP says theirs don't, because it changes the steering. Ask about bump steer either way.</p></details>
  `}],
 ["rear","Rear: will it fit?",()=>{const k=rk();return k.v[0]},()=>rearHTML()],
@@ -492,7 +495,7 @@ pull();
 
 /* ---------- the Step Brothers section ----------
    Everything that changes lives in hub.json, a tiny file. It's read fresh each time the section opens, and the last
-   good copy is kept so there's always something to show with no signal. Nothing here needs an app update. */
+   good copy is kept so there's always something to show with no signal. Nothing here needs a guide update. */
 const HK="obshub",YT="https://www.youtube.com/@CarportCustoms";let NEWS=null;
 const LINKS=[["Website","obsstepbrothers.com","https://www.obsstepbrothers.com"],["Shop","Fog light shrouds, speaker grilles","https://shop-obssb.bigcartel.com"]];
 const okU=u=>/^https?:\/\//.test(u||"")?esc(u):"",ext=(u,x,c="")=>`<a${c&&` class="${c}"`} href="${okU(u)}" target="_blank" rel="noopener">${x}</a>`;
@@ -513,11 +516,11 @@ function crew(){const D=NEWS||{},e=D.latest,n=new Date();n.setHours(0,0,0,0);
  // every business we list: website, directions, socials (from each company's own website)
  const PT=[["Auto Metal Direct","The replacement parts and photos in Find a part come from AMD, with their permission. Thank you.","#parts","https://www.autometaldirect.com/","3348 Gateway Centre Pkwy, Gainesville, GA","",[["Instagram","https://www.instagram.com/autometaldirect/"],["Facebook","https://www.facebook.com/AutoMetalDirect/"],["YouTube","https://www.youtube.com/@autometaldirect"],["TikTok","https://www.tiktok.com/@autometaldirect"],["X","https://x.com/autometaldirect"]]],
   ["LG Billet USA","Billet aluminum parts for OBS trucks, machined in the USA. They also carry Spare Time Billet.","#parts-billet","https://www.lgbilletusa.com/","4234 E University Dr, Phoenix, AZ 85034","480-590-2537",[["Instagram","https://www.instagram.com/lgbilletusa/"],["Facebook","https://www.facebook.com/LGBilletUSA/"],["YouTube","https://www.youtube.com/channel/UCtvull6xVUuZWA465DwyZqw"],["TikTok","https://www.tiktok.com/@lgbilletusa"],["Pinterest","https://www.pinterest.com/lgbilletusa/"]]]];
- $("prt").innerHTML=PT.map(([n,w,inapp,web,addr,tel,so])=>`<div class="pcard"><b>${n}</b><span>${w}</span><div class="pbtn">${inapp?`<a class="pb" href="${inapp}">Their parts in the app</a>`:""}${X(web,"Website","pb red")}${X(gm(addr),"Directions","pb")}${tel?`<a class="pb" href="tel:${tel.replace(/\D/g,"")}">Call</a>`:""}</div><div class="psos">${so.map(([t,u])=>X(u,t)).join("")}</div></div>`).join("")+`<div class="soon"><b>More coming</b><span>More partners we work with will show up here.</span></div>`;}
+ $("prt").innerHTML=PT.map(([n,w,inapp,web,addr,tel,so])=>`<div class="pcard"><b>${n}</b><span>${w}</span><div class="pbtn">${inapp?`<a class="pb" href="${inapp}">Their parts in the guide</a>`:""}${X(web,"Website","pb red")}${X(gm(addr),"Directions","pb")}${tel?`<a class="pb" href="tel:${tel.replace(/\D/g,"")}">Call</a>`:""}</div><div class="psos">${so.map(([t,u])=>X(u,t)).join("")}</div></div>`).join("")+`<div class="soon"><b>More coming</b><span>More partners we work with will show up here.</span></div>`;}
  $("flw").innerHTML=LINKS.map(([a,b,u])=>ext(u,`<b>${a}</b><span>${b}</span>`)).join("")}
 try{NEWS=JSON.parse(localStorage.getItem(HK))}catch{}
-/* Where the app looks for news, on its own, each time this section opens or the app comes back to the front.
-   1. hub: builds, crew, shows and numbers. Set HUB_URL to the copy on our website once there is one; until then it's the file beside the app.
+/* Where the guide looks for news, on its own, each time this section opens or the guide comes back to the front.
+   1. hub: builds, crew, shows and numbers. Set HUB_URL to the copy on our website once there is one; until then it's the file beside the guide.
    2. feed: YouTube's own list of newest uploads for the channel. The installed app can read it directly. A test page in a browser can't, so it
       quietly falls back to the episode named in the hub file.
    Whatever loads is kept on the phone, so the last good copy shows with no signal. */
@@ -558,7 +561,7 @@ window.obsLook=c=>{const go=()=>{location.hash="builder"};if(c.mine){ACT.mode("g
 $("ways").innerHTML=[["Drop spindles","Move the wheel up on the truck. The arms stay where they were, so the ride stays the same and an alignment isn't always needed if a spindle is all you change. Get one anyway. 2 in fits most builds. 3 in needs 18 in or bigger wheels."],["Drop springs","Cheapest up front. A shorter spring changes the angle between the upper and lower arms, so it has to be aligned. The spring rate changes too, and you'll feel it.",`<figure class="ill"><img src="sus-coil.webp" alt="A factory front coil spring next to a shorter drop spring of the same width." loading="lazy" width="900" height="731"><figcaption>Left: factory. Right: drop spring. Red: how much shorter it is. That's not the same as the drop at the wheel. Illustration, not to scale.</figcaption></figure>`],["Control arms","Hold the spring lower, and most are shorter so the wheels come in. Factory springs and spindles can stay. Has to be aligned."],["Shackles, hangers and leaf springs","Get the rear down 2 to 4 in. Shackles and hangers raise the ends of the spring. Drop leaf springs have it built in."],["Axle flip","Moves the axle from under the leaf spring to on top of it, for about 6 in. Plan on a C-notch."],["Bags","Not a driveway job. The spring pockets get cut and the tie rods need clearance. Talk to someone who has done it, or book a 1-on-1 call with Juston."]].map(([a,b,c])=>`<div><h3>${a}</h3><p>${b}</p>${c||""}</div>`).join("");
 $("st").innerHTML=[["2/4","2 in spindles, coils or arms","Shackles and hangers, or 4 in leaf springs","Check clearance"],["3/4","3 in spindles, or 2 in spindles with springs","Shackles and hangers, or 4 in leaf springs","Check clearance"],["3/5","3 in spindles, or 2 in spindles with springs","6 in axle flip with 1 in lift shackles","Plan on one with a flip"],["4/6","2 in spindles with 2 in coils, or 4 in arms with 2 in coils","Axle flip","Yes"],["5/7","2 in spindles with 3 in coils","Axle flip with adjustable shackles","Yes"]].map(r=>`<tr>${r.map((c,i)=>`<td>${i?c:`<b>${c}</b>`}</td>`).join("")}</tr>`).join("");
 $("lug").innerHTML=[["C1500 2WD, most","5x5 (5x127)","15x6 or 15x7","225/75R15 or 235/75R15","78.1 mm","M14x1.5"],["C1500 2WD, heavier GVWR","6x5.5 (6x139.7)","15 in","Check door sticker","78.1 mm","M14x1.5"],["454 SS, 1990-93","5x5 (5x127)","15x7 chrome","275/60R15","78.1 mm","M14x1.5"],["C2500 light duty","6x5.5 (6x139.7)","16x6.5","225/75R16 or 245/75R16","78.1 mm","M14x1.5"],["C2500 heavy duty, C3500","8x6.5 (8x165.1)","16x6.5, dually 16x6","LT245/75R16, dually LT215/85R16","116.7 mm","M14x1.5"]].map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("");
-$("wt").innerHTML=WHEELS.map(w=>`<tr><td><b>${w.n}</b></td><td>${w.f===w.r?w.f:w.f+" front, "+w.r+" rear"}</td><td>${w.df===w.dr?w.df:w.df+" / "+w.dr} in</td><td>${esc(w.note)}${w.u?` <a href="${w.u}" target="_blank" rel="noopener">Source</a>`:""}</td></tr>`).join("");
+$("wt").innerHTML=WHEELS.map(w=>`<tr><td><b>${w.n}</b></td><td>${w.f===w.r?w.f:w.f+" front, "+w.r+" rear"}</td><td>${w.df===w.dr?w.df:w.df+" / "+w.dr} in</td><td>${esc(w.note)}</td></tr>`).join("");
 /* side view of each body at the same scale, 1 unit = 1 inch. Drawn from the published length, wheelbase and height */
 function gmtSide(cab,bed,L,WB,H,dw){const G=82,VW=281,y=h=>(G-h).toFixed(1),P=a=>a.map(([x,h])=>`${x.toFixed(1)},${y(h)}`).join(" "),F=34,R=F+WB,cb=cab==="crew"?150:cab==="ext"?137:113,ar=16.6,tr=14.4,hr=H||73.2,bk=L-3,nm={reg:"Regular",ext:"Extended",crew:"Crew"}[cab];
  const arch=(c,b,r=ar)=>{const s=[];for(let k=0;k<=14;k++){const t=Math.PI*k/14;s.push([c+r*Math.cos(t),b+Math.sin(t)*(tr+r-1.4-b)])}return s};
@@ -615,7 +618,7 @@ const norm=s=>low(String(s)).replace(/won'?t/g,"wont").replace(/doesn'?t/g,"does
 /* words that tell us how they want it, not what it is. They still help the score, but a result doesn't have to match them */
 const SOFT=new Set("inch inches in best better good great recommend recommended easiest easy cheap cheapest way ways which type kind upgrade upgrades fix fixing replace replacing change changing new install installing put adding add want looking find".split(" "));
 const isSoft=w=>SOFT.has(w)||/^\d+(\.\d+)?$/.test(w);
-/* every word the app knows, so a typo can be matched to the word they meant */
+/* every word the guide knows, so a typo can be matched to the word they meant */
 let VOC=null,VOCD="";
 function voc(){if(VOC&&VOCD===EK())return VOC;const m=new Map(),eat=t=>{for(const w of norm(t).split(/\s+/))if(w.length>=4&&!/^\d/.test(w))m.set(w,(m.get(w)||0)+1)};
  for(const e of ents())eat(e.T+" "+e.Y+" "+e.B);for(const g of SYN)for(const w of g)eat(w);VOC=m;VOCD=EK();return m}
@@ -630,7 +633,7 @@ function terms(q){const raw=norm(q).split(/\s+/).filter(Boolean),bad=raw.some(w=
   const a=[...new Set([w,s,...(ALT.get(w)||[]),...(ALT.get(s)||[]),...(n?[n,...(ALT.get(n)||[]),...(ALT.get(stem(n))||[])]:[])])];if(isSoft(w))a.soft=1;o.push(a)}
  return{t:o,bad,raw,fixed}}
 const has=(txt,alts)=>alts.some(a=>{const s=stem(a);return new RegExp("(^|[^a-z0-9])"+s.replace(/[.*+?^${}()|[\]\\/]/g,"\\$&")).test(txt)});
-/* everything in the app that search can find. Rebuilt once the guides have loaded */
+/* everything in the guide that search can find. Rebuilt once the guides have loaded */
 let ENTS=null,ENTD=false;
 const EK=()=>(window.__D?"d":"")+(window.AMD?"a":"");
 function ents(){if(ENTS&&ENTD===EK())return ENTS;const E=[],A=(k,n,sub,a,T,Y,B,w=1,x={})=>E.push({k,n,sub,a,T:norm(T),Y:norm(Y),B:norm(B),w,...x});
@@ -704,7 +707,7 @@ function seek(q){const o=$("sout");q=q.trim();if(q.length<2){o.innerHTML="";retu
  for(const[re,bo]of INT)if(re.test(nq))for(const[k,v]of Object.entries(bo)){const e=E.find(x=>x.k===k);if(!e)continue;const x=r.get(k);if(x)x.s+=v;else r.set(k,{e,s:v,sub:e.sub})}
  let loose=false;if(!r.size&&hard){run(1);loose=r.size>0}
  const top=[...r.values()].sort((a,b)=>b.s-a.s).slice(0,12);
- const fx=fixed.length?`<p class="sm">Showing results for <b>${esc(fixed.map(f=>f[1]).join(", "))}</b>.</p>`:"",tell=`<button class="row" data-a="tellq" data-v="${esc(q)}"><b>Didn't find it? Tell us what you searched</b><span>We'll add it to the app</span></button>`;
+ const fx=fixed.length?`<p class="sm">Showing results for <b>${esc(fixed.map(f=>f[1]).join(", "))}</b>.</p>`:"",tell=`<button class="row" data-a="tellq" data-v="${esc(q)}"><b>Didn't find it? Tell us what you searched</b><span>We'll add it to the guide</span></button>`;
  o.innerHTML=top.length?fx+(loose?`<p class="sm">Nothing matched all of that. These are the closest.</p>`:"")+top.map(({e,sub})=>`<button class="row" data-a="${e.a}" data-v="${esc(e.k)}"><b>${esc(e.n)}</b><span>${esc(String(sub||"").slice(0,110))}</span></button>`).join("")+tell:`<p class="sm">Nothing for "${esc(q)}" yet. Try one or two words, like the part name.</p>`+tell}
 
 addEventListener("hashchange",()=>{route(true);if(later){const f=later;later=null;render();requestAnimationFrame(f)}});
@@ -799,7 +802,7 @@ window.__b={get S(){return S},judge,text,LIST,way,fitF,get L(){return L}};
 
 
 /*H2*/
-/* The app shell: home screen, favorites, pick up where you left off, the garage,
+/* The guide shell: home screen, favorites, pick up where you left off, the garage,
    Step Brothers build sheets, the parts list and the tool tiles.
    Runs after app.js and shares its globals ($, ACT, AREAS, TOOLS, ICON, LOOK, esc...). */
 (()=>{
@@ -825,7 +828,8 @@ const favable=k=>!["home","cards","crew","tools","area","lists",""].includes(k)&
 const DEF=[["tires","Tire size"],["wiring-rough","Runs rough"],["wiring","Fix it"],["codes","Glove box code and VIN lookup"]];
 const favs=()=>J("obsfav",DEF).map(f=>f[0]==="codes"?[f[0],"Glove box & VIN",...f.slice(2)]:f[0]==="garage"||f[1]===f[0]&&SHORT[f[0]]?[f[0],SHORT[f[0]],...f.slice(2)]:f),isFav=k=>favs().some(f=>f[0]===k);
 const goK=k=>{if(STAND.includes(k))openTool(k);else if(location.hash.slice(1)===k)route(true);else location.hash=k};
-const money=v=>"$"+Math.round(v).toLocaleString("en-US"),amz=u=>/amzn\.to|amazon\.com/.test(u||""),url=u=>/^https?:\/\//.test(u)?u:/^[\w-]+\.(com|net|org)$/.test(u||"")?"https://"+u:null;
+const money=v=>"$"+Math.round(v).toLocaleString("en-US"),amz=u=>/amzn\.to|amazon\.com/.test(u||""),url=u=>{const x=/^https?:\/\//.test(u)?u:/^[\w-]+\.(com|net|org)$/.test(u||"")?"https://"+u:null;return x&&paid(x)?x:null},
+ whoS={"azproperformance.com":"AZ Pro Performance","klocfabrication.com":"Kloc Fabrication","ebay.com":"eBay","ihcsuspension.com":"IHC Suspension","vannattafabrication.com":"Vannatta Fabrication","shop.evolutionpowertools.com":"Evolution Power Tools"},from=u=>{if(!/^https?:/.test(u||""))return u;const h=host(u);return whoS[h]||h};
 const DISC=`<p class="sm disc">Some of these are affiliate links. As an Amazon Associate, OBS Step Brothers earns from qualifying purchases. That never changes what's listed. These are the parts on the truck.</p>`;
 
 /* what page somebody is on, for Send to a buddy */
@@ -840,7 +844,7 @@ let recT=0;function rec(){clearTimeout(recT);recT=setTimeout(()=>{const k=cur();
 let woOpen=false,fEdit=false;
 const sameT=(a,b)=>{const s=x=>{if(!x||typeof x!=="object")return JSON.stringify(x);const{id,...r}=x;return JSON.stringify(r)};return s(a)===s(b)};
 function garage(){const g=J("obsgarage",[]),m=LOOK.mine();let ch=false;if(m&&!g.some(x=>sameT(x,m))){g.push(m);ch=true}for(const t of g)if(t&&!t.id){t.id="v"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);ch=true}if(ch)PUT("obsgarage",g);return g}
-/* ---------- My garage: every truck they own, built once. The active one quietly sets what the app shows. Kept on this phone ---------- */
+/* ---------- My garage: every truck they own, built once. The active one quietly sets what the guide shows. Kept on this phone ---------- */
 var GM=["C1500","K1500","C2500","K2500","C3500","K3500","454 SS","Suburban","Tahoe or Yukon","Blazer or Jimmy (92 to 94)"],GCAB=["Regular cab","Extended cab","Crew cab"],GBED=["Short bed Fleetside","Long bed Fleetside","Sportside or Stepside"],GTR=["4L60-E","4L80-E","700R4","Manual","Other"],GDROP=["Stock","1","2","3","4","5","6","7","8","Bagged"];
 window.gSt={ed:null,del:null,msg:""};
 var isSUV=t=>/Suburban|Tahoe|Blazer/.test(t.model||"");
@@ -850,7 +854,7 @@ var gMods=t=>[t.df||t.dr?`Drop ${t.df||"Stock"} front, ${t.dr||"Stock"} rear`:""
 var gSel=(id,lab,L,v,ph)=>`<label>${lab}<select id="${id}"><option value="">${ph||"Pick one"}</option>${L.map(x=>`<option${String(v)===String(x)?" selected":""}>${esc(String(x))}</option>`).join("")}</select></label>`;
 var gIn=(id,lab,v,ph,mx)=>`<label>${lab}<input id="${id}" maxlength="${mx||30}" value="${esc(v||"")}" placeholder="${esc(ph||"")}"></label>`;
 function garageV(){const o=$("gout");if(!o)return;const g=garage(),m=LOOK.mine(),ai=m?g.findIndex(t=>sameT(t,m)):-1;
- if(window.gSt.ed!=null){const t=window.gSt.ed>=0?g[window.gSt.ed]||{}:{},w=window.gSt.ed>=0;o.innerHTML=`<h1>${w?"Edit "+esc(gName(t)):"Add a truck"}</h1><p class="lead">Only the year is needed. Fill in the rest when you have it, and the app gets smarter about what it shows you.</p>
+ if(window.gSt.ed!=null){const t=window.gSt.ed>=0?g[window.gSt.ed]||{}:{},w=window.gSt.ed>=0;o.innerHTML=`<h1>${w?"Edit "+esc(gName(t)):"Add a truck"}</h1><p class="lead">Only the year is needed. Fill in the rest when you have it, and the guide gets smarter about what it shows you.</p>
  <div class="gform"><fieldset><legend>The truck</legend><div class="g2">${gSel("g-y","Year",[...Array(11)].map((_,i)=>1988+i),t.y)}${gSel("g-mk","Make",["Chevrolet","GMC"],t.mk)}</div><div class="g2">${gSel("g-model","Model",GM,t.model)}${gSel("g-drv","Drive",["2WD","4WD"],t.drv)}</div><div class="g2">${gSel("g-cab","Cab",GCAB,t.cab)}${gSel("g-bed","Bed",GBED,t.bed)}</div>${gIn("g-nm","Name, if it has one",t.nm,"Redemption",30)}${gIn("g-col","Color",t.col,"Gray",24)}</fieldset>
  <fieldset><legend>Engine and transmission</legend><div class="g2">${gSel("g-eng","Engine",ENGS,t.eng)}${gSel("g-tr","Transmission",GTR,t.tr)}</div></fieldset>
  <fieldset><legend>What's on it now</legend><p class="hint">Skip this if it's stock.</p><div class="g2">${gSel("g-df","Drop, front",GDROP,t.df,"Stock")}${gSel("g-dr","Drop, rear",GDROP,t.dr,"Stock")}</div><div class="g2">${gIn("g-fw","Front wheels",t.fw,"22x9",7)}${gIn("g-rw","Rear wheels",t.rw,"22x11",7)}</div><div class="g2">${gIn("g-ft","Front tires",t.ft,"265/35R22",10)}${gIn("g-rt","Rear tires",t.rt,"295/30R22",10)}</div><label>Other mods<textarea id="g-mods" maxlength="300" placeholder="5.3 swap, cowl hood, single cab conversion">${esc(t.mods||"")}</textarea></label></fieldset>
@@ -859,7 +863,7 @@ function garageV(){const o=$("gout");if(!o)return;const g=garage(),m=LOOK.mine()
  const btns=i=>`<button class="lnk" data-a="gedit" data-v="${i}">Edit</button><button class="lnk" data-a="gcard" data-v="${i}">Make its card</button><button class="lnk gx" data-a="gdel" data-v="${i}">${window.gSt.del===i?"Tap again to remove it":"Remove"}</button>`,
   row=(t,i)=>`<div class="gtr${i===ai?" on":""}"><div class="gtrt"><b>${esc(gName(t))}</b><small>${esc(gLine(t)||"Add the details when you can")}</small></div>${i===ai?`<em>Using it</em>`:`<button class="btn f" data-a="guse" data-v="${i}">Use it</button>`}<div class="gtrb">${btns(i)}</div></div>`,
   main=ai<0&&g.length===1?0:ai,more=g.map((t,i)=>[t,i]).filter(x=>x[1]!==main),
-  truck=g.length?`<section class="gtrk" aria-label="My truck"><h2>My truck${g.length>1?"s":""}</h2>${main>=0?row(g[main],main):""}${more.length?(main>=0?`<details class="gswap"${window.gSt.del!=null&&window.gSt.del!==main?" open":""}><summary>Swap trucks (${more.length} more)</summary>${more.map(x=>row(...x)).join("")}</details>`:more.map(x=>row(...x)).join("")):""}<p class="gtrf">${m?`<button class="lnk" data-a="gall">Show parts for every truck</button>`:""}<button class="lnk" data-a="gnew">Add a truck</button></p></section>`:`<div class="gempty"><p>Add your truck and the app trims everything to it, from guides to parts.</p></div><button class="btn f gadd" data-a="gnew">Add a truck</button>`;
+  truck=g.length?`<section class="gtrk" aria-label="My truck"><h2>My truck${g.length>1?"s":""}</h2>${main>=0?row(g[main],main):""}${more.length?(main>=0?`<details class="gswap"${window.gSt.del!=null&&window.gSt.del!==main?" open":""}><summary>Swap trucks (${more.length} more)</summary>${more.map(x=>row(...x)).join("")}</details>`:more.map(x=>row(...x)).join("")):""}<p class="gtrf">${m?`<button class="lnk" data-a="gall">Show parts for every truck</button>`:""}<button class="lnk" data-a="gnew">Add a truck</button></p></section>`:`<div class="gempty"><p>Add your truck and the guide trims everything to it, from guides to parts.</p></div><button class="btn f gadd" data-a="gnew">Add a truck</button>`;
  o.innerHTML=`<h1>My garage</h1>${g.length?"":truck}<section class="gmap" aria-label="The OBS map"><div class="gmapb"><h2>The OBS map</h2></div></section>${g.length?truck:""}<p class="sm">Your trucks stay on this phone. Only what you choose to put on the map will be shared.</p>`}
 function gbar(){let d=$("gbar");const m=LOOK.mine(),h=location.hash.slice(1);if(!d){d=document.createElement("div");d.id="gbar";const b=$("backbar")||document.querySelector("header.band");b.after(d)}
  if(!m||/^(|home|garage|crew|cards|sb|sbj|sbg|sbh|new)$/.test(h)){d.hidden=true;return}d.hidden=false;d.innerHTML=`<span>Fits <b>${esc(gName(m))}</b></span><a href="#garage">Change</a>`}
@@ -975,7 +979,7 @@ const LSJ=[
 ["gauge","Gauges and speedometer","The factory gauges and speedometer were made for the old engine. Digital gauges that read the LS computer are the clean fix. An OBD2 splitter lets the gauges and a scanner plug in at the same time.",["rl64","rl65","rl41"]],
 ["xtra","Extras on Garren's truck","Not needed to make the swap run. These are upgrades he chose, or parts that only matter if you change the same thing.",["rl67","rl71","rl72","rl66","rl6"],"The injector plug adapter only matters if you run different injectors than your harness was made for."]];
 function lsp(){const I=SBD.redemption.I,inL=new Set(plist().map(x=>x.id)),o=window.__lso||{};
- const row=x=>{const u=url(x.u),a=amz(x.u),on=inL.has(x.id);return`<li><div><b>${esc(x.n)}</b><small>${u?`<a href="${u}" target="_blank" rel="${a?"sponsored ":""}noopener">${a?"See it on Amazon":"Where Garren got it"}</a>`:x.u&&x.u!=="Add on"?`From ${esc(x.u)}`:""}</small></div><button class="add" data-a="padd" data-v="${x.id}" aria-pressed="${on}">${on?"On my list":"Add"}</button></li>`};
+ const row=x=>{const u=url(x.u),a=amz(x.u),on=inL.has(x.id);return`<li><div><b>${esc(x.n)}</b><small>${u?`<a href="${u}" target="_blank" rel="${a?"sponsored ":""}noopener">${a?"See it on Amazon":"Where Garren got it"}</a>`:x.u&&x.u!=="Add on"?`From ${esc(from(x.u))}`:""}</small></div><button class="add" data-a="padd" data-v="${x.id}" aria-pressed="${on}">${on?"On my list":"Add"}</button></li>`};
  $("lspout").innerHTML=`<p><button class="lnk" data-a="area" data-v="engine">Engine and drivetrain</button></p><h1>LS swap: start to finish</h1><p class="lead">Every step of putting an LS in one of these trucks, what goes wrong at each one, and the parts Garren used.</p>
  <div class="box"><p>These came off Garren's own swap. Read what each part is for and check it fits your setup before you order.</p><div class="chips"><button class="btn" data-a="kgo" data-v="wiring-lsb">LS swap, start to finish</button><button class="btn" data-a="kgo" data-v="wiring-ls">LS swap wiring</button></div></div>
  ${lsc()}
@@ -984,7 +988,7 @@ function lsp(){const I=SBD.redemption.I,inL=new Set(plist().map(x=>x.id)),o=wind
 
 /* the parts list, at the top of My lists */
 function plHTML(){const L=plist();if(!L.length)return"";
- return`<h2>Parts list</h2><p>Parts you added. Check them off as you get them.</p><ul class="sbl pl">${L.map(x=>{const u=url(x.u),a=amz(x.u);return`<li class="${x.done?"done":""}"><label><input type="checkbox" data-a="pchk" data-v="${x.id}" ${x.done?"checked":""}><span><b>${esc(x.n)}</b><small>${esc(x.a)}. ${u?`<a href="${u}" target="_blank" rel="${a?"sponsored ":""}noopener">${a?"See it on Amazon":"Where Garren got it"}</a>`:x.u?esc(x.u):""}</small></span></label><button class="lnk" data-a="pdel" data-v="${x.id}">Remove</button></li>`}).join("")}</ul><p><button class="btn" data-a="pcopy">${copied?"Copied":"Copy as text"}</button>${navigator.share?` <button class="btn" data-a="pshare">Send it</button>`:""}</p>${DISC.replace("These are the parts on the truck.","")}`}
+ return`<h2>Parts list</h2><p>Parts you added. Check them off as you get them.</p><ul class="sbl pl">${L.map(x=>{const u=url(x.u),a=amz(x.u);return`<li class="${x.done?"done":""}"><label><input type="checkbox" data-a="pchk" data-v="${x.id}" ${x.done?"checked":""}><span><b>${esc(x.n)}</b><small>${esc(x.a)}. ${u?`<a href="${u}" target="_blank" rel="${a?"sponsored ":""}noopener">${a?"See it on Amazon":"Where Garren got it"}</a>`:x.u?esc(from(x.u)):""}</small></span></label><button class="lnk" data-a="pdel" data-v="${x.id}">Remove</button></li>`}).join("")}</ul><p><button class="btn" data-a="pcopy">${copied?"Copied":"Copy as text"}</button>${navigator.share?` <button class="btn" data-a="pshare">Send it</button>`:""}</p>${DISC.replace("These are the parts on the truck.","")}`}
 let copied=false;
 /* maintenance log, kept on this phone only */
 const MJ=["Oil and filter","Transmission fluid and filter","Rear axle fluid","Front axle and transfer case fluid","Coolant","Brake fluid","Spark plugs and wires","Fuel filter","Air filter","Grease the front end","Rotate tires","Other"];
@@ -1139,8 +1143,8 @@ addEventListener("hashchange",()=>{if(/^#owner\b/.test(location.hash))location.r
 window.obsOwnerAcct=(async()=>{try{const u=await window.claude?.use?.("user");return!!(await u?.isOwner?.())}catch{return false}})();
 window.obsOwner=(async()=>{const o=await window.obsOwnerAcct;if(o&&OWNQ)ownerBar();return o&&OWNQ})();
 function ownerBar(){const d=document.createElement("div");d.id="ownbar";d.setAttribute("role","note");d.style.cssText="padding:8px 12px;background:#c30018;color:#fff;font:600 15px/1.3 Barlow,system-ui,sans-serif;text-align:center";d.textContent="Owner mode. Only you see these tools. Open the regular link to see what everyone else sees.";const h=document.querySelector("header.band");if(h)h.after(d);else document.body.prepend(d)}
-/* official card packs: Garren sends them from the app and they land here live, with no app update.
-   They live in this app's shared data; only the owner can write them. Anyone signed out still gets packs.json. */
+/* official card packs: Garren sends them from the guide and they land here live, with no app update.
+   They live in this guide's shared data; only the owner can write them. Anyone signed out still gets packs.json. */
 window.OBSDBP=[];
 (async()=>{let db=null;try{db=await window.claude?.use?.("db")}catch{}if(!db)return;let first=true;
  try{db.collection("packs").onSnapshot(q=>{const prev=new Set(window.OBSDBP.map(p=>p.id));

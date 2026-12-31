@@ -1,4 +1,4 @@
-/* "Do these 2 things": loud, lit-up steps every builder should take, on Home and in My garage.
+/* "Do these 2 things": loud, lit-up steps every builder should take, at the top of My garage.
    1. Save your cards to your account (so a new phone or computer still has them)
    2. Put yourself on the OBS map
    Each step can be skipped (opt out). Done steps get a green check; when both are done or skipped, the card goes away. */
@@ -34,7 +34,7 @@
       </div>`;
   }
   function place() {
-    for (const [id, anchor, how] of [["tdhome", "hhero", "after"], ["tdgar", "v-garage", "prepend"]]) {
+    for (const [id, anchor, how] of [["tdgar", "v-garage", "prepend"]]) {
       const a = $(anchor); let el = $(id);
       const h = a ? html(id) : "";
       if (!a || !h) { if (el) el.remove(); continue }

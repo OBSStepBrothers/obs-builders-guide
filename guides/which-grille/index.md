@@ -85,6 +85,6 @@ Licensed: the bowtie sits in a pad shaped just like it, outlined in chrome all t
 | AMD 150-4088-22 | 88 to 93 Chevy, two lights per side | Chrome and black. GM licensed, correct bowtie pad |
 | AMD 150-4094-21 | 94 to 98 Chevy, composite lights | Chrome and gray. GM licensed, replaces GM 15981106 |
 
-Prices and stock change, so check the seller's page. Brand names belong to their owners. Listing them here doesn't mean they endorse this app.
+Prices and stock change, so check the seller's page. Brand names belong to their owners. Listing them here doesn't mean they endorse this guide.
 
 Where this came from: gmt400.com corner light and grille swap threads, Auto Metal Direct grille listings, LMC Truck, Texas Trucks and Classics photos, CarParts and OER buyer notes.

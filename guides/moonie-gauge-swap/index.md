@@ -49,6 +49,6 @@ We don't have a pin by pin diagram we've checked yet, so we're not giving one he
 
 ## Read more
 
-[Moonie gauge swap to 1992-1994 needle cluster (gmt400.com)](https://www.gmt400.com/threads/moonie-gauge-swap-to-1992-1994-needle-cluster.82093/)[DRAC calibration settings (TBIChips)](https://harristuning.com/Tbi/vssb-drac-calibration/)
+[Moonie gauge swap to 1992-1994 needle cluster (gmt400.com)](https://www.gmt400.com/threads/moonie-gauge-swap-to-1992-1994-needle-cluster.82093/)
 
 Where this came from: gmt400.com cluster swap threads (moonie to needle, 89 to 94 cluster swap, 88 to 91 gauge swap, cluster compatibility), the reposted 2003 moonie swap write-up, OBS ONLY Facebook group.

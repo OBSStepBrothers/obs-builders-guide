@@ -1,5 +1,5 @@
 /* Home screen 2: what's new, the hero truck, the four doors, the pack badge, the Build page,
-   and the parallax that runs across the app. Loaded after app.js. */
+   and the parallax that runs across the guide. Loaded after app.js. */
 (()=>{
 const $=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const still=()=>matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -8,7 +8,7 @@ const J=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catc
 /* ---------- what's new: add a date block on top each time something goes in ---------- */
 let UPD=[
  {d:"2026-12-30",n:"December 30, 2026",l:[
-  ["badges","Daily streaks","Open the app every day and earn seven new odometer badges","Garage"],
+  ["badges","Daily streaks","Open the guide every day and earn seven new odometer badges","Garage"],
   ["map","Show signs on the map","Real roadside signs mark the shows we're headed to","Map"],
   ["my-club","Show off your truck club","Add your club and it goes on your pin and your cards","Garage"],
   ["settings","A cleaner garage","The map and your badges come first. Your account moved to Settings","Garage"]]},
@@ -20,7 +20,7 @@ let UPD=[
   ["wiring-h-gears","Gears, sticks and swaps","Rear end codes, manual transmissions, Camaro IRS and electric","Learn"],
   ["allshows","Every 2027 show","Every custom truck and car show we could find, by month and state","Shows"],
   ["shows","Show calendar","Where we'll be in 2027 and the shows we partner with","Shows"],
-  ["badges","Badge case","Earn badges at shows and in the app","My garage"],
+  ["badges","Badge case","Earn badges at shows and in the guide","My garage"],
   ["map","Shows on the map","Partner shows get their own pin","Map"]]},
  {d:"2026-12-28",n:"December 28, 2026",l:[
   ["map","The OBS map is live","Find OBS owners and shops near you. City only, never an address","Map"],
@@ -135,7 +135,7 @@ function deco(){const hm=document.querySelector("#v-home .hm");if(!hm)return;
  document.querySelectorAll("#hdoors .door").forEach(d=>{if(!d.querySelector(".dopen")){const s=document.createElement("span");s.className="dopen";s.setAttribute("aria-hidden","true");s.textContent="Open";d.append(s)}});
  const q=$("sq");if(q&&!q.parentNode.querySelector(".sgo")){const g=document.createElement("button");g.type="button";g.className="sgo";g.textContent="GO";g.setAttribute("aria-label","Search");g.onclick=()=>{if(!q.value.trim()){q.focus();return}q.dispatchEvent(new Event("input",{bubbles:true}));q.blur();q.closest(".seek").scrollIntoView({block:"start",behavior:still()?"auto":"smooth"})};q.after(g)}
  if(!hm.querySelector(".tblk")){const t=document.createElement("div");t.className="tblk";t.innerHTML='<div class="wide"><b>Ultimate Builders Guide</b><span>for 88–98 trucks</span></div><div><small>Drawn</small><b>OBS Step Brothers</b></div><div class="cl"><small>Checked</small><b>Community of Builders &amp; AI</b></div><div><small>Rev</small><b>'+(UPD[0]?UPD[0].d.slice(5).replace("-",".")+"."+UPD[0].d.slice(2,4):"")+'</b></div><div><small>Covers</small><b>1988–1998</b></div><div><small>Scale</small><b>Not to scale</b></div><div><small>Sheet</small><b>01 of 05</b></div>';hm.append(t)}else hm.append(hm.querySelector(".tblk"))}
-/* run with the app's own router */
+/* run with the guide's own router */
 function homeBtn(){const hd=document.querySelector("header .in");if(!hd)return;let a=$("hhome");if(!a){a=document.createElement("a");a.id="hhome";a.href="#home";a.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5.500 9.500V20h13V9.500"/><path d="M10 20v-5.500h4V20"/></svg><span>Home</span>';const lg=hd.querySelector(".logo");lg?lg.after(a):hd.append(a)}const h=location.hash.slice(1);a.hidden=!h||h==="home"}
 function onRoute(){bgLayer();homeBtn();const h=location.hash.slice(1)||"home";if(h==="home"||h===""){banner();hero();doors();badge();deco();setTimeout(deco,400)}if(h==="new")window.newV();if(h==="build")window.buildV();heads();px();setTimeout(px,300)}
 addEventListener("hashchange",()=>setTimeout(onRoute,0));

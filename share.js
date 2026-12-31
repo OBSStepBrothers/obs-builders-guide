@@ -1,4 +1,4 @@
-/* Sharing. One screen for everything: a card, a badge or the app itself.
+/* Sharing. One screen for everything: a card, a badge or the guide itself.
    Asks where it's going, then: a text with a link, a Facebook post, or a tall picture for Instagram and TikTok.
    No QR codes on pictures: people see them on their own phone and can't scan them. They get a link to tap or a short address to type.
    Nothing is sent by us. The phone's own share list does the sending, so nothing goes out unless they do it. */
@@ -28,7 +28,7 @@
     try { const l = await load("logo.webp"), h = tall ? 120 : 92; g.drawImage(l, (W - l.width * h / l.height) / 2, top, l.width * h / l.height, h) } catch {}
     const n = info().name; g.textAlign = "center"; let y = bot;
     g.fillStyle = "#fff"; fit(g, SHORT, "900 %px BS, Impact, sans-serif", W - 150, 84); g.fillText(SHORT, W / 2, y - 6);
-    g.fillStyle = "#d3cec3"; g.font = "600 34px AR, sans-serif"; g.fillText(o.kind === "card" ? "Make yours. It's free." : o.kind === "page" || o.kind === "app" ? "Free app for 88-98 OBS trucks" : "Get yours. It's free.", W / 2, y - 100);
+    g.fillStyle = "#d3cec3"; g.font = "600 34px AR, sans-serif"; g.fillText(o.kind === "card" ? "Make yours. It's free." : o.kind === "page" || o.kind === "app" ? "Free guide for 88-98 OBS trucks" : "Get yours. It's free.", W / 2, y - 100);
     g.fillStyle = "#cf1f25"; g.fillRect(75, y - 166, W - 150, 8);
     let low = y - 190; if (n) { g.fillStyle = "#ffd23f"; g.font = "700 32px B6, monospace"; g.fillText((o.kind === "card" ? "BY @" : "@") + n.toUpperCase(), W / 2, low - 10); low -= 62 }
     if (o.kind !== "card") { g.fillStyle = "#fff"; if (o.sub2) { g.fillStyle = "#d3cec3"; fit(g, o.sub2, "800 %px AR, sans-serif", W - 130, 42); g.fillText(o.sub2, W / 2, low - 26); low -= 66; g.fillStyle = "#fff" }
@@ -49,7 +49,7 @@
   const cap = (o, w) => { const c = info().caps, k = {card: "c", badge: "b", app: "a", page: "p", show: "s", trip: "t", award: "w"}[o.kind] + (w === "brag" ? "b" : "i"); return w === "none" ? "" : String(c[k] || "").replace("{truck}", o.name).replace("{badge}", o.name).replace("{page}", o.name).replace("{show}", o.show || "the show").replace("{award}", o.name).replace("{run}", o.name) };
   function open(o) {
     shut(); P = {...o, w: "invite"}; const d = document.createElement("div"); d.id = "spost"; d.setAttribute("role", "dialog"); d.setAttribute("aria-modal", "true"); d.setAttribute("aria-labelledby", "sph"); d.tabIndex = -1; const me = info();
-    d.innerHTML = `<div class="spb"><button class="spx" data-sp="x" aria-label="Close">×</button><h2 id="sph">${o.made ? "Card's done.<br>Show it off?" : o.kind === "app" ? "Share<br>the app" : o.kind === "page" ? "Send it to<br>a buddy" : o.kind === "award" ? "Show off<br>the win" : "Share it"}</h2><div id="spv"><p>Making your picture…</p></div>
+    d.innerHTML = `<div class="spb"><button class="spx" data-sp="x" aria-label="Close">×</button><h2 id="sph">${o.made ? "Card's done.<br>Show it off?" : o.kind === "app" ? "Share<br>the guide" : o.kind === "page" ? "Send it to<br>a buddy" : o.kind === "award" ? "Show off<br>the win" : "Share it"}</h2><div id="spv"><p>Making your picture…</p></div>
       <p class="spl">Say something</p><div class="spw" role="group" aria-label="Pick your words"><button data-sp="w" data-w="invite" aria-pressed="true">Invite</button><button data-sp="w" data-w="brag" aria-pressed="false">Brag</button><button data-sp="w" data-w="none" aria-pressed="false">No words</button></div><textarea id="spt" rows="4" maxlength="400" aria-label="Your words. Change them if you want">${esc(cap(P, "invite"))}</textarea>
       <p class="spl">Where's it going?</p>
       <button class="spo" data-sp="txt"><i>TXT</i><span><b>Send to a buddy</b><small>Opens your texts with the link ready</small></span></button>
@@ -95,12 +95,12 @@
   window.obsPostPage = () => { const p = window.obsPage && window.obsPage(); if (!p) return; const tool = !/^(wiring|parts|guide|brands)/.test(p.k), known = PAGES.has(p.k);
     open({kind: "page", name: p.n, kick: /^parts/.test(p.k) ? "FIND A PART" : tool ? "FREE TOOL" : "FREE GUIDE", page: known ? "s/" + p.k + ".html" : "", hash: known ? "" : "#" + p.k, pic: async () => "share-truck.webp"}) };
   const app = () => open({kind: "app", name: "OBS Builders Guide", page: "", pic: async () => (window.obsMyCard && await window.obsMyCard()) || "share-truck.webp", alt: "share-truck.webp"});
-  const bar = () => `<div class="sh-bar"><span class="sh-ic">${ico}</span><span class="sh-t"><b>Share the app with a buddy</b><small>When they sign up, you both get a badge.</small></span><button class="sh-btn" data-sh="go">Share</button></div>`;
+  const bar = () => `<div class="sh-bar"><span class="sh-ic">${ico}</span><span class="sh-t"><b>Share the guide with a buddy</b><small>When they sign up, you both get a badge.</small></span><button class="sh-btn" data-sh="go">Share</button></div>`;
   function place() {
     for (const [id, anchor, where] of [["shhome", "hdoors", "after"], ["shgar", "v-garage", "in"]]) {
       const a = $(anchor); let el = $(id);
       if (!a) { if (el) el.remove(); continue }
-      if (!el) { el = document.createElement("div"); el.id = id; el.className = "sh"; el.setAttribute("role", "region"); el.setAttribute("aria-label", "Share the app"); el.innerHTML = bar();
+      if (!el) { el = document.createElement("div"); el.id = id; el.className = "sh"; el.setAttribute("role", "region"); el.setAttribute("aria-label", "Share the guide"); el.innerHTML = bar();
         if (where === "after") { const ins = $("hinst"); (ins && ins.previousElementSibling === a ? ins : a).after(el) }
         else { const gout = a.querySelector("#gout"); gout ? gout.after(el) : a.append(el) } }
     }
