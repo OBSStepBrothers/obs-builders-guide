@@ -16,14 +16,34 @@ Four versions, and only two of them look different from across the parking lot. 
 - Two shallow cupholders in front of the passenger
 - Air bag in the steering wheel only
 
+[Parts for this dash](https://app.obsstepbrothers.com/#dash-95)
+
 97 and up, the second round dash
 - Built up on the passenger side, where the air bag goes
 - No cupholders on that side
-- Heavy trucks have a cubby there and no air bags
+
+[Parts for this dash](https://app.obsstepbrothers.com/#dash-97)
+
+97 and up, heavy trucks
+- An open cubby where the air bag would be
+- No air bags
 
 ## Square dash, 88 to 94
 
 There are two of these. They bolt in the same, but the hole for the gauge plug is different.
+
+Half moons, 88 to 91
+- One big dial in the middle
+- Two small ones stacked on each side
+- A bar fills up instead of a needle
+
+[Parts for 88 to 91](https://app.obsstepbrothers.com/#dash-88)
+
+Needles, some 91s and all 92 to 94
+- Four small gauges across the top
+- Two big dials below, if it has a tach
+
+[Parts for 92 to 94](https://app.obsstepbrothers.com/#dash-92)
 
 Back of the dash, at the gauge plug88 to 91Flat
 

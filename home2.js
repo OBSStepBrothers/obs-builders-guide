@@ -8,6 +8,7 @@ const J=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catc
 /* ---------- what's new: add a date block on top each time something goes in ---------- */
 let UPD=[
  {d:"2026-12-31",n:"December 31, 2026",l:[
+  ["dash","Interior parts matched to your dash","Factory look and billet for all four dashes, plus doors, seats and trim","Build"],
   ["wiring-h-inside","The interior, year by year","Square and round dashes, seats, seat belts and door panels","Learn"],
   ["wiring-h-inside","The interior, year by year","Square and round dashes, seats, seat belts and door panels","Learn"],
   ["wiring-fuses95","Fuses, 95 to 98","What every fuse runs, dash and under the hood","Fix"],
@@ -138,7 +139,7 @@ addEventListener("hashchange",()=>setTimeout(wHead,30));setTimeout(wHead,300);se
 /* ---------- one shop photo behind everything; the page scrolls over it ---------- */
 const DARK=new Set(["dually","buy","wreck","repair","dash","home","area","tools","lsp","sb","sbj","sbg","sbh","ttool","maint","build","new","parts","garage","wiring"]);
 function bgLayer(){let b=$("bgimg");if(!b){b=document.createElement("div");b.id="bgimg";b.setAttribute("aria-hidden","true");document.body.prepend(b)}
- const h=(location.hash.slice(1)||"home"),v=/^wiring(-|$)/.test(h)?"wiring":/^parts([-.]|$)/.test(h)?"parts":/^repair(-|$)/.test(h)?"repair":/^area-/.test(h)?"area":h;document.body.classList.toggle("dk",DARK.has(v)&&!document.querySelector("main.sheet"))}
+ const h=(location.hash.slice(1)||"home"),v=/^wiring(-|$)/.test(h)?"wiring":/^parts([-.]|$)/.test(h)?"parts":/^repair(-|$)/.test(h)?"repair":/^area-/.test(h)?"area":/^dash-/.test(h)?"dash":h;document.body.classList.toggle("dk",DARK.has(v)&&!document.querySelector("main.sheet"))}
 /* ---------- parallax: anything marked data-px drifts slower than the page ---------- */
 let tick=0;
 function px(){if(tick)return;tick=requestAnimationFrame(()=>{tick=0;const vh=innerHeight,y=scrollY,on=!still();document.documentElement.style.setProperty("--py",on?(y*.25).toFixed(1):0);document.documentElement.style.setProperty("--bgy",on?(-Math.min(y,4000)*.12).toFixed(1)+"px":"0px");

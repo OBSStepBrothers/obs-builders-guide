@@ -70,6 +70,6 @@ Unhook the battery and wait ten minutes before you work on the steering wheel or
 
 ## Find parts
 
-[Dash: factory or billet, 95 to 98](https://app.obsstepbrothers.com/#dash)[Door panel and trim parts](https://app.obsstepbrothers.com/#repair-inside)
+[Dash: factory or billet, 95 and 96](https://app.obsstepbrothers.com/#dash-95)[Door panel and trim parts](https://app.obsstepbrothers.com/#repair-inside)
 
 Where this came from: Edmunds, Consumer Guide, LS Fabrication, Fesler, gmt400.com and other owner forums, and parts listings. Where owners don't agree, we said so.
