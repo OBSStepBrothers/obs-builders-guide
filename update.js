@@ -23,12 +23,14 @@
   const again=()=>{if(tries<3){tries++;last=0;setTimeout(check,3000*tries)}};
   async function check(){
     if(document.hidden||(running&&Date.now()-at<10000)||Date.now()-last<20000)return;running=true;at=last=Date.now();
-    try{const r=await ask("/version.json?"+Date.now());if(!r.ok)throw 0;const v=(await r.json()).v;
-      if(!v||v===V){tries=0;return}
+    try{const r=await ask("/version.json?"+Date.now());if(!r.ok)throw 0;const {v,t}=await r.json();
+      // the host hands out old and new copies for a few minutes after a push. Never go back to an older one
+      if(!v||v===V||!(+t>(window.OBST||0))){tries=0;return}
       // only refresh once the new page is really there, so it never refreshes into the old one
       const h=await ask("/?"+Date.now());if(!h.ok||!(await h.text()).includes('OBSV="'+v+'"'))throw 0;
       tries=0;if(hold()){bar(v);return}
-      const [k,n]=(get("obsupd")||"").split("|"),c=k===v?+n||1:0;if(c<3)go(v+"|"+(c+1)); // three tries for each version, so it can never loop
+      if(Date.now()-(+get("obsupdt")||0)<6e5){bar(v);return} // one refresh by itself every ten minutes, no matter how many updates go out. After that it's the small bar
+      set("obsupdt",Date.now());go(v)
     }catch{again()}finally{running=false}
   }
   document.addEventListener("visibilitychange",check);addEventListener("pageshow",e=>{if(e.persisted)check()});addEventListener("focus",check);document.addEventListener("resume",check);addEventListener("online",check);
