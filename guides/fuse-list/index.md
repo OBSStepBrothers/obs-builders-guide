@@ -6,6 +6,7 @@ Updated: 2026-12-31
 
 The fuse block is on the left end of the dash. This is a 1993. Read the label on your door too, since some moved.
 
+[Got a 95 to 98? Use this list](https://app.obsstepbrothers.com/guides/fuse-list-95-98/)
 - STOP/HAZ, 15 amp Always. Orange wire. Runs: brake lights, hazards, rear ABS, chime [No brake lights](https://app.obsstepbrothers.com/guides/no-brake-lights/)
 - PARK LP, 20 amp Always. Orange wire. Runs: park lights, horn [Horn doesn't work](https://app.obsstepbrothers.com/guides/horn-not-working/)
 - CTSY, 20 amp Always. Orange wire. Runs: dome and cargo lights, lighter, radio memory [Dome light problems](https://app.obsstepbrothers.com/guides/dome-light-problems/)
