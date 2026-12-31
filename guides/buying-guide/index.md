@@ -6,6 +6,8 @@ Updated: 2026-12-31
 
 Twenty minutes in somebody's driveway. Take a magnet, a flashlight and a friend.
 
+[Going to look at one? Take the checklist with you](https://app.obsstepbrothers.com/#buy)
+
 ## Walk away, or pay a lot less
 
 - Rust in the frame, or where the rear springs bolt on

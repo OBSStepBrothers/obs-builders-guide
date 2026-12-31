@@ -8,6 +8,7 @@ const J=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catc
 /* ---------- what's new: add a date block on top each time something goes in ---------- */
 let UPD=[
  {d:"2026-12-31",n:"December 31, 2026",l:[
+  ["buy","Am I buying a bad one?","Take it to the seller's driveway. Check it off and see what the truck really costs","Learn"],
   ["wiring-h-y95","1995, a truck of its own","What only fits a 95, how to pull its codes and what to tell the parts counter","Learn"],
   ["wreck","My truck was in a wreck","Show us where it got damaged and get a list of what to check, with the parts","Fix"],
   ["wiring-mounts","Fenders and hood won't line up?","It might be your cab mounts. Learn from Project Nomad","Fix"],
@@ -98,7 +99,7 @@ function doors(){const hx=$("hx");if(!hx||$("hdoors"))return;const d=document.cr
    Garage: things that need them (acct.js). Cards: unopened packs. Tools, SB and Learn: new things added since they last opened it. */
 function navN(k,n,lab){const a=document.querySelector(`nav a[href="#${k}"]`);if(!a)return;let b=a.querySelector(".nb");if(!b){b=document.createElement("span");b.className="nb";const s=a.querySelector("svg");s?s.after(b):a.append(b)}b.textContent=n>9?"9+":n;b.hidden=!n;a.setAttribute("aria-label",lab)}
 window.obsNav=navN;
-const SECT=v=>/^(parts|tires|offset|codes|bulbs|lists|maint|ttool|tools|builder)/.test(v)?"tools":/^(crew|sb|sbj|sbg|sbh|shows|allshows|showpage)/.test(v)?"crew":/^(guide|wiring|area)/.test(v)?"guide":"",SN={tools:"Tools",crew:"OBS Step Brothers",guide:"Learn"},NSK="obsnavseen";
+const SECT=v=>/^(parts|tires|offset|codes|bulbs|lists|maint|ttool|tools|builder)/.test(v)?"tools":/^(crew|sb|sbj|sbg|sbh|shows|allshows|showpage)/.test(v)?"crew":/^(guide|wiring|area|buy)/.test(v)?"guide":"",SN={tools:"Tools",crew:"OBS Step Brothers",guide:"Learn"},NSK="obsnavseen";
 const nkey=(d,x)=>d+"|"+x[1],nseen=()=>{const v=J(NSK,null);if(v)return new Set(v);const all=UPD.flatMap(u=>localStorage.getItem(NEWK)&&u.d>="2026-12-30"?[]:u.l.map(x=>nkey(u.d,x)));try{localStorage.setItem(NSK,JSON.stringify(all))}catch{}return new Set(all)};
 const fresh=k=>{const s=nseen();return UPD.flatMap(u=>u.l.filter(x=>SECT(x[0])===k&&!s.has(nkey(u.d,x))).map(x=>[u.d,x]))};
 const nput=L=>{const s=nseen();L.forEach(([d,x])=>s.add(nkey(d,x)));const live=new Set(UPD.flatMap(u=>u.l.map(x=>nkey(u.d,x))));try{localStorage.setItem(NSK,JSON.stringify([...s].filter(x=>live.has(x))))}catch{}};
@@ -129,7 +130,7 @@ function heads(){for(const[id,img,k,t,s]of[["v-guide","door-learn.webp","Learn",
 function wHead(){const d=document.querySelector("#v-wiring>.phead");if(!d)return;const L=/^wiring-(h-|truck)/.test(location.hash.slice(1));if(d.dataset.l===String(L))return;d.dataset.l=L;d.style.setProperty("--img",`url(${L?"door-learn":"door-fix"}.webp)`);d.querySelector(".kick").textContent=L?"Learn":"Fix";d.querySelector("h2").textContent=L?"Know your truck":"Something's wrong";d.querySelector("p:last-child").textContent=L?"History, factory specs and how it all works.":"Find out why, then trace the wire."}
 addEventListener("hashchange",()=>setTimeout(wHead,30));setTimeout(wHead,300);setTimeout(wHead,1500);
 /* ---------- one shop photo behind everything; the page scrolls over it ---------- */
-const DARK=new Set(["wreck","repair","dash","home","area","tools","lsp","sb","sbj","sbg","sbh","ttool","maint","build","new","parts","garage","wiring"]);
+const DARK=new Set(["buy","wreck","repair","dash","home","area","tools","lsp","sb","sbj","sbg","sbh","ttool","maint","build","new","parts","garage","wiring"]);
 function bgLayer(){let b=$("bgimg");if(!b){b=document.createElement("div");b.id="bgimg";b.setAttribute("aria-hidden","true");document.body.prepend(b)}
  const h=(location.hash.slice(1)||"home"),v=/^wiring(-|$)/.test(h)?"wiring":/^parts([-.]|$)/.test(h)?"parts":/^repair(-|$)/.test(h)?"repair":/^area-/.test(h)?"area":h;document.body.classList.toggle("dk",DARK.has(v)&&!document.querySelector("main.sheet"))}
 /* ---------- parallax: anything marked data-px drifts slower than the page ---------- */
