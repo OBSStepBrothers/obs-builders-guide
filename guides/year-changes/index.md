@@ -15,7 +15,7 @@ Use this to figure out what year a truck is, or what year your parts came from.
 | 1992 | Crew cab. Suburban, Blazer and Yukon moved to this body. Scottsdale was dropped. 6.5 turbo diesel |
 | 1993 | Electronic 4L60-E. Better 4.3 with a balance shaft. Last 454 SS. The Indy truck |
 | 1994 | New grilles. Third brake light. R134a A/C. 6.5 diesel replaced the 6.2. Aluminum radiator on the 5.7, 7.4 and diesel |
-| 1995 | All new dash, doors and seats. Driver airbag. Four wheel ABS on pickups, rear only before this. Tach standard. Double DIN radio. A one-year truck for a lot of wiring |
+| 1995 | All new dash, doors and seats. Driver airbag. Four wheel ABS on pickups, rear only before this. Tach standard. Double DIN radio. Go to 1995, a truck of its own |
 | 1996 | Vortec engines and OBD2. Third door on extended cabs. Daytime running lights |
 | 1997 | Passenger airbag. Speed sensitive steering |
 | 1998 | Passlock theft system. New tailgate badges. Last full year for the half ton |

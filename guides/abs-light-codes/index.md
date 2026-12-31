@@ -4,7 +4,7 @@ Updated: 2026-12-31
 
 # The ABS or brake light is on
 
-Covers: 88 to 95, rear wheel ABS You need: A paper clip
+Covers: 88 to 94, and any 95 with rear wheel ABS only You need: A paper clip
 
 Check the brake fluid and the parking brake first. If the pedal is soft or goes low, don't drive it. That's the brakes, not the wiring.
 
@@ -38,6 +38,6 @@ The red brake light does three jobs: parking brake, low pressure in half the bra
 
 You're done whenYou fixed the cause, pulled the STOP/HAZ fuse for five seconds to clear it, and the light stays off.
 
-Still stuck?Trucks with four wheel ABS have their own ABS light and a different list of codes. Trucks built after August 1994 may need a scanner.
+Still stuck?Trucks with four wheel ABS have their own ANTILOCK light and a different list of codes. For those, see [1995, a truck of its own](https://app.obsstepbrothers.com/guides/1995-one-year-truck/). Trucks built after August 1994 may need a scanner.
 
 Every wire on this circuit[Rear wheel ABS](https://app.obsstepbrothers.com/guides/rear-wheel-abs-wiring/)[Four wheel ABS](https://app.obsstepbrothers.com/guides/four-wheel-abs-wiring/)

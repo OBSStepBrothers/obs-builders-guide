@@ -117,6 +117,7 @@ Every guide has a plain text copy: add index.md to its address. The full list as
 
 - [GMT400 History: The Story of the OBS Chevy Truck](https://app.obsstepbrothers.com/guides/history/index.md): How GM built it, and why it ended up lowered in every parking lot in America. For 1988-98 Chevy and GMC trucks.
 - [88-98 Chevy Truck Year Changes: How to Tell Them Apart](https://app.obsstepbrothers.com/guides/year-changes/index.md): Use this to figure out what year a truck is, or what year your parts came from. For 1988-98 Chevy and GMC trucks.
+- [1995 Chevy & GMC Truck: One-Year-Only Parts, Codes & ABS](https://app.obsstepbrothers.com/guides/1995-one-year-truck/index.md): Inside, it's the new truck. Under the hood, it's still the old one. That's why so many parts only fit a 1995. For 1988-98 Chevy and GMC trucks.
 - [1994 Chevy C1500 Specs From GM's Dealer Order Guide](https://app.obsstepbrothers.com/guides/1994-c1500-specs/index.md): These come straight off Chevrolet's 1994 dealer order guide, dated January 10, 1994. We're working through the other years.
 - [88-98 Chevy Truck Dimensions, Weight & Payload](https://app.obsstepbrothers.com/guides/dimensions-weight-payload/index.md): From GM's 1994 order guide and GM's body builder book for the last of these trucks. For 1988-98 Chevy and GMC trucks.
 - [88-98 Chevy Truck Frame: Specs, Drilling & Welding](https://app.obsstepbrothers.com/guides/frame/index.md): What GM says, what owners have measured, and where you can and can't drill. For 1988-98 Chevy and GMC trucks.
