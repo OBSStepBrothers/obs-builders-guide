@@ -106,7 +106,7 @@ async function badge(){const a=document.querySelector('nav a[href="#cards"]');if
 window.obsPacks=()=>badge();addEventListener("obspacks",badge);addEventListener("storage",e=>{if(e.key==="obswait"||e.key==="obspk")badge()});
 
 /* ---------- Build: everything about changing the truck, in one place ---------- */
-const BG=[["Stance",[["builder","Stance builder","Drop, spindles, arms and what fits"],["area-suspension","Suspension and stance","Get it low, and know why it works"],["wiring-lean","Fix the Chevy lean","Level it side to side"]]],
+const BG=[["Stance",[["builder","Suspension and stance","Get it low, and know why it works"],["wiring-lean","Fix the Chevy lean","Level it side to side"]]],
  ["Wheels and tires",[["area-wheels","Wheels and tires","Size, offset, backspacing and fit"],["tires","Tire size and gears","Height, speedometer and gears"],["offset","Offset and backspacing","Where a wheel will sit"]]],
  ["Brakes",[["area-brakes","Brakes","Rotors, big brakes and wheel room"],["wiring-rdsc","Rear disc conversion","Drums to discs"],["wiring-mcsw","Newer master cylinder","Why some love it and some hate it"]]],
  ["Engine swaps",[["wiring-lsb","LS swap, start to finish","Every step and what goes wrong"],["lsp","LS parts list","What a swap needs"],["wiring-e80","4L80E behind an LS","1991 to 93 4L80E"],["ttool","Transmission check","Is that 4L60E right for an LS?"],["wiring-gls","Stock gauges on an LS swap","Keep the factory cluster working"]]],
