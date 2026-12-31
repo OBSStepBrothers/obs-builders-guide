@@ -79,7 +79,7 @@ function doors(){const hx=$("hx");if(!hx||$("hdoors"))return;const d=document.cr
  run=r=>{if(r.nodeType===1&&r.matches(Q))fix(r);r.querySelectorAll&&r.querySelectorAll(Q).forEach(fix)},
  watch=root=>{if(!root||seen.has(root))return;seen.add(root);run(root.nodeType===9?root.body:root);let q=new Set(),on=0;new MutationObserver(L=>{for(const m of L)for(const n of m.addedNodes){if(n.nodeType===1)q.add(n);else if(n.nodeType===3&&n.parentElement)q.add(n.parentElement)}if(q.size&&!on){on=1;requestAnimationFrame(()=>{on=0;const x=[...q];q=new Set();x.forEach(n=>n.isConnected&&run(n));hosts()})}}).observe(root.nodeType===9?root.body:root,{childList:true,subtree:true})},
  hosts=()=>{for(const i of["chost","whost"]){const h=$(i);if(h){if(h.shadowRoot)watch(h.shadowRoot);for(const c of h.children)if(c.shadowRoot)watch(c.shadowRoot)}}};
- watch(document);hosts();addEventListener("hashchange",()=>[60,500,1500,4000].forEach(t=>setTimeout(hosts,t)));[500,1500,4000].forEach(t=>setTimeout(hosts,t))})();
+ if(window.OBSSAFE>=3)return;watch(document);hosts();addEventListener("hashchange",()=>[60,500,1500,4000].forEach(t=>setTimeout(hosts,t)));[500,1500,4000].forEach(t=>setTimeout(hosts,t))})();
 
 /* ---------- the red number on an icon ----------
    Garage: things that need them (acct.js). Cards: unopened packs. Tools, SB and Learn: new things added since they last opened it. */

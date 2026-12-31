@@ -3,6 +3,26 @@
 <title>OBS Step Brothers Ultimate Builders Guide</title>
 <meta name="claude:search" content="Guide and tool for building a 1988-98 Chevrolet or GMC OBS (GMT400) truck. Tap a part of the truck to learn it, see how low it sits, check wheel, tire and offset fit, and keep build lists. Turn a truck photo into a foil trading card and rip it from a pack. The OBS Step Brothers section has the crew, latest episode and show schedule behind a garage door. Also called a stance visualizer or lowering guide.">
 
+<script>
+/* Safe start. If the page dies while it's opening (a browser crash, not somebody leaving), the next open switches off one more group of features until it stays up, and remembers that for this phone.
+   1: offline copy, card sync, map card redraw. 2: the map. 3: the last-line rule and moving or filtered effects. 4: accounts.
+   Bump R when a real fix ships, so phones go back to everything on. */
+(()=>{const R=1,K="obsboot",S=localStorage,put=S.setItem.bind(S);let b;try{b=JSON.parse(S.getItem(K))||{}}catch{b={}}if(b.r!==R)b={r:R,l:0,c:0,h:[]};
+ const now=Date.now();if(b.on&&now-b.on<6e5){b.c++;b.l=Math.min(4,b.l+1);b.h.push({l:b.pl,log:(b.log||[]).slice(-45),at:b.tick});b.h=b.h.slice(-6)}
+ window.OBSSAFE=b.l;b.pl=b.l;b.on=now;b.log=[];const t0=performance.now(),save=()=>{try{put(K,JSON.stringify(b))}catch{}};
+ const mark=window.OBSMARK=m=>{if(done)return;b.log.push(Math.round(performance.now()-t0)+" "+String(m).slice(0,60));if(b.log.length>90)b.log.shift();save()};let done=false;
+ mark("start "+(navigator.standalone?"icon":"web")+" "+(navigator.userAgent.match(/Version\/[\d.]+/)||[""])[0]+" "+innerWidth+"x"+innerHeight+" sw"+(navigator.serviceWorker&&navigator.serviceWorker.controller?1:0));
+ if(b.l>=1&&navigator.serviceWorker)navigator.serviceWorker.getRegistrations().then(L=>L.forEach(x=>x.unregister())).catch(()=>{});
+ if(b.l>=3)document.documentElement.classList.add("sf3");
+ addEventListener("load",()=>mark("loaded"));document.addEventListener("load",e=>{const t=e.target;if(t.tagName&&t.tagName!=="LINK"){const u=String(t.currentSrc||t.src||t.tagName);mark(u.startsWith("data:")?"data pic "+u.length:u.split("/").pop().slice(0,40))}},true);
+ addEventListener("error",e=>mark("ERR "+(e.message||(e.target&&e.target.src)||"")),true);addEventListener("unhandledrejection",e=>mark("REJ "+(e.reason&&e.reason.message||"")));
+ document.fonts&&document.fonts.ready.then(()=>mark("fonts"));
+ const iv=setInterval(()=>{b.tick=Math.round(performance.now()-t0)+"ms n"+document.getElementsByTagName("*").length;save()},250);
+ const off=w=>{b.on=0;b.log.push(w);save()};addEventListener("pagehide",()=>off("left"));document.addEventListener("visibilitychange",()=>{if(done)return;if(document.hidden)off("hidden");else{b.on=Date.now();save()}});
+ setTimeout(()=>{done=true;clearInterval(iv);b.on=0;save();if(!b.c)return;try{localStorage.setItem("obsbootlog",JSON.stringify(b.h))}catch{}
+  const d=document.createElement("div");d.style.cssText="position:fixed;left:16px;right:16px;bottom:calc(100px + env(safe-area-inset-bottom));z-index:99999;background:#1d1d1f;color:#fff;border-radius:12px;padding:12px 14px;font:600 14px/1.4 -apple-system,sans-serif;box-shadow:0 6px 20px #0006";
+  d.textContent="The app had trouble opening, so it turned some extras off on this phone. Code "+b.l+". Tap to close.";d.onclick=()=>d.remove();document.body.append(d)},12000);
+})()</script><style>.sf3 *,.sf3 *::before,.sf3 *::after{animation:none!important;transition:none!important;filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;mix-blend-mode:normal!important;-webkit-mask:none!important;mask:none!important}</style>
 <style>
 :root{color-scheme:light dark;--bg:#eeecea;--ink:#1d1c1b;--mut:#54524f;--line:#b4aea3;--soft:#e8e6e3;--teal:#eae8e5;--deep:#f0efec;--hot:#c61010;--onhot:#f0efed;--ok:#289a60}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -620,5 +640,5 @@ html,body,body.dk{background-color:#141416!important}
 <footer class="band"><div class="in"><p>By OBS Step Brothers, whose own parts are listed here too. Prices and specs were read from the linked pages on <span id="cd"></span> and can change. Confirm fitment with the maker before ordering. Brand names belong to their owners, and a listing does not mean they endorse this app. <a href="#brands" style="color:inherit">For brands</a></p></div></footer>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])'))c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex]?.textContent||''}).observe(document,{childList:true,subtree:true})</script>
 <script src="env.js"></script><script src="parts.js"></script><script src="howto.js"></script>
-<script src="look.js"></script><script src="sbdata.js"></script><script src="side.js"></script><script src="app.js"></script><script src="home2.js"></script><script src="install.js"></script><script src="todo.js"></script><script src="share.js"></script><script type="module" src="acct.js"></script>
-<script>if("serviceWorker"in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}))</script><script>window.OBSV="0e75b65f5cb2"</script><script src="update.js"></script></body></html>
+<script src="look.js"></script><script src="sbdata.js"></script><script src="side.js"></script><script src="app.js"></script><script src="home2.js"></script><script src="install.js"></script><script src="todo.js"></script><script src="share.js"></script><script>if(!(window.OBSSAFE>=4))document.write('<script type="module" src="acct.js"><\/script>')</script>
+<script>if(!(window.OBSSAFE>=1)&&"serviceWorker"in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}))</script><script>window.OBSV="40085ba28090"</script><script src="update.js"></script></body></html>
