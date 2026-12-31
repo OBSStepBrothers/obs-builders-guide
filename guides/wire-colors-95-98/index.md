@@ -43,6 +43,50 @@ This is where alarms and remote starts get tied in. If yours was cut up, start l
 
 [No brake lights](https://app.obsstepbrothers.com/guides/no-brake-lights/)
 
+## Back of the truck
+
+- Yellow Left blinker and left brake light
+- Dark green Right blinker and right brake light
+- Light green Backup lights
+- Brown Tail lights and license plate
+- Black Ground
+
+The brake lights and blinkers share a wire on each side. There's no separate brake wire going to the taillights. The harness unplugs near the end of the frame on the driver's side, so test it there.
+
+[Blinkers don't work right](https://app.obsstepbrothers.com/guides/blinkers-dont-work/)
+
+## Trailer wires
+
+- Heavy orange, or red Battery power for the trailer. One end is taped up by the brake booster
+- Heavy blue Trailer brakes. It goes to a brake controller, not to the lights
+- Thick white Ground
+- Thin white Third brake light. It's not a ground
+
+The lights use the same colors as the back of the truck. From the factory, orange and blue are usually rolled up and not hooked to anything. Look by the brake booster and at the left frame rail.
+
+[Trailer lights don't work](https://app.obsstepbrothers.com/guides/trailer-lights-not-working/)
+
+## Door locks
+
+- Light blue Lock, from the switch
+- White Unlock, from the switch
+- Gray Lock, at the motor in the door
+- Tan Unlock, at the motor in the door
+- Orange Power, always on
+- Black Ground
+
+The motor runs backwards to unlock, so gray and tan trade power and ground. Trucks with a key fob have a relay in between.
+
+[Power windows or locks quit](https://app.obsstepbrothers.com/guides/power-windows-locks/)
+
+## Factory amp
+
+- Pink Turns the amp on. It comes from the radio plug
+
+Most pickups don't have a separate amp. Tahoes and Suburbans with extra rear speakers can, under the driver's seat or the console. If the rear speakers quit after a new radio, hook its blue wire to pink.
+
+[New radio, no sound or no power](https://app.obsstepbrothers.com/guides/new-radio-no-sound/)
+
 ## Front windows
 
 - Dark blue and brown Driver's window. Blue is up, brown is down
@@ -65,6 +109,6 @@ No high speed? Look at the red wire first. It melts at the plug behind the glove
 
 ## Still checking
 
-Door locks, blinkers, backup lights, the trailer plug and the factory amp. Our sources don't agree or don't have them, so we left them out.
+The speaker wires at the factory amp, and rear doors on Suburbans and Tahoes. We haven't found those yet.
 
-Where this came from: the12volt.com, matched to the 1993 factory diagrams, and owners on gmt400.com and 2carpros.com.
+Where this came from: GM's body builder book for the back of the truck and the trailer wires, the12volt.com matched to the 1993 factory diagrams, and owners reading from the 95 and 98 service manuals.

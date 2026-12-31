@@ -8,8 +8,10 @@ const J=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catc
 /* ---------- what's new: add a date block on top each time something goes in ---------- */
 let UPD=[
  {d:"2026-12-31",n:"December 31, 2026",l:[
+  ["wiring-h-inside","The interior, year by year","Square and round dashes, seats, seat belts and door panels","Learn"],
+  ["wiring-h-inside","The interior, year by year","Square and round dashes, seats, seat belts and door panels","Learn"],
   ["wiring-fuses95","Fuses, 95 to 98","What every fuse runs, dash and under the hood","Fix"],
-  ["wiring-wires95","Wire colors, 95 to 98","Radio, ignition, windows and the blower relay","Fix"],
+  ["wiring-wires95","Wire colors, 95 to 98","Radio, ignition, locks, windows, rear lights and trailer wires","Fix"],
   ["dually","LG Billet dually build","What we found, what we're fixing and how far along it is","Step Brothers"],
   ["wiring-h-hiding","What's hiding in that truck?","Hacked up wiring and the other surprises, before you buy one","Learn"],
   ["buy","Am I buying a bad one?","Take it to the seller's driveway. Check it off and see what the truck really costs","Learn"],
@@ -93,11 +95,11 @@ function doors(){const hx=$("hx");if(!hx||$("hdoors"))return;const d=document.cr
 /* ---------- never leave one word alone on the last line: the last two words stay together, everywhere, as pages are drawn ---------- */
 (()=>{const Q="p,li,small,dd,label,h1,h2,h3,h4,h5,summary,figcaption,blockquote,.lead,.hint,b,strong,span,div,em,a,dt,td",ANY=/^(B|STRONG|SPAN|DIV|EM|A)$/,seen=new WeakSet(),
  last=e=>{let n=e.lastChild;while(n){if(n.nodeType===3){if(n.data.trim())return n;n=n.previousSibling}else if(n.nodeType===1){if(/^(BR|INPUT|SELECT|TEXTAREA|SVG|IMG)$/i.test(n.tagName))return null;if(!n.textContent.trim()){n=n.previousSibling;continue}if(/^(P|DIV|UL|OL|LI|H[1-6]|BUTTON|LABEL|SMALL)$/.test(n.tagName))return null;n=n.lastChild}else n=n.previousSibling}return null},
- fix=e=>{if(ANY.test(e.tagName)){let own=0;for(const n of e.childNodes)if(n.nodeType===3&&n.data.trim().includes(" ")){own=1;break}if(!own)return;const d=getComputedStyle(e).display;if(d==="inline"||d==="none"&&!e.offsetParent&&e.tagName!=="DIV"&&e.tagName!=="B"&&e.tagName!=="SPAN")return}if(e.isContentEditable||e.closest("svg"))return;const w=e.textContent.trim().split(/\s+/).length;if(w<3)return;const t=last(e);if(!t)return;const m=t.data.match(/^([\s\S]*\S)?([ \n]+)(\S{1,16})(\s*)$/);if(m&&m[3].length>0)t.data=(m[1]||"")+"\u00a0"+m[3]+m[4]},
+ fix=e=>{if(ANY.test(e.tagName)){let own=0;for(const n of e.childNodes)if(n.nodeType===3&&n.data.trim().includes(" ")){own=1;break}if(!own)return;const d=getComputedStyle(e).display;if(d==="inline"&&!e.classList.contains("lnk")||d==="none"&&!e.offsetParent&&e.tagName!=="DIV"&&e.tagName!=="B"&&e.tagName!=="SPAN")return}if(e.isContentEditable||e.closest("svg"))return;const w=e.textContent.trim().split(/\s+/).length;if(w<3)return;const t=last(e);if(!t)return;const m=t.data.match(/^([\s\S]*\S)?([ \n]+)(\S{1,16})(\s*)$/);if(m&&m[3].length>0)t.data=(m[1]||"")+"\u00a0"+m[3]+m[4]},
  run=r=>{if(r.nodeType===1&&r.matches(Q))fix(r);r.querySelectorAll&&r.querySelectorAll(Q).forEach(fix)},
  watch=root=>{if(!root||seen.has(root))return;seen.add(root);run(root.nodeType===9?root.body:root);let q=new Set(),on=0;new MutationObserver(L=>{for(const m of L)for(const n of m.addedNodes){if(n.nodeType===1)q.add(n);else if(n.nodeType===3&&n.parentElement)q.add(n.parentElement)}if(q.size&&!on){on=1;requestAnimationFrame(()=>{on=0;const x=[...q];q=new Set();x.forEach(n=>n.isConnected&&run(n));hosts()})}}).observe(root.nodeType===9?root.body:root,{childList:true,subtree:true})},
  hosts=()=>{for(const i of["chost","whost"]){const h=$(i);if(h){if(h.shadowRoot)watch(h.shadowRoot);for(const c of h.children)if(c.shadowRoot)watch(c.shadowRoot)}}};
- if(window.OBSSAFE>=3)return;watch(document);hosts();addEventListener("hashchange",()=>[60,500,1500,4000].forEach(t=>setTimeout(hosts,t)));[500,1500,4000].forEach(t=>setTimeout(hosts,t))})();
+ if(window.OBSSAFE>=3)return;watch(document);hosts();window.obsFix=hosts;addEventListener("hashchange",()=>[60,500,1500,4000].forEach(t=>setTimeout(hosts,t)));[500,1500,4000].forEach(t=>setTimeout(hosts,t))})();
 
 /* ---------- the red number on an icon ----------
    Garage: things that need them (acct.js). Cards: unopened packs. Tools, SB and Learn: new things added since they last opened it. */
