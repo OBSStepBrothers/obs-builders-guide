@@ -1,0 +1,6 @@
+# Search engines and AI helpers are welcome here.
+User-agent: *
+Allow: /
+Disallow: /__/
+
+Sitemap: https://app.obsstepbrothers.com/sitemap.xml
