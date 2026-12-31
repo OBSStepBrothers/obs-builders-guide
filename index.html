@@ -8,7 +8,8 @@
    1: offline copy, card sync, map card redraw. 2: the map. 3: the last-line rule and moving or filtered effects. 4: accounts.
    Bump R when a real fix ships, so phones go back to everything on. */
 (()=>{const R=1,K="obsboot",S=localStorage,put=S.setItem.bind(S);let b;try{b=JSON.parse(S.getItem(K))||{}}catch{b={}}if(b.r!==R)b={r:R,l:0,c:0,h:[]};
- const now=Date.now();if(b.on&&now-b.on<6e5){b.c++;b.l=Math.min(4,b.l+1);b.h.push({l:b.pl,log:(b.log||[]).slice(-45),at:b.tick});b.h=b.h.slice(-6)}
+ const now=Date.now();if(b.c&&now-(b.ct||0)>864e5){b.l=0;b.c=0;b.sw=0;b.sh=0} /* a day later, try again with everything on */
+ if(b.on&&now-b.on<6e5){b.c++;b.ct=now;b.l=Math.min(4,b.l+1);b.h.push({l:b.pl,log:(b.log||[]).slice(-45),at:b.tick});b.h=b.h.slice(-6)}
  
  // it died while opening and an older offline helper is still running this page: throw that out first and start clean, once
  const SW=navigator.serviceWorker;if(b.c&&!b.sw&&SW&&SW.controller){b.sw=1;b.l=0;b.on=0;try{put(K,JSON.stringify(b))}catch{}window.stop();const T=(p,n)=>Promise.race([p,new Promise(r=>setTimeout(r,n))]);
@@ -23,7 +24,7 @@
  document.fonts&&document.fonts.ready.then(()=>mark("fonts"));
  const iv=setInterval(()=>{b.tick=Math.round(performance.now()-t0)+"ms n"+document.getElementsByTagName("*").length;save()},250);
  const off=w=>{b.on=0;b.log.push(w);save()};addEventListener("pagehide",()=>off("left"));document.addEventListener("visibilitychange",()=>{if(done)return;if(document.hidden)off("hidden");else{b.on=Date.now();save()}});
- setTimeout(()=>{done=true;clearInterval(iv);b.on=0;save();try{if(b.l<1&&navigator.serviceWorker.controller)navigator.serviceWorker.controller.postMessage("fill")}catch{}if(!b.c)return;try{localStorage.setItem("obsbootlog",JSON.stringify(b.h))}catch{}
+ setTimeout(()=>{done=true;clearInterval(iv);b.on=0;save();try{if(b.l<1&&navigator.serviceWorker.controller)navigator.serviceWorker.controller.postMessage("fill")}catch{}if(!b.c||b.l<1||b.sh===b.l)return;b.sh=b.l;save();try{localStorage.setItem("obsbootlog",JSON.stringify(b.h))}catch{}
   const d=document.createElement("div");d.style.cssText="position:fixed;left:16px;right:16px;bottom:calc(100px + env(safe-area-inset-bottom));z-index:99999;background:#1d1d1f;color:#fff;border-radius:12px;padding:12px 14px;font:600 14px/1.4 -apple-system,sans-serif;box-shadow:0 6px 20px #0006";
   d.textContent="The app had trouble opening, so it turned some extras off on this phone. Code "+b.l+". Tap to close.";d.onclick=()=>d.remove();document.body.append(d)},12000);
 })()</script><style>.sf3 *,.sf3 *::before,.sf3 *::after{animation:none!important;transition:none!important;filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;mix-blend-mode:normal!important;-webkit-mask:none!important;mask:none!important}</style>
@@ -645,4 +646,4 @@ html,body,body.dk{background-color:#141416!important}
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])'))c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex]?.textContent||''}).observe(document,{childList:true,subtree:true})</script>
 <script src="env.js"></script><script src="parts.js"></script><script src="howto.js"></script>
 <script src="look.js"></script><script src="sbdata.js"></script><script src="side.js"></script><script src="app.js"></script><script src="home2.js"></script><script src="install.js"></script><script src="todo.js"></script><script src="share.js"></script><script>if(!(window.OBSSAFE>=4))document.write('<script type="module" src="acct.js"><\/script>')</script>
-<script>if(!(window.OBSSAFE>=1)&&"serviceWorker"in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}))</script><script>window.OBSV="3897ab8fdf8a"</script><script src="update.js"></script></body></html>
+<script>if(!(window.OBSSAFE>=1)&&"serviceWorker"in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}))</script><script>window.OBSV="c2cc7f0308d8"</script><script src="update.js"></script></body></html>
