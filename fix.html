@@ -2,6 +2,7 @@
 <style>body{margin:0;padding:16px;background:#fff;color:#111;font:15px/1.4 -apple-system,sans-serif}h1{font-size:22px;margin:0 0 4px}pre{white-space:pre-wrap;word-break:break-word;font:11px/1.35 ui-monospace,Menlo,monospace;background:#f1efe9;padding:10px;border-radius:8px;margin:10px 0}button{display:block;width:100%;min-height:50px;margin:10px 0;border:0;border-radius:10px;background:#cf1f25;color:#fff;font:700 17px -apple-system,sans-serif}button.b{background:#1d1d1f}</style></head><body>
 <h1>App check</h1><p>Screenshot this page and send it to Claude.</p><pre id="o">Reading…</pre>
 <button id="off">Open the app with extras off</button><button class="b" id="on">Open the app the normal way</button>
+<button class="b" id="clr">Clear what this browser saved</button><p id="cm">Do the screenshot first. Clearing erases it. You'll need to sign in again in this browser.</p>
 <script>
 const o=document.getElementById("o"),L=[],say=t=>{L.push(t);o.textContent=L.join("\n")};
 const J=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
@@ -19,4 +20,12 @@ const J=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}
 })();
 const go=async l=>{const b=J("obsboot")||{r:1,c:0,h:[]};b.l=l;b.on=0;localStorage.setItem("obsboot",JSON.stringify(b));location.href="/?f="+Date.now()};
 document.getElementById("off").onclick=()=>go(4);document.getElementById("on").onclick=()=>go(0);
+const T=(p,n)=>Promise.race([p,new Promise(r=>setTimeout(r,n))]);
+document.getElementById("clr").onclick=async e=>{const B=e.target;if(!B.dataset.y){B.dataset.y=1;B.textContent="Tap again to clear it";return}B.disabled=true;B.textContent="Clearing…";
+ try{for(const r of await T(navigator.serviceWorker.getRegistrations(),3000)||[])await T(r.unregister(),2000)}catch(x){}
+ try{for(const n of await T(caches.keys(),3000)||[])await T(caches.delete(n),3000)}catch(x){}
+ let D=[];try{D=(await T(indexedDB.databases(),3000)||[]).map(d=>d.name)}catch(x){}
+ for(const n of new Set(D.concat("obscards","firebaseLocalStorageDb","firebase-heartbeat-database")))await T(new Promise(r=>{const q=indexedDB.deleteDatabase(n);q.onsuccess=q.onerror=r}),3000);
+ try{localStorage.clear();sessionStorage.clear()}catch(x){}
+ document.getElementById("cm").textContent="Cleared. Opening the app.";setTimeout(()=>location.href="/?c="+Date.now(),900)};
 </script></body></html>
