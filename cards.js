@@ -122,7 +122,9 @@ const put=(s,k,v)=>new Promise(r=>{if(!DB)return r(false);try{const x=DB.transac
 const all=s=>new Promise(r=>{if(!DB)return r([]);try{const q=DB.transaction(s).objectStore(s).getAll();q.onsuccess=()=>r(q.result);q.onerror=()=>r([])}catch{r([])}});
 /* ---------- where you are: gallery, one card (or a pack to rip), or the maker ---------- */
 let scr="";
-function go(n){if(scr==="view"&&n!=="view"){pk=null;deck=null}scr=n;$("gal").hidden=n!=="gal";$("view").hidden=n!=="view";$("mk2").hidden=n!=="make";$("realv").hidden=n!=="realv";if(n==="realv")real();for(const b of $("tabs").children)b.dataset.go===n?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current");if(n!=="gal")picking=null;if(n==="gal")binder();if(n==="make")preview();scrollTo(0,0)}
+/* making a card takes a free sign-in, so it's saved for good. Cards already on the phone can still be opened, changed and shared. No signal, no gate. */
+const needIn=()=>{try{return!!window.obsAsk&&navigator.onLine!==false&&!localStorage.getItem("obsacct")}catch{return false}};window.obsMake=()=>go("make");
+function go(n,ok){if(n==="make"&&!ok&&needIn()){window.obsAsk("card");return}if(scr==="view"&&n!=="view"){pk=null;deck=null}scr=n;$("gal").hidden=n!=="gal";$("view").hidden=n!=="view";$("mk2").hidden=n!=="make";$("realv").hidden=n!=="realv";if(n==="realv")real();for(const b of $("tabs").children)b.dataset.go===n?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current");if(n!=="gal")picking=null;if(n==="gal")binder();if(n==="make")preview();scrollTo(0,0)}
 $("tabs").onclick=e=>{const b=e.target.closest("button");if(b)go(b.dataset.go)};
 const tally=()=>{$("cnt").textContent=BIND.length||"";try{localStorage.setItem("obscardn",BIND.length);localStorage.setItem("obswait",waiting().length)}catch{}window.obsPacks?.()};
 function openCard(id){const x=BIND.find(i=>i.id===id);if(!x)return;deck=pk=null;cur={...x.c,id};look=x.look;if(x.nu){delete x.nu;put("cards",id,x)}draw();go("view");show()}
@@ -297,7 +299,7 @@ function unfill(c){const R={};for(const[k,v]of c.rows||[])R[k]=v;const d={name:c
  const fr=s=>{const m=String(s||"");const f=m.match(/^(.*?) front/),r=m.match(/(?:, |^)([^,]*?) rear/);if(!f&&!r)return[m,m];return[f?f[1]:"",r?r[1]:""]},cl=v=>String(v||"").replace(/ in$/,"");
  const[a,b]=fr(R.Drop);d.fd=cl(a);d.rd=cl(b);const W=(R.Wheels||"").match(/^(?:(.*?), )?((?:\d\dx[\d.]+)(?: front)?(?:, \d\dx[\d.]+ rear)?|\d\dx[\d.]+ rear)$/);if(W){d.ws=W[1]||"";const[f,r]=fr(W[2]);d.fw=f;d.rw=r}else d.ws=R.Wheels||"";const[t1,t2]=fr(R.Tires);d.ft=t1;d.rt=t2;return d}
 function editCard(id){const x=BIND.find(i=>i.id===id);if(!x||x.src||x.c.g)return;EDIT=id;fresh();const d=x.d||unfill(x.c);fill(d);for(const k of["fd","rd","model","body","year","dash"]){const s=$("f-"+k);if(s&&d[k]&&![...s.options].some(o=>o.value===d[k]))s.value=""}
- const i=new Image();i.onload=()=>{take(i,true);cut=!!x.c.cut;$("zs").value=Math.round((+x.c.s||1)*100);$("zy").value=-(+x.c.y||0);$("zr").value=+x.c.r||0;pic={img:x.c.img,cut};ui();view();preview()};i.src=x.c.img;edMode();go("make");$("say").textContent="Change anything you like, then tap Save changes."}
+ const i=new Image();i.onload=()=>{take(i,true);cut=!!x.c.cut;$("zs").value=Math.round((+x.c.s||1)*100);$("zy").value=-(+x.c.y||0);$("zr").value=+x.c.r||0;pic={img:x.c.img,cut};ui();view();preview()};i.src=x.c.img;edMode();go("make",1);$("say").textContent="Change anything you like, then tap Save changes."}
 $("edc").onclick=()=>editCard(cur.id);
 /* ready for the next photo */
 function fresh(){pic=O=M=null;hist=[];$("ed").hidden=true;F.reset();$("say").textContent=$("help").textContent=""}
@@ -320,14 +322,14 @@ window.obsStampVin=async n=>{await ready;let ch=0;for(const x of BIND)if(!x.src&
 window.obsCardPic=async(x,two)=>{const H=root&&root.host,hid=[];let e=H;while(e&&e!==document.body){if(e.hidden){hid.push(e);e.hidden=false}e=e.parentElement}const ps=H&&H.closest("section,div"),old=ps?ps.style.cssText:"";if(hid.length&&ps)ps.style.cssText+=";position:fixed!important;left:-9999px!important;top:0!important;visibility:hidden!important";try{return await picOf(x,two)}finally{hid.forEach(h=>h.hidden=true);if(hid.length&&ps)ps.style.cssText=old}};
 const picOf=async(x,two)=>{const a=await paint(front(x.look||"chrome",x.c));if(!two)return a.toDataURL("image/jpeg",.9);const b=await paint(backOf(x.c)),o=mk(2120,1460),g=o.getContext("2d");g.fillStyle="#121317";g.fillRect(0,0,o.width,o.height);g.drawImage(a,30,30);g.drawImage(b,1090,30);return o.toDataURL("image/jpeg",.9)};
 /* a card started from a truck in My garage */
-let GID=null;window.obsCardFrom=()=>{let t=null;try{t=JSON.parse(sessionStorage.getItem("obscardfrom"))}catch{}if(!t)return;GID=typeof t.id==="string"?t.id:null;try{sessionStorage.removeItem("obscardfrom")}catch{}go("make");
+let GID=null;window.obsCardFrom=()=>{let t=null;try{t=JSON.parse(sessionStorage.getItem("obscardfrom"))}catch{}if(!t)return;if(needIn()){window.obsAsk("card");return}GID=typeof t.id==="string"?t.id:null;try{sessionStorage.removeItem("obscardfrom")}catch{}go("make");
  const set=(id,v)=>{const e=$(id);if(!e||v==null||v==="")return;if(e.tagName==="SELECT"){const o=[...e.options].find(o=>o.value===String(v)||o.textContent===String(v));if(o)e.value=o.value}else e.value=String(v).slice(0,e.maxLength>0?e.maxLength:99)};
  const r=[...F.elements.tag].find(r=>r.value==="Owner's card");if(r)r.checked=true;
  const gm=t.mk==="GMC",md=t.model||"",model=md==="454 SS"?"Chevrolet 454 SS":md==="C1500"?(gm?"GMC Sierra C1500":"Chevrolet C1500"):md==="K1500"?(gm?"GMC Sierra K1500":"Chevrolet K1500"):md==="C2500"?"C2500":"";
  const cab=t.cab==="Crew cab"?"Crew cab":t.cab?(t.cab.split(" ")[0]+" cab "+(t.bed&&/Sportside/.test(t.bed)?"Sportside":t.bed&&/Long/.test(t.bed)?"long bed":"short bed")):"";
  set("f-name",t.nm||"");set("f-year",t.y);set("f-model",model);set("f-body",cab);set("f-fd",t.df||"Stock");set("f-rd",t.dr||"Stock");set("f-fw",t.fw);set("f-rw",t.rw);set("f-ft",t.ft);set("f-rt",t.rt);set("f-col",t.col);
  F.dispatchEvent(new Event("input"));const s=$("say");if(s)s.textContent="We filled in "+(t.name||"your truck")+" from My garage. Add a photo to finish it. It goes in My garage in your cards."};
-setTimeout(()=>window.obsCardFrom(),0);
+setTimeout(()=>{if(localStorage.getItem("obsacct")||!sessionStorage.getItem("obscardfrom"))window.obsCardFrom()},0);
 let crewT=0;window.obsCrewGo=()=>{let k=null;try{k=sessionStorage.getItem("obscrew");sessionStorage.removeItem("obscrew")}catch{}if(k&&CREW[k]){openCrew(k);crewT=Date.now();return true}return scr==="view"&&Date.now()-crewT<4000};
 window.obsCards={home:async()=>{if(!scr)return;$("gmsg").textContent="";await loadOurs();if(window.obsCrewGo())return;if(scr!=="make"&&scr!=="realv")await home()}};
 window.__c={rip,get cur(){return cur},BIND};
