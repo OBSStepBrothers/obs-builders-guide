@@ -810,19 +810,20 @@ const IC={engine:SV('<path d="M7 8h7l2 2h3v3h2v-2h1v6h-1v-2h-2v3h-3l-2 2H8l-2-2H
  list:SV('<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.500h6V4M8.500 10h7M8.500 14h7M8.500 18h4"/>'),
  truck:SV('<path d="M2 16V11l4-1 3-4h5v5h8v5h-2.500M9.500 16h5M2 16h2.500"/><circle cx="7" cy="16.500" r="2.300"/><circle cx="17" cy="16.500" r="2.300"/>'),
  stance:SV('<path d="M2 14V10l4-1 3-4h5v5h8v4"/><circle cx="7" cy="15" r="2.300"/><circle cx="17" cy="15" r="2.300"/><path d="M12 18.500v3M9.800 19.500 12 21.500l2.200-2"/>'),
+ garage:SV('<path d="M2.500 9 12 4l9.500 5v11h-19Z"/><path d="M6 20v-8.500h12V20M6 14.300h12M6 17.100h12"/>'),
  star:SV('<path d="m12 3 2.700 5.600 6.100.8-4.500 4.200 1.100 6.100L12 16.800 6.600 19.700l1.100-6.100L3.200 9.400l6.100-.8Z"/>'),
  gear:SV('<circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.300 5.300l2.100 2.100M16.600 16.600l2.100 2.100M5.300 18.700l2.100-2.100M16.600 7.400l2.100-2.100"/><circle cx="12" cy="12" r="6.500"/>'),bolt:ICON.wiring,book:ICON["wiring-truck"],codes:ICON.codes,bulb:ICON.bulbs};
-const SHORT={sbj:"Grandpa's Hand Me Down",sbg:"Project Nomad",sbh:"El Matador",maint:"Maintenance",ttool:"Trans check",lsp:"LS parts list",tires:"Tire size",gears:"Gears",offset:"Offset",codes:"Glove box code and VIN lookup",bulbs:"Bulb finder",wiring:"Fix it",lists:"My lists",builder:"Stance builder",guide:"Learn",sb:"Redemption","wiring-truck":"History and specs"};
-const icoFor=k=>/^parts/.test(k)?IC.truck:k==="tires"||k==="gears"?IC.tire:k==="offset"?IC.offset:k==="codes"?IC.codes:k==="bulbs"?IC.bulb:k==="lists"?IC.list:k==="builder"?IC.stance:k==="sb"||k==="sbj"||k==="sbg"||k==="sbh"?IC.star:k==="lsp"?IC.list:/^wiring-(rough|cool|codes|codes2)$/.test(k)?IC.engine:k==="ttool"?IC.gear:k==="maint"?IC.list:/^area-/.test(k)?IC.truck:k==="guide"||/^wiring-(h-|truck$)/.test(k)?IC.book:/^wiring/.test(k)?IC.bolt:IC.book;
+const SHORT={garage:"My garage",calendar:"Show calendar",shows:"Show calendar",allshows:"Every 2027 show",clubs:"Clubs",settings:"My settings",sbj:"Grandpa's Hand Me Down",sbg:"Project Nomad",sbh:"El Matador",maint:"Maintenance",ttool:"Trans check",lsp:"LS parts list",tires:"Tire size",gears:"Gears",offset:"Offset",codes:"Glove box code and VIN lookup",bulbs:"Bulb finder",wiring:"Fix it",lists:"My lists",builder:"Stance builder",guide:"Learn",sb:"Redemption","wiring-truck":"History and specs"};
+const icoFor=k=>k==="garage"?IC.garage:/^parts/.test(k)?IC.truck:k==="tires"||k==="gears"?IC.tire:k==="offset"?IC.offset:k==="codes"?IC.codes:k==="bulbs"?IC.bulb:k==="lists"?IC.list:k==="builder"?IC.stance:k==="sb"||k==="sbj"||k==="sbg"||k==="sbh"?IC.star:k==="lsp"?IC.list:/^wiring-(rough|cool|codes|codes2)$/.test(k)?IC.engine:k==="ttool"?IC.gear:k==="maint"?IC.list:/^area-/.test(k)?IC.truck:k==="guide"||/^wiring-(h-|truck$)/.test(k)?IC.book:/^wiring/.test(k)?IC.bolt:IC.book;
 const nm=k=>{if(SHORT[k]&&k!=="wiring-truck"&&k!=="sb")return SHORT[k];if(k==="sb")return"Redemption's build";if(k==="wiring-truck")return"History and specs";
  if(k.startsWith("area-")){const a=AREAS.find(x=>"area-"+x.k===k);return a?a.n:k}
  if(k.startsWith("wiring-")){const x=window.__D?.P?.find(p=>p.k===k.slice(7));if(x)return x.n;const h=$("whost")?.shadowRoot?.querySelector("h1");return h?h.textContent.trim():"Guide"}
  if(/^parts/.test(k)){const z=PZ.find(x=>"parts-"+x[0]===k.split(".")[0]);return z?z[1]+" parts":"Find a part"}
- let h=null;try{h=document.querySelector(`#v-${CSS.escape(k)} h1`)}catch{}return h?h.textContent.trim():k};
+ let h=null;try{h=document.querySelector(`#v-${CSS.escape(k)} h1`)}catch{}if(!h)return k;h=h.cloneNode(true);h.querySelectorAll("a,button,svg").forEach(x=>x.remove());return h.textContent.replace(/\s+/g," ").trim()||k}; /* a page title can hold buttons, like Settings. Read only the title */
 const cur=()=>sheet||location.hash.slice(1)||"home";
 const favable=k=>!["home","cards","crew","tools","area","lists",""].includes(k)&&!/^(map|cards-|control|signin|privacy|acct-|take=|install$|badges$|show=|showpage=|stop=|award=)/.test(k);
 const DEF=[["tires","Tire size"],["wiring-rough","Runs rough"],["wiring","Fix it"],["codes","Glove box code and VIN lookup"]];
-const favs=()=>J("obsfav",DEF).map(f=>f[0]==="codes"?[f[0],"Glove box & VIN",...f.slice(2)]:f),isFav=k=>favs().some(f=>f[0]===k);
+const favs=()=>J("obsfav",DEF).map(f=>f[0]==="codes"?[f[0],"Glove box & VIN",...f.slice(2)]:f[0]==="garage"||f[1]===f[0]&&SHORT[f[0]]?[f[0],SHORT[f[0]],...f.slice(2)]:f),isFav=k=>favs().some(f=>f[0]===k);
 const goK=k=>{if(STAND.includes(k))openTool(k);else if(location.hash.slice(1)===k)route(true);else location.hash=k};
 const money=v=>"$"+Math.round(v).toLocaleString("en-US"),amz=u=>/amzn\.to|amazon\.com/.test(u||""),url=u=>/^https?:\/\//.test(u)?u:/^[\w-]+\.(com|net|org)$/.test(u||"")?"https://"+u:null;
 const DISC=`<p class="sm disc">Some of these are affiliate links. As an Amazon Associate, OBS Step Brothers earns from qualifying purchases. That never changes what's listed. These are the parts on the truck.</p>`;
@@ -879,7 +880,7 @@ function hx(){const hm=document.querySelector("#v-home .hm");if(!hm)return;let b
  if(!b){b=document.createElement("div");b.id="hx";b.innerHTML=`<div id="hwo"></div><div id="hfav"></div><div id="hpick"></div>`;hm.querySelector("h1").after(b)}
  const s=hm.querySelector(".seek");if(s&&s.parentNode!==b)b.prepend(s);
  $("hwo").innerHTML="";
- const l=J("obslast",null);$("hpick").innerHTML=l&&l[0]&&!/^owner/.test(l[0])?`<button class="pick" data-a="kgo" data-v="${esc(l[0])}"><span>Last visited</span><b>${esc(l[1])}</b></button>`:"";
+ const l=J("obslast",null);$("hpick").innerHTML=l&&l[0]&&!/^owner/.test(l[0])?`<button class="pick" data-a="kgo" data-v="${esc(l[0])}"><span>Last visited</span><b>${esc(l[0]==="garage"||l[1]===l[0]?SHORT[l[0]]||l[1]:l[1])}</b></button>`:"";
  const f=favs();$("hfav").innerHTML=`<div class="fh"><h2>Favorites</h2>${f.length?`<button class="lnk" data-a="fedit">${fEdit?"Done":"Edit"}</button>`:""}</div><div class="fg">${f.map(([k,n])=>`<div class="ft"><button data-a="kgo" data-v="${esc(k)}">${icoFor(k)}<span>${esc(n)}</span></button>${fEdit?`<button class="ffx" data-a="funfav" data-v="${esc(k)}" aria-label="Remove ${esc(n)}">&times;</button>`:""}</div>`).join("")}</div><p class="sm fhint">Tap ${IC.star} Favorite at the top of any page to keep it here.</p>`;
  $("hareas").querySelector('[data-v="garren"]')?.remove();
  let r=$("hsb");/* lives on the Step Brothers page now */
