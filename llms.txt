@@ -90,6 +90,10 @@ Every guide has a plain text copy: add index.md to its address. The full list as
 - [88-98 Chevy Truck Fuse Box & Convenience Center](https://app.obsstepbrothers.com/guides/fuse-box-diagram/index.md): What every fuse does, what the convenience center is, and which fuses you can tap for key-on or always-on power when you add a remote wire, a dash cam or...
 - [4 Pin Relay Wiring: What Pins 30, 85, 86 & 87 Do](https://app.obsstepbrothers.com/guides/relay-wiring/index.md): A relay lets a little switch run something big. It's how you add lights the right way, and a bad one can leave you stranded.
 
+## Body and cab
+
+- [88-98 Chevy Fenders & Hood Won't Line Up? Check Cab Mounts](https://app.obsstepbrothers.com/guides/fenders-hood-wont-line-up-cab-mounts/index.md): Stop forcing it. If you're chipping paint to make a panel fit, something behind it is off.
+
 ## Suspension
 
 - [Chevy Lean: Why Your 88-98 Truck Sits Low on One Side](https://app.obsstepbrothers.com/guides/chevy-lean/index.md): The Chevy lean: why it sits low on one side. The rear sits lower on the driver side. It started leaning after I lowered it.

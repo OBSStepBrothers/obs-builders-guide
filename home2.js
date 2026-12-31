@@ -7,6 +7,11 @@ const J=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catc
 
 /* ---------- what's new: add a date block on top each time something goes in ---------- */
 let UPD=[
+ {d:"2026-12-31",n:"December 31, 2026",l:[
+  ["wreck","My truck was in a wreck","Show us where it got damaged and get a list of what to check, with the parts","Fix"],
+  ["wiring-mounts","Fenders and hood won't line up?","It might be your cab mounts. Learn from Project Nomad","Fix"],
+  ["repair","I need a body or interior part","Pick the section, tap the piece, see where to get it","Fix"],
+  ["dash","Dash: factory or billet","Both ways to fix up your dash, side by side","Build"]]},
  {d:"2026-12-30",n:"December 30, 2026",l:[
   ["badges","Daily streaks","Open the guide every day and earn seven new odometer badges","Garage"],
   ["map","Show signs on the map","Real roadside signs mark the shows we're headed to","Map"],
@@ -110,7 +115,7 @@ const BG=[["Stance",[["builder","Suspension and stance","Get it low, and know wh
  ["Wheels and tires",[["area-wheels","Wheels and tires","Size, offset, backspacing and fit"],["tires","Tire size and gears","Height, speedometer and gears"],["offset","Offset and backspacing","Where a wheel will sit"]]],
  ["Brakes",[["area-brakes","Brakes","Rotors, big brakes and wheel room"],["wiring-rdsc","Rear disc conversion","Drums to discs"],["wiring-mcsw","Newer master cylinder","Why some love it and some hate it"]]],
  ["Engine swaps",[["wiring-lsb","LS swap, start to finish","Every step and what goes wrong"],["lsp","LS parts list","What a swap needs"],["wiring-e80","4L80E behind an LS","1991 to 93 4L80E"],["ttool","Transmission check","Is that 4L60E right for an LS?"],["wiring-gls","Stock gauges on an LS swap","Keep the factory cluster working"]]],
- ["Inside",[["wiring-clsw","Needle gauges in an 88 to 91","The moonie cluster swap"],["parts-billet","Billet parts","Dash vents, handles, knobs, pedals and trim"]]],
+ ["Inside",[["dash","Dash: factory or billet","Put it back like GM built it, or dress it up"],["wiring-clsw","Needle gauges in an 88 to 91","The moonie cluster swap"],["parts-billet","Billet parts","Dash vents, handles, knobs, pedals and trim"]]],
  ["Step Brothers builds",[["sb","Redemption","Garren's 1994 Sportside"],["sbj","Grandpa's Hand Me Down","Juston's bagged 1990 stepside"],["sbg","Project Nomad","Gary's cammed LS 1988 stepside"],["sbh","El Matador","Hector's bagged LS 1990 stepside"]]]];
 window.buildV=()=>{$("buildout").innerHTML=`<div class="phead" style="--img:url(door-build.webp)"><div class="phi" data-px=".18"></div><div class="pht"><p class="kick">Build</p><h1>Change it</h1><p>Pick what you want to change. Each one teaches you how before it shows you parts.</p></div></div>
  ${BG.map(([g,l])=>`<section class="bgp"><h2>${g}</h2><div class="bgl">${l.map(([v,n,s])=>`<a href="#${v}"><b>${esc(n)}</b><span>${esc(s)}</span><i aria-hidden="true">›</i></a>`).join("")}</div></section>`).join("")}
@@ -123,9 +128,9 @@ function heads(){for(const[id,img,k,t,s]of[["v-guide","door-learn.webp","Learn",
 function wHead(){const d=document.querySelector("#v-wiring>.phead");if(!d)return;const L=/^wiring-(h-|truck)/.test(location.hash.slice(1));if(d.dataset.l===String(L))return;d.dataset.l=L;d.style.setProperty("--img",`url(${L?"door-learn":"door-fix"}.webp)`);d.querySelector(".kick").textContent=L?"Learn":"Fix";d.querySelector("h2").textContent=L?"Know your truck":"Something's wrong";d.querySelector("p:last-child").textContent=L?"History, factory specs and how it all works.":"Find out why, then trace the wire."}
 addEventListener("hashchange",()=>setTimeout(wHead,30));setTimeout(wHead,300);setTimeout(wHead,1500);
 /* ---------- one shop photo behind everything; the page scrolls over it ---------- */
-const DARK=new Set(["home","area","tools","lsp","sb","sbj","sbg","sbh","ttool","maint","build","new","parts","garage","wiring"]);
+const DARK=new Set(["wreck","repair","dash","home","area","tools","lsp","sb","sbj","sbg","sbh","ttool","maint","build","new","parts","garage","wiring"]);
 function bgLayer(){let b=$("bgimg");if(!b){b=document.createElement("div");b.id="bgimg";b.setAttribute("aria-hidden","true");document.body.prepend(b)}
- const h=(location.hash.slice(1)||"home"),v=/^wiring(-|$)/.test(h)?"wiring":/^parts([-.]|$)/.test(h)?"parts":/^area-/.test(h)?"area":h;document.body.classList.toggle("dk",DARK.has(v)&&!document.querySelector("main.sheet"))}
+ const h=(location.hash.slice(1)||"home"),v=/^wiring(-|$)/.test(h)?"wiring":/^parts([-.]|$)/.test(h)?"parts":/^repair(-|$)/.test(h)?"repair":/^area-/.test(h)?"area":h;document.body.classList.toggle("dk",DARK.has(v)&&!document.querySelector("main.sheet"))}
 /* ---------- parallax: anything marked data-px drifts slower than the page ---------- */
 let tick=0;
 function px(){if(tick)return;tick=requestAnimationFrame(()=>{tick=0;const vh=innerHeight,y=scrollY,on=!still();document.documentElement.style.setProperty("--py",on?(y*.25).toFixed(1):0);document.documentElement.style.setProperty("--bgy",on?(-Math.min(y,4000)*.12).toFixed(1)+"px":"0px");
@@ -144,7 +149,7 @@ function deco(){const hm=document.querySelector("#v-home .hm");if(!hm)return;
  if(!hm.querySelector(".tblk")){const t=document.createElement("div");t.className="tblk";t.innerHTML='<div class="wide"><b>Ultimate Builders Guide</b><span>for 88–98 trucks</span></div><div><small>Drawn</small><b>OBS Step Brothers</b></div><div class="cl"><small>Checked</small><b>Community of Builders &amp; AI</b></div><div><small>Rev</small><b>'+(UPD[0]?UPD[0].d.slice(5).replace("-",".")+"."+UPD[0].d.slice(2,4):"")+'</b></div><div><small>Covers</small><b>1988–1998</b></div><div><small>Scale</small><b>Not to scale</b></div><div><small>Sheet</small><b>01 of 05</b></div>';hm.append(t)}else hm.append(hm.querySelector(".tblk"))}
 /* run with the guide's own router */
 function homeBtn(){const hd=document.querySelector("header .in");if(!hd)return;let a=$("hhome");if(!a){a=document.createElement("a");a.id="hhome";a.href="#home";a.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5.500 9.500V20h13V9.500"/><path d="M10 20v-5.500h4V20"/></svg><span>Home</span>';const lg=hd.querySelector(".logo");lg?lg.after(a):hd.append(a)}const h=location.hash.slice(1);a.hidden=!h||h==="home"}
-function onRoute(){bgLayer();homeBtn();const h=location.hash.slice(1)||"home";if(h==="home"||h===""){banner();hero();doors();badge();deco();guest();setTimeout(deco,400)}if(h==="new")window.newV();if(h==="build")window.buildV();heads();px();setTimeout(px,300)}
+function onRoute(){bgLayer();homeBtn();const h=location.hash.slice(1)||"home";if(h==="home"||h===""){banner();hero();doors();badge();deco();guest();setTimeout(deco,400)}if(h==="new")window.newV();if(h==="build")window.buildV();window.repairV?.();heads();px();setTimeout(px,300)}
 addEventListener("hashchange",()=>setTimeout(onRoute,0));
 addEventListener("storage",e=>{if(e.key==="obsgarage"||e.key==="obsmine")hero()});
 document.addEventListener("visibilitychange",()=>{if(!document.hidden){badge();if(!$("v-home").hidden)hero()}});

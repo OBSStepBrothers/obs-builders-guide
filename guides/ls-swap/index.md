@@ -8,6 +8,10 @@ Covers: 88 to 98
 
 What people run into, in the order you'll run into it. For the wires, see Which wires to hook up for an LS swap.
 
+## Taking the front clip off?
+
+Check the cab mounts while it's apart, before anything goes back on. We learned that one the hard way. Go to [Fenders and hood won't line up?](https://app.obsstepbrothers.com/guides/fenders-hood-wont-line-up-cab-mounts/)
+
 ## Mounts first
 
 1. Bolt-in mounts are sold for these trucks. 2WD and 4WD are different.
