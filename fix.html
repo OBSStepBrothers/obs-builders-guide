@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>App check</title>
+<style>body{margin:0;padding:16px;background:#fff;color:#111;font:15px/1.4 -apple-system,sans-serif}h1{font-size:22px;margin:0 0 4px}pre{white-space:pre-wrap;word-break:break-word;font:11px/1.35 ui-monospace,Menlo,monospace;background:#f1efe9;padding:10px;border-radius:8px;margin:10px 0}button{display:block;width:100%;min-height:50px;margin:10px 0;border:0;border-radius:10px;background:#cf1f25;color:#fff;font:700 17px -apple-system,sans-serif}button.b{background:#1d1d1f}</style></head><body>
+<h1>App check</h1><p>Screenshot this page and send it to Claude.</p><pre id="o">Reading…</pre>
+<button id="off">Open the app with extras off</button><button class="b" id="on">Open the app the normal way</button>
+<script>
+const o=document.getElementById("o"),L=[],say=t=>{L.push(t);o.textContent=L.join("\n")};
+const J=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
+(async()=>{
+ say((navigator.userAgent.match(/OS [\d_]+/)||[""])[0]+" | "+(navigator.userAgent.match(/(Version|CriOS)\/[\d.]+/)||[""])[0]+" | "+(navigator.serviceWorker&&navigator.serviceWorker.controller?"sw on":"sw off"));
+ const b=J("obsboot");
+ if(!b)say("NO CRASH LOG");else{say("level "+b.l+", crashes "+b.c+", still open "+(b.on?1:0));
+  const R=(b.h||[]).concat([{l:b.pl,log:b.log,at:b.tick}]);R.slice(-4).forEach((r,i)=>say("#"+(i+1)+" L"+r.l+" died "+(r.at||"?")+"\n  "+(r.log||[]).filter(x=>!/STYLE|badge-|dr-/.test(x)).slice(-9).join("\n  ")))}
+ const k=Object.keys(localStorage).map(k=>[k.slice(0,16),localStorage.getItem(k).length]).sort((a,b)=>b[1]-a[1]);say("saved: "+k.length+" items, "+Math.round(k.reduce((a,x)=>a+x[1],0)/1000)+"k: "+k.slice(0,5).map(x=>x.join(" ")).join(", ")+" acct "+(localStorage.getItem("obsacct")?1:0));
+ try{const D=await Promise.race([indexedDB.databases(),new Promise((r,n)=>setTimeout(()=>n("slow"),4000))]);
+  for(const d of D){const db=await new Promise((r,n)=>{const q=indexedDB.open(d.name);q.onsuccess=()=>r(q.result);q.onerror=()=>n("bad "+d.name);setTimeout(()=>n("stuck "+d.name),4000)});const c=[];for(const s of db.objectStoreNames)c.push(s+" "+await new Promise(r=>{const q=db.transaction(s).objectStore(s).count();q.onsuccess=()=>r(q.result);q.onerror=()=>r("err")}));say("db "+d.name.slice(0,26)+" v"+d.version+": "+c.join(", "));db.close()}}catch(e){say("db problem: "+e)}
+ try{const c=await caches.keys();for(const n of c)say("cache "+n+": "+(await (await caches.open(n)).keys()).length+" files")}catch(e){say("cache problem: "+e)}
+ try{const e=await navigator.storage.estimate();say("storage "+Math.round(e.usage/1e6)+" MB of "+Math.round(e.quota/1e6)+" MB")}catch(e){}
+ say("done");
+})();
+const go=async l=>{const b=J("obsboot")||{r:1,c:0,h:[]};b.l=l;b.on=0;localStorage.setItem("obsboot",JSON.stringify(b));location.href="/?f="+Date.now()};
+document.getElementById("off").onclick=()=>go(4);document.getElementById("on").onclick=()=>go(0);
+</script></body></html>
