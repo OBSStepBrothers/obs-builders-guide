@@ -45,13 +45,20 @@ let UPD=[
 ];
 /* posts from the owner's Control room arrive here and go on top */
 const BASE=UPD.map(u=>({...u,l:[...u.l]}));window.obsUPD=()=>BASE;
-window.obsNews=posts=>{const g=BASE.map(u=>({...u,l:[...u.l]}));for(const p of posts){if(!/^\d{4}-\d\d-\d\d$/.test(p.d))continue;let u=g.find(x=>x.d===p.d);if(!u){u={d:p.d,n:p.n||p.d,l:[]};g.push(u)}if(!u.l.some(x=>x[1]===p.l[1]))u.l.unshift(p.l)}g.sort((a,b)=>a.d<b.d?1:a.d>b.d?-1:0);UPD=g;banner();navNews();if(location.hash==="#new")window.newV()};
+window.obsNews=posts=>{const g=BASE.map(u=>({...u,l:[...u.l]}));for(const p of posts){if(!/^\d{4}-\d\d-\d\d$/.test(p.d))continue;let u=g.find(x=>x.d===p.d);if(!u){u={d:p.d,n:p.n||p.d,l:[]};g.push(u)}if(!u.l.some(x=>x[1]===p.l[1]))u.l.unshift(p.l)}g.sort((a,b)=>a.d<b.d?1:a.d>b.d?-1:0);UPD=g;if(FIRST)try{localStorage.setItem(NEWK,UPD[0].d)}catch{}banner();navNews();if(location.hash==="#new")window.newV()};
 const NEWK="obsnewseen",isNew=()=>(localStorage.getItem(NEWK)||"")<UPD[0].d;
 window.newV=()=>{$("newout").innerHTML=`<div class="phead" style="--img:url(door-learn.webp)"><div class="phi" data-px=".18"></div><div class="pht"><p class="kick">Updates</p><h1>What's new</h1><p>Everything we've added, newest first. Tap a line to go straight to it.</p></div></div>
  ${UPD.map(u=>`<section class="nwd"><h2>${esc(u.n)}</h2><ul>${u.l.map(([v,t,s,where])=>`<li><a href="#${esc(v)}"><span><b>${esc(t)}</b><small>${esc(s)} · ${esc(where)}</small></span><i aria-hidden="true">›</i></a></li>`).join("")}</ul></section>`).join("")}
  <p class="sm">The banner on the home screen goes away once you've seen this page, and comes back the next time we add something.</p>`;
  try{localStorage.setItem(NEWK,UPD[0].d)}catch{}banner()};
 function banner(){const b=$("hnew");if(b)b.hidden=!isNew()}
+/* ---------- somebody new, or not signed in ----------
+   Not signed in: "What are you here to do?" comes right under the truck, then search. Favorites wait until they star something.
+   First visit on this phone: nothing is "new since your last visit" yet, so the banner starts from here. Signed in: the home page never changes. */
+const FIRST=(()=>{try{const f=!localStorage.getItem("obsacct")&&!localStorage.getItem("obslastin")&&!localStorage.getItem(NEWK);if(f)localStorage.setItem(NEWK,UPD[0].d);return f}catch{return false}})();
+function guest(){let g=false;try{g=!localStorage.getItem("obsacct")}catch{}document.body.classList.toggle("newv",g);document.body.classList.toggle("nofav",g&&!localStorage.getItem("obsfav"));
+ const d=$("hdoors"),x=$("hx");if(!d||!x)return;const L=d.previousElementSibling?.classList.contains("dimln")?d.previousElementSibling:null;if(g&&x.compareDocumentPosition(d)&4){L&&x.before(L);x.before(d)}else if(!g&&x.compareDocumentPosition(d)&2){x.after(d);L&&x.after(L)}}
+addEventListener("obsacct",guest);addEventListener("hashchange",()=>setTimeout(guest,0));[0,300,1500].forEach(t=>setTimeout(guest,t));
 
 /* ---------- the hero: their truck first, or one of ours ---------- */
 const OURS=[{v:"sb",ym:"1994 C1500 Sportside",img:"gtruck.webp",cut:1,name:"Redemption",line:"Garren's 1994 Sportside · 4/6 on 22s"},{v:"sbj",ym:"1990 C1500 Stepside",img:"juston.webp",cut:1,name:"Grandpa's Hand Me Down",line:"Juston's bagged 1990 stepside"},{v:"sbg",ym:"1988 C1500 Stepside",img:"gary-new.webp",cut:1,name:"Project Nomad",line:"Gary's cammed LS 1988 stepside · 4/6 on 18s"},{v:"sbh",ym:"1990 Cheyenne Stepside",img:"hector-cut.webp",cut:1,name:"El Matador",line:"Hector's bagged LS 1990 stepside"}];
@@ -62,7 +69,7 @@ async function hero(){const h=$("hhero");if(!h)return;const m=window.LOOK?.mine?
   o={kick:"From My garage",name:nm,ym:[g.y,g.model,g.bed&&/Sportside/.test(g.bed)?"Sportside":""].filter(Boolean).join(" "),line:ln,img:p?.img||null,cut:p?.cut,btn:["#garage","Switch truck"],none:!p}}
  else{pick=pick||OURS[Math.floor(Math.random()*OURS.length)];o={kick:"Step Brothers build",name:pick.name,ym:pick.ym,line:pick.line,img:pick.img,cut:pick.cut,sk:pick.sk,btn:["#"+pick.v,"See the build"]}}
  const nw=String(o.name).split(" "),ln1=nw.length>1?nw.slice(0,Math.ceil(nw.length/2)).join(" "):nw[0],ln2=nw.length>1?nw.slice(Math.ceil(nw.length/2)).join(" "):"";
- h.innerHTML=`<div class="hwall"></div><div class="htitle"><h2 class="ht1">${esc(ln1)}${ln2?`<br><em>${esc(ln2)}.</em>`:"."}</h2><div class="hstripe"><i></i><i></i><i></i><span>${esc(o.ym||"")}</span></div></div>${o.img?`<img class="htrk${o.cut?"":" ph"}${o.sk?" sk":""}" src="${esc(o.img)}" alt="${esc(o.name)}"><div class="hnote" aria-hidden="true">${esc(String(o.line).split(" · ").slice(-1)[0])}<svg viewBox="0 0 70 60" fill="none" stroke="#cf1f25" stroke-width="2.4" stroke-linecap="round"><path d="M60 6 C50 22 38 34 14 50"/><path d="M14 50 L26 47 M14 50 L19 39"/></svg></div>`:`<a class="hmk" href="#cards" data-gmk="1"><b>Make its card</b><span>Add a photo of ${esc(o.name)} and it shows up right here</span></a>`}<div class="hfloor"></div>
+ h.innerHTML=`<div class="hwall"></div><div class="htitle"><h2 class="ht1">${esc(ln1)}${ln2?`<br><em>${esc(ln2)}.</em>`:"."}</h2><div class="hstripe"><i></i><i></i><i></i><span>${esc(o.ym||"")}</span></div></div>${o.img?`<img class="htrk${o.cut?"":" ph"}${o.sk?" sk":""}" src="${esc(o.img)}" alt="${esc(o.name)}"><div class="hnote" aria-hidden="true">${esc(String(o.line).split(" · ").slice(-1)[0].replace(/ (\S+) (\S+)$/,"\u00a0$1\u00a0$2"))}<svg viewBox="0 0 70 60" fill="none" stroke="#cf1f25" stroke-width="2.4" stroke-linecap="round"><path d="M60 6 C50 22 38 34 14 50"/><path d="M14 50 L26 47 M14 50 L19 39"/></svg></div>`:`<a class="hmk" href="#cards" data-gmk="1"><b>Make its card</b><span>Add a photo of ${esc(o.name)} and it shows up right here</span></a>`}<div class="hfloor"></div>
  <div class="hcap"><div><small>${esc(o.kick)}</small><b>${esc(o.name)}</b><span>${esc(o.line)}</span></div><a class="hbtn" href="${o.btn[0]}">${o.btn[1]}</a></div>`;px()}
 
 /* ---------- the four doors ---------- */
@@ -137,7 +144,7 @@ function deco(){const hm=document.querySelector("#v-home .hm");if(!hm)return;
  if(!hm.querySelector(".tblk")){const t=document.createElement("div");t.className="tblk";t.innerHTML='<div class="wide"><b>Ultimate Builders Guide</b><span>for 88–98 trucks</span></div><div><small>Drawn</small><b>OBS Step Brothers</b></div><div class="cl"><small>Checked</small><b>Community of Builders &amp; AI</b></div><div><small>Rev</small><b>'+(UPD[0]?UPD[0].d.slice(5).replace("-",".")+"."+UPD[0].d.slice(2,4):"")+'</b></div><div><small>Covers</small><b>1988–1998</b></div><div><small>Scale</small><b>Not to scale</b></div><div><small>Sheet</small><b>01 of 05</b></div>';hm.append(t)}else hm.append(hm.querySelector(".tblk"))}
 /* run with the guide's own router */
 function homeBtn(){const hd=document.querySelector("header .in");if(!hd)return;let a=$("hhome");if(!a){a=document.createElement("a");a.id="hhome";a.href="#home";a.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5.500 9.500V20h13V9.500"/><path d="M10 20v-5.500h4V20"/></svg><span>Home</span>';const lg=hd.querySelector(".logo");lg?lg.after(a):hd.append(a)}const h=location.hash.slice(1);a.hidden=!h||h==="home"}
-function onRoute(){bgLayer();homeBtn();const h=location.hash.slice(1)||"home";if(h==="home"||h===""){banner();hero();doors();badge();deco();setTimeout(deco,400)}if(h==="new")window.newV();if(h==="build")window.buildV();heads();px();setTimeout(px,300)}
+function onRoute(){bgLayer();homeBtn();const h=location.hash.slice(1)||"home";if(h==="home"||h===""){banner();hero();doors();badge();deco();guest();setTimeout(deco,400)}if(h==="new")window.newV();if(h==="build")window.buildV();heads();px();setTimeout(px,300)}
 addEventListener("hashchange",()=>setTimeout(onRoute,0));
 addEventListener("storage",e=>{if(e.key==="obsgarage"||e.key==="obsmine")hero()});
 document.addEventListener("visibilitychange",()=>{if(!document.hidden){badge();if(!$("v-home").hidden)hero()}});

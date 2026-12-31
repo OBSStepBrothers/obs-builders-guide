@@ -474,6 +474,8 @@ body.dk #v-home #harh{border-radius:4px 4px 0 0!important}
 /* dimension-line dividers */
 .dimln{display:flex;align-items:center;gap:8px;margin:24px 0 14px;font:700 10px B6;letter-spacing:.16em;color:var(--ts);text-transform:uppercase}
 .dimln::before,.dimln::after{content:"";flex:1;height:1px;background:var(--tl)}
+/* not signed in: the question comes first, and Favorites waits for a star */
+body.nofav #hfav{display:none}body.newv #v-home .hm{display:flex;flex-direction:column}body.newv .hm>*{flex:none;order:3}body.newv .hm>.vh{order:0}body.newv .hm>#hdoors{order:1}body.newv .hm>#hx{order:2;margin-top:24px!important}body.newv .hm>#hinst{order:4}body.newv .hm>#shhome{order:5}body.newv .hm>.tblk{order:6}body.newv .dimln:has(+#hdoors){display:none}body.newv #hdoors{margin-top:2px!important}
 .dimln i{width:0;height:0;border:4px solid transparent;flex:none}
 .dimln .l{border-right:8px solid var(--tl);border-left:0;order:-1;margin-right:-8px}
 .dimln .r{border-left:8px solid var(--tl);border-right:0;order:9;margin-left:-8px}
@@ -646,4 +648,4 @@ html,body,body.dk{background-color:#141416!important}
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])'))c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex]?.textContent||''}).observe(document,{childList:true,subtree:true})</script>
 <script src="env.js"></script><script src="parts.js"></script><script src="howto.js"></script>
 <script src="look.js"></script><script src="sbdata.js"></script><script src="side.js"></script><script src="app.js"></script><script src="home2.js"></script><script src="install.js"></script><script src="todo.js"></script><script src="share.js"></script><script>if(!(window.OBSSAFE>=4))document.write('<script type="module" src="acct.js"><\/script>')</script>
-<script>if(!(window.OBSSAFE>=1)&&"serviceWorker"in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}))</script><script>window.OBSV="ea63a27d4821"</script><script src="update.js"></script></body></html>
+<script>if(!(window.OBSSAFE>=1)&&"serviceWorker"in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}))</script><script>window.OBSV="bcf04f6c2d3f"</script><script src="update.js"></script></body></html>
