@@ -853,6 +853,7 @@ const icoFor=k=>k==="garage"?IC.garage:/^parts/.test(k)?IC.truck:k==="tires"||k=
 const nm=k=>{if(SHORT[k]&&k!=="wiring-truck"&&k!=="sb")return SHORT[k];if(k==="sb")return"Redemption's build";if(k==="wiring-truck")return"History and specs";
  if(k.startsWith("area-")){const a=AREAS.find(x=>"area-"+x.k===k);return a?a.n:k}
  if(k.startsWith("wiring-")){const x=window.__D?.P?.find(p=>p.k===k.slice(7));if(x)return x.n;const h=$("whost")?.shadowRoot?.querySelector("h1");return h?h.textContent.trim():"Guide"}
+ if(/^dash(-|$)/.test(k)){const d={88:"88 to 91",92:"92 to 94",95:"95 and 96",97:"97 and 98"}[k.slice(5)];return d?"Interior parts, "+d:"Dash: factory or billet"}
  if(/^parts/.test(k)){const z=PZ.find(x=>"parts-"+x[0]===k.split(".")[0]);return z?z[1]+" parts":"Find a part"}
  let h=null;try{h=document.querySelector(`#v-${CSS.escape(k)} h1`)}catch{}if(!h)return k;h=h.cloneNode(true);h.querySelectorAll("a,button,svg").forEach(x=>x.remove());return h.textContent.replace(/\s+/g," ").trim()||k}; /* a page title can hold buttons, like Settings. Read only the title */
 const cur=()=>sheet||location.hash.slice(1)||"home";
@@ -916,7 +917,7 @@ function hx(){const hm=document.querySelector("#v-home .hm");if(!hm)return;let b
  if(!b){b=document.createElement("div");b.id="hx";b.innerHTML=`<div id="hwo"></div><div id="hfav"></div><div id="hpick"></div>`;hm.querySelector("h1").after(b)}
  const s=hm.querySelector(".seek");if(s&&s.parentNode!==b)b.prepend(s);
  $("hwo").innerHTML="";
- const l=J("obslast",null);$("hpick").innerHTML=l&&l[0]&&!/^owner/.test(l[0])?`<button class="pick" data-a="kgo" data-v="${esc(l[0])}"><span>Last visited</span><b>${esc(l[0]==="garage"||l[1]===l[0]?SHORT[l[0]]||l[1]:l[1])}</b></button>`:"";
+ const l=J("obslast",null);if(l&&/^dash-/.test(l[1]))l[1]=nm(l[0]);$("hpick").innerHTML=l&&l[0]&&!/^owner/.test(l[0])?`<button class="pick" data-a="kgo" data-v="${esc(l[0])}"><span>Last visited</span><b>${esc(l[0]==="garage"||l[1]===l[0]?SHORT[l[0]]||l[1]:l[1])}</b></button>`:"";
  const f=favs();$("hfav").innerHTML=`<div class="fh"><h2>Favorites</h2>${f.length?`<button class="lnk" data-a="fedit">${fEdit?"Done":"Edit"}</button>`:""}</div><div class="fg">${f.map(([k,n])=>`<div class="ft"><button data-a="kgo" data-v="${esc(k)}">${icoFor(k)}<span>${esc(n)}</span></button>${fEdit?`<button class="ffx" data-a="funfav" data-v="${esc(k)}" aria-label="Remove ${esc(n)}">&times;</button>`:""}</div>`).join("")}</div><p class="sm fhint">Tap ${IC.star} Favorite at the top of any page to keep it here.</p>`;
  $("hareas").querySelector('[data-v="garren"]')?.remove();
  let r=$("hsb");/* lives on the Step Brothers page now */
