@@ -42,4 +42,10 @@ Still stuck?Trucks with four wheel ABS have their own ANTILOCK light and a diffe
 
 Every wire on this circuit[Rear wheel ABS](https://app.obsstepbrothers.com/guides/rear-wheel-abs-wiring/)[Four wheel ABS](https://app.obsstepbrothers.com/guides/four-wheel-abs-wiring/)
 
+## The wiring diagram
+
+From a 1993. Yours may be a little different. Tap a wire to see everywhere that color goes.
+
+This is the rear wheel system. It has two plugs, so some letters show up twice. Four wheel ABS has its own box under the master cylinder.
+
 [Back to Brakes, steering and ride](https://app.obsstepbrothers.com/#wiring-s4)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

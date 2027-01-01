@@ -13,7 +13,8 @@ Where On top of the column, under the dash.Covers 1993
 - Power in Red. Always hot. Other end: Black fusible link by the battery
 - Tells the starter to go. Yellow first on a manual Purple. Hot while cranking. Other end: Starter
 - Run and start power Pink. Hot with the key on. Other end: Coil, and the GAGES, ECM/IGN, INJ and TRANS fuses
-- Run and accessory power Brown. Hot with the key on. Other end: Heater, radio, wiper and window fuses
+- Run and accessory power Brown. Hot with the key on. Other end: Radio and wiper fuses, and the window breaker
+- Run power Orange. Hot with the key on. Other end: Heater, 4WD and BRAKE fuses
 - Tests the temperature light while you crank Dark green. Hot while cranking. Other end: Temperature sender
 
 Something not working?[Won't crank at all](https://app.obsstepbrothers.com/guides/wont-crank/)

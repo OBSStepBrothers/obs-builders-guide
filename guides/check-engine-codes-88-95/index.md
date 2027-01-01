@@ -53,4 +53,10 @@ Still stuck?96 and newer trucks use a plug-in scanner instead. The paper clip wo
 
 Every wire on this circuit[Distributor and coil](https://app.obsstepbrothers.com/guides/distributor-coil-wiring/)[Engine sensors](https://app.obsstepbrothers.com/guides/tbi-engine-sensor-wiring/)[Diagnostic plug, 88 to 95](https://app.obsstepbrothers.com/guides/aldl-diagnostic-plug/)
 
+## The wiring diagram
+
+From a 1993. Yours may be a little different. Tap a wire to see everywhere that color goes.
+
+With a manual transmission, the scanner wire is in spot E. Ground B to A with the key on and the light flashes the codes.
+
 [Back to Won't start, or dies](https://app.obsstepbrothers.com/#wiring-s1)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)
