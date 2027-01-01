@@ -2,13 +2,19 @@ Source: https://app.obsstepbrothers.com/guides/h4-quad-headlight-conversion/
 Publisher: OBS Step Brothers
 Updated: 2027-01-01
 
-# H4 headlights in an 88 or 89 quad truck
+# Swap your headlights to H4
 
-Covers: 88 and 89 factory quad brackets 
+Covers: 88 to 98, with OEM quad headlight brackets 
 
-Put the bigger H4 lights, the style you'd find on a square body, in an early quad headlight truck. This is our kit, and this is how we put it in.
+This is our retrofit kit for anybody who wants the bigger H4 lights, the style you'd find on a square body. Here's how we put it in.
 
 [Build](https://app.obsstepbrothers.com/#build)
+
+## Get the brackets first
+
+You need quad headlight brackets before you can do any of this. If your truck didn't come with four headlights, find a set first. We recommend the OEM ones.
+
+Reproduction brackets aren't all stamped the same, so they may take extra trimming.
 
 ## What it does
 
@@ -24,7 +30,7 @@ You need 4x6 H4 glass housings with a metal tab on each corner. Check for the ta
 
 ## Start with your bracket
 
-Take the quad brackets off the truck and pull the old lights and rings. You need the original GM brackets. The reproduction ones aren't all stamped the same, so they may take extra trimming.
+If your quads are already on the truck, take the brackets off and pull the old lights and rings.
 
 The back of an H4 is bigger than what was in there, so the hole has to be opened up. An oscillating tool does it clean. Go a little at a time.
 

@@ -32,7 +32,7 @@ This list is for 5 lug half tons. A 6 or 8 lug truck needs a different rotor.
 
 ## The bolts
 
-Don't buy any. We used the two big bolts that held the drum's backing plate to the axle, and they went right back in to hold the bracket.
+Don't buy any. We used the two big bolts on each side that held the drum's backing plate to the axle. They went right back in to hold the bracket.
 
 Save them when you take the drums apart. If yours are rusted or the threads are chewed up, get new ones in the same size and grade.
 

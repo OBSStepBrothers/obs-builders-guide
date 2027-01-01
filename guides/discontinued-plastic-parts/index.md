@@ -24,7 +24,7 @@ Some pieces aren't made anymore, and a junkyard one is just as old as yours.
 
 ## How ours go on
 
-[H4 headlights in a quad truck](https://app.obsstepbrothers.com/#wiring-h4q)[Fog light shrouds](https://app.obsstepbrothers.com/#wiring-fogs)[Dash speaker grilles](https://app.obsstepbrothers.com/#wiring-spkg)
+[Swap your headlights to H4](https://app.obsstepbrothers.com/#wiring-h4q)[Fog light shrouds](https://app.obsstepbrothers.com/#wiring-fogs)[Dash speaker grilles](https://app.obsstepbrothers.com/#wiring-spkg)
 
 Where this came from: OBS Step Brothers and Carport Customs, shop-obssb.bigcartel.com.
 
