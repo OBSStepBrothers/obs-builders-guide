@@ -84,7 +84,7 @@ Both lights tight, divider in between. Now do the other bracket the same way.
 
 This is the metal the brackets bolt to. The outer light already has a big hole behind it. The inner light doesn't have enough room for the back of an H4, so you have to cut one.
 
-Use a hole saw and cut at the spot GM marked. Go slow and let the saw do the work.
+Use a 2 inch hole saw and cut at the spot GM marked. Go slow and let the saw do the work.
 
 Before you start, look at what's behind it. Move any wiring out of the way, and watch how close you are to the radiator and the A/C lines.
 
