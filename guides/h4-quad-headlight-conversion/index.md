@@ -54,17 +54,65 @@ Take the ring back off and bend the tab with a flat screwdriver. Small moves. Th
 
 Push a pin through the tab and spread the ends so it can't back out. There are 12 pins for four lights, so that's three for each one.
 
-## Put it back in the truck
+Leave one bottom corner without a pin, like the picture. The spring hooks on there in a minute.
 
-Press the ring onto the adjuster studs on the bracket. It's tight on purpose, so the light doesn't shake going down the road.
+## Find the studs
 
-The core support needs a little trimmed off too. GM already marked the lines for you. Cut on those and nowhere else.
+Every light hangs on two adjuster studs, one on top and one on the side. The third spot is a spring down in the corner.
 
-Then plug everything in and check your low beams and high beams before the grille goes back on. Park in front of a wall and aim them, so you aren't blinding everybody.
+## Press the light on
+
+Line up the notches in the ring with the two studs and push. It's tight on purpose, so the light doesn't shake going down the road.
+
+## Hook the spring
+
+Grab the end of the spring with pliers and hook it on the corner you left without a pin. That pulls the light back tight against the bracket.
+
+## Slide in the divider
+
+The dividers are marked RH and LH for the side of the truck. Slide it down in the gap between the two lights, with the notch at the bottom.
+
+## Click it in from the back
+
+Flip the bracket over. Two little tabs on the divider come through the slots in the back. Push until they both catch.
+
+## That's one side
+
+Both lights tight, divider in between. Now do the other bracket the same way.
+
+## Now the core support
+
+This is the metal the brackets bolt to. The outer light already has a big hole behind it. The inner light doesn't have enough room for the back of an H4, so you have to cut one.
+
+Use a hole saw and cut at the spot GM marked. Go slow and let the saw do the work.
+
+Before you start, look at what's behind it. Move any wiring out of the way, and watch how close you are to the radiator and the A/C lines.
+
+## Paint the bare metal
+
+Knock the sharp edge off the hole, then hit it with some black paint. You just cut through the factory paint, and bare metal is where rust starts.
+
+You can see both holes here. The big one on the outside came that way. The round one next to it is the one we cut. Cut the other side of the truck the same way.
+
+## Get your plugs ready
+
+Pull the headlight plugs around to the front where you can reach them, and make sure nothing is pinched.
+
+## Plug it in before you bolt it up
+
+Lay the bracket face down on the bumper with a rag under the glass. Put the bulbs in and plug them in now, while you can still get your hands back there.
+
+## Bolt it up
+
+Hold the bracket up to the core support and check that the back of both lights clears the holes. If something touches, take it back down and trim a little more. Then bolt it in.
+
+## Check it and aim it
+
+Try your low beams and high beams before the grille goes back on. Then park in front of a wall and aim them, so you aren't blinding everybody.
 
 ## Before you buy one
 
-This one takes some work. You're going to cut plastic, bend metal tabs and push hard on things. If that's not you, get a buddy who's good at it. All sales are final on this kit because of the cutting.
+This one takes some work. You're going to cut plastic, cut a hole in your core support, bend metal tabs and push hard on things. If that's not you, get a buddy who's good at it. All sales are final on this kit because of the cutting.
 
 [Get the kit from our shop, $80](https://shop-obssb.bigcartel.com/product/1988-1998-quad-headlight-h4-conversion)
 
