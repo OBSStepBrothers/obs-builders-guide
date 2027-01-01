@@ -4,7 +4,7 @@
    Nothing is sent by us. The phone's own share list does the sending, so nothing goes out unless they do it. */
 (() => {
   const $ = id => document.getElementById(id), esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
-  const URL0 = "https://app.obsstepbrothers.com/", SHORT = "OBSSTEPBROTHERS.COM/APP";
+  const URL0 = "https://guide.obsstepbrothers.com/", SHORT = "GUIDE.OBSSTEPBROTHERS.COM";
   const ico = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.8 15.7 6.3M8.3 13.2l7.4 4.5"/></svg>';
   const PHONE = /iPhone|iPad|iPod|Android/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   const info = () => { try { return window.obsShareInfo() } catch { return {name: "", signed: false, caps: {}} } };
@@ -74,7 +74,7 @@
   async function go(k) {
     const o = P, w = ($("spt") || {}).value || "", u = link(o), both = (w.trim() ? w.trim() + " " : "") + u; if (!o) return;
     if (k === "txt") { location.href = (/iPhone|iPad|iPod/.test(navigator.userAgent) || navigator.maxTouchPoints > 1 && /Mac/.test(navigator.platform) ? "sms:&body=" : "sms:?body=") + encodeURIComponent(both); if (!PHONE) { await copy(both); say("Copied. Paste it in a text or an email.") } did(); return }
-    if (k === "ig") return file(o.tall, w.trim(), "Your words are copied. Paste them in your post. For a story, add a link sticker with obsstepbrothers.com/app.");
+    if (k === "ig") return file(o.tall, w.trim(), "Your words are copied. Paste them in your post. For a story, add a link sticker with guide.obsstepbrothers.com.");
     if (k === "fb") {
       if (!FIRST(o)) return file(o.post, both, "Your words and link are copied. Paste them in your post so people can tap it.");
       const c = w.trim() ? copy(w.trim()) : Promise.resolve(false);
