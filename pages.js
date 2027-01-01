@@ -12,9 +12,7 @@ window.OBSFIX=[
  ["Body, parts and wrecks","Find the piece, or start with the damage",["#wreck|It's been in a wreck","#repair|I need a body part","#dash|I need an interior part","mounts","plas","h-jcab"],[1010,190,1010,360]],
  ["Fuses, plugs, wire colors","Look up your wiring",["@look","rly","h-tq","fuse"],[585,430,425,400]]];
 window.OBSBOOK=[
- {n:"How it came to be",s:"Why GM built it, and why we're still talking about it",p:["h-story","h-kits"],
-  t:["GM started on this truck in the early 80s and called it the GMT400. The first ones rolled down the line in December of 1986.","Nobody called it an OBS. That came later, when the new Silverado showed up and the parts counter needed a way to tell the two apart. Old Body Style."],
-  l:"Open a door. See how it wraps up into the roof, with no rain gutter over it? That was brand new on these. Close it and run your hand down the glass. It sits flush with the door, and that was new&nbsp;too."},
+ {n:"How it came to be",s:"Why GM built it, and why we're still talking about it",p:["h-story"],t:[]},
  {n:"Stand in front of it",s:"Chevy or GMC, what year, and how to tell",p:["h-grille","h-front"],
   t:["The grille is the fastest way to tell these trucks apart. People who've had them for years can do it from across a parking&nbsp;lot."],
   l:"Find the bowtie. Is it sitting on a flat pad, or is it sunk down into the chrome?",
@@ -32,7 +30,7 @@ window.OBSBOOK=[
   t:["There are really two interiors. A square dash is an 88 to 94. A rounded one is 95 and up. Then GM changed small things inside each one, and that's what gets people when they buy&nbsp;parts."],
   l:"Open the glove box. There should be a sticker full of three letter codes. That's everything the truck left the factory with: gears, engine, paint, the works.",
   e:"Somebody can swap a grille, a badge or a whole dash. That sticker tells you what it was the day it was built."},
- {n:"What changed every year",s:"1988 to 2000, and the odd ones",p:["h-years","h-y95","h-g94","h-mod","h-conv","h-fits"],
+ {n:"What changed every year",s:"1988 to 2000, and the odd ones",p:["h-years","h-y95","h-g94","h-mod","h-conv","h-fits","h-kits"],
   t:["GM kept changing these the whole time they built them, and not always when the new year started. The build date in the door matters more than the year on the&nbsp;title."],
   l:"Check the sticker in the driver's door for the month and year. If it was built in the fall, it could have next year's parts on&nbsp;it.",
   e:"And then there's 1995, which is a truck all by itself."},
