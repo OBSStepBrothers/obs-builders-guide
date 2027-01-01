@@ -1,10 +1,10 @@
 Source: https://app.obsstepbrothers.com/guides/wiring-basics/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Truck wiring basics
 
-Learn these and you can fix almost anything in here.
+[Chapter 4](https://app.obsstepbrothers.com/#wiring-c4)Learn these and you can fix almost anything in here.
 
 ## Use a test light
 
@@ -78,3 +78,14 @@ Look the plug up in here first. You'll know what every wire does before you touc
 3. Read the drawing on the relay before you wire it.
 
 [Relays: what the pins do, and wiring in lights](https://app.obsstepbrothers.com/guides/relay-wiring/) has the diagram, how to add lights and how to test one.
+
+## What killed it?
+
+The part that quit isn't always the part that's broken. Some parts die because something else killed them. Swap the dead part and the new one dies too.
+
+- Ignition modules that keep failing: a weak coil, a bad engine ground or no heat paste under the module.
+- Wiper board that keeps burning up: a bad ground at the motor. OBS Step Brothers fixed theirs with the ground, not another board.
+- Blower resistor that keeps going out: a tired blower motor pulling too much power, and a cooked plug.
+- Fuses that keep blowing: a wire rubbing through somewhere. A bigger fuse just moves the fire.
+
+[Next Gear ratios and your rear end](https://app.obsstepbrothers.com/guides/gear-ratios-rear-end/)

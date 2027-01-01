@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/auto-to-manual-swap/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Auto to manual, or manual to auto
 
 What you need both ways, and what people forget.
+
+[Build](https://app.obsstepbrothers.com/#build)
 
 ## The easy way
 
@@ -73,3 +75,5 @@ Set the 700R4's TV cable before you drive it, even around the block. It controls
 We didn't find one parts list that fits every year and engine, so check the flywheel, starter and clutch hydraulics by your exact truck.
 
 Where this came from: gmt400.com, FullSizeChevy, Speedway Motors and Action Machine. Researched by Gemini, checked by Claude.
+
+[Back to Build](https://app.obsstepbrothers.com/#build)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

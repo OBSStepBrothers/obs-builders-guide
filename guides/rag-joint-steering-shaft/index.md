@@ -1,12 +1,14 @@
 Source: https://app.obsstepbrothers.com/guides/rag-joint-steering-shaft/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Get rid of the rag joint
 
 Covers: 88 to 98 
 
 The rubber rag joint at the steering box wears out and leaves slop in the wheel. You can swap in a shaft with a real U-joint.
+
+[Build](https://app.obsstepbrothers.com/#build)
 
 ## Check it first
 
@@ -33,3 +35,5 @@ Have someone rock the wheel while you watch both ends of the shaft. If the top t
 This is your steering. Torque the pinch bolts, use thread locker, and check them after a week of driving.
 
 Where this came from: gmt400.com, thetruckstop.us and gmsquarebody.com owner write ups.
+
+[Next Loose steering or wandering](https://app.obsstepbrothers.com/guides/loose-steering/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

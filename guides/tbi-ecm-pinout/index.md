@@ -1,10 +1,10 @@
 Source: https://app.obsstepbrothers.com/guides/tbi-ecm-pinout/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # TBI engine computer pins
 
-1993 gas engines. The computer is under the right end of the dash, and which one you have depends on the transmission. The pins are all different, so use the right column.
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)1993 gas engines. The computer is under the right end of the dash, and which one you have depends on the transmission. The pins are all different, so use the right column.
 
 | What it does | Manual | 4L60-E | 4L80-E |
 |---|---|---|---|
@@ -36,3 +36,5 @@ Updated: 2026-12-31
 | Cruise is on White | None | B10 | D10 |
 | Brake pedal Purple | None | E13 | A12 |
 | Transmission temperature Black with yellow | None | B5 | D15 |
+
+[Back to Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)

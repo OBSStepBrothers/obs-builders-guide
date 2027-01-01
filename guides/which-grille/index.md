@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/which-grille/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Which grille is it?
 
 Six factory grilles were used on these trucks, three Chevy and three GMC. Look at the middle of the grille and at the corner lights next to the headlights, and you can name any of them in a few seconds.
+
+[Chapter 2](https://app.obsstepbrothers.com/#wiring-c2)
 
 ## Quick ID
 
@@ -88,3 +90,5 @@ Licensed: the bowtie sits in a pad shaped just like it, outlined in chrome all t
 Prices and stock change, so check the seller's page. Brand names belong to their owners. Listing them here doesn't mean they endorse this guide.
 
 Where this came from: gmt400.com corner light and grille swap threads, Auto Metal Direct grille listings, LMC Truck, Texas Trucks and Classics photos, CarParts and OER buyer notes.
+
+[Next Front ends and grilles](https://app.obsstepbrothers.com/guides/front-ends-grilles/)

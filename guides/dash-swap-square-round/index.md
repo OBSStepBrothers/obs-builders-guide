@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/dash-swap-square-round/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Swapping a square dash for a round one
 
 It goes both ways, and people have done it both ways. The dash itself bolts in. Everything hooked to it is the job.
+
+[Build](https://app.obsstepbrothers.com/#build)
 
 ## What makes it hard
 
@@ -48,3 +50,5 @@ This puts your steering and brakes in the middle of a home project. If you can't
 [Which dash do you have?](https://app.obsstepbrothers.com/#wiring-h-idash)[Fuses, 95 to 98](https://app.obsstepbrothers.com/#wiring-fuses95)[Wire colors, 95 to 98](https://app.obsstepbrothers.com/#wiring-wires95)
 
 Where this came from: Owners on gmt400.com who have done this swap in both directions.
+
+[Next Needle gauges in an 88 to 91 (moonie swap)](https://app.obsstepbrothers.com/guides/moonie-gauge-swap/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

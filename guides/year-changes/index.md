@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/year-changes/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # What changed every year on the GMT400
 
 Use this to figure out what year a truck is, or what year your parts came from.
+
+[Chapter 6](https://app.obsstepbrothers.com/#wiring-c6)
 
 | Year | What changed |
 |---|---|
@@ -33,3 +35,5 @@ Every 1500, 2500 and 3500 pickup has independent front suspension. Coil springs 
 GM made changes in the middle of years. Your build date matters more than the year on the title.
 
 Where this came from: gmt400.com's history thread, Wikipedia, and GM's 1994 order guide for the 1994 line.
+
+[Next 1995, a truck of its own](https://app.obsstepbrothers.com/guides/1995-one-year-truck/)

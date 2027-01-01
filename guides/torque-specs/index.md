@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/torque-specs/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Torque specs
 
 The common ones. When two books don't agree, we show you both.
+
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)
 
 ## Wheels, foot pounds
 
@@ -35,3 +37,5 @@ Most lug nut charts agree on these. GM's 1988 manual lists 90 for single rear wh
 For brakes, steering and anything that holds a wheel on, check the factory manual for your exact truck.
 
 Where this came from: GM 1988 and 1994 service manuals as quoted on gmt400.com, Haynes 24065 as quoted by FullSizeChevy, AERA on the Vortec head bolts, and published lug nut charts.
+
+[Back to Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

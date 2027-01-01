@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/1994-c1500-specs/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # 1994 Chevy half ton, from GM's own book
 
 These come straight off Chevrolet's 1994 dealer order guide, dated January 10, 1994. We're working through the other years.
+
+[Chapter 6](https://app.obsstepbrothers.com/#wiring-c6)
 
 ## What GM expected to sell
 
@@ -59,3 +61,5 @@ The BYP Sport package came only on a regular cab Sportside. Painted bumpers, mir
 Extended cab short beds only. Beige leather buckets, overhead console, a compass mirror and a leather wheel. The package listed at $5,614, less a $700 discount.
 
 Where this came from: GM Heritage Archive, 1994 Chevrolet Truck information kit.
+
+[Next Special trucks](https://app.obsstepbrothers.com/guides/special-models/)

@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/dimensions-weight-payload/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # GMT400 sizes, weights and payload
 
 From GM's 1994 order guide and GM's body builder book for the last of these trucks.
+
+[Chapter 3](https://app.obsstepbrothers.com/#wiring-c3)
 
 ## Length and wheelbase, in inches
 
@@ -62,3 +64,5 @@ From GM's 1994 order guide and GM's body builder book for the last of these truc
 Your truck's real number is on the sticker in the driver's door. Go by that one.
 
 Where this came from: GM Heritage Archive 1994 Chevrolet Truck kit. GM Upfitter 2000 C/K books. Wikipedia for dually width.
+
+[Next Rear axles and lug patterns](https://app.obsstepbrothers.com/guides/rear-axles-lug-patterns/)

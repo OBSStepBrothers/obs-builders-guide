@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/rear-axles-lug-patterns/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Rear axles and lug patterns
 
 Count the bolts on the cover, then look at the hub.
+
+[Chapter 3](https://app.obsstepbrothers.com/#wiring-c3)
 
 | Axle | Came in | How to tell |
 |---|---|---|
@@ -23,3 +25,5 @@ Count the bolts on the cover, then look at the hub.
 The first couple of years used 28 spline axles in the 10-bolt, and later ones used 30. Check before you buy a locker or a set of axles.
 
 Where this came from: gmt400.com axle threads, GMT Central, Wikipedia.
+
+[Next Lug nuts and wheel studs](https://app.obsstepbrothers.com/guides/lug-nut-size-studs/)

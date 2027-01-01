@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/manual-transmission-identification/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Which manual transmission do you have?
 
 The four factory sticks, how to tell them apart and what fluid keeps them alive.
+
+[Chapter 4](https://app.obsstepbrothers.com/#wiring-c4)
 
 ## Which one you have
 
@@ -62,3 +64,5 @@ Don't put GL-5 in an NV4500. It says gear oil on the bottle, but what's in it hu
 - SM465: only if you don't drive on the highway.
 
 Where this came from: Torque King, Advance Adapters, Rigid Axle, Novak, DieselHub, RSGear and gmt400.com. Researched by Gemini, checked by Claude.
+
+[Chapter 5 Sit inside](https://app.obsstepbrothers.com/#wiring-c5)

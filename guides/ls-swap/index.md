@@ -1,12 +1,14 @@
 Source: https://app.obsstepbrothers.com/guides/ls-swap/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # LS swapping an OBS truck, start to finish
 
 Covers: 88 to 98 
 
 What people run into, in the order you'll run into it. For the wires, see Which wires to hook up for an LS swap.
+
+[Build](https://app.obsstepbrothers.com/#build)
 
 ## Taking the front clip off?
 
@@ -72,3 +74,5 @@ Wiring is different on 88 to 94, 95, and 96 to 98 trucks, especially the cluster
 ## Have it built for you
 
 Some harness shops will merge your truck harness and LS harness for you, with the factory gauges working. John's Custom Wiring does 95 to 2000 trucks: you send both harnesses in. Current Performance builds direct-fit harnesses for 91 to 2000 trucks. John's listed $646.50 for 96 to 2000 trucks and $671.50 for 95 when we checked in December 2026. Listed so you know it's an option.
+
+[Next Which wires to hook up for an LS swap](https://app.obsstepbrothers.com/guides/ls-swap-wiring/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

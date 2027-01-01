@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/ball-joint-replacement/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Ball joint replacement
 
 Worn ball joints let a wheel flop. On a lowered truck they work harder.
+
+[Brakes, steering and ride](https://app.obsstepbrothers.com/#wiring-s4)
 
 | Plan on | |
 |---|---|
@@ -22,3 +24,5 @@ Worn ball joints let a wheel flop. On a lowered truck they work harder.
 Keep the jack under the lower arm while the joint is apart. The spring is still pushing.
 
 Where this came from: Written for this guide. To be checked on a real truck.
+
+[Back to Brakes, steering and ride](https://app.obsstepbrothers.com/#wiring-s4)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

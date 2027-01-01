@@ -1,12 +1,14 @@
 Source: https://app.obsstepbrothers.com/guides/early-4l80e-ls-swap/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Running a 1991 to 93 4L80E behind an LS
 
 Covers: Gen 3 LS, 91 to 93 4L80E 
 
 An early 4L80E bolts right up to an LS, but it won't shift right with the LS computer until it's updated inside. Here's what to look for and what to tell your transmission shop.
+
+[Build](https://app.obsstepbrothers.com/#build)
 
 ## How it works
 
@@ -55,3 +57,5 @@ Parts prices were checked in December 2026 and change often. The update parts al
 Don't drive it hard until it's shifting right. An early 4L80E running on the LS computer before the update can shift harsh or not shift at all, and a trans that won't shift can leave you stuck.
 
 Other option: a 1996 and newer 4L80E works with the Gen 3 computer without the internal update. If the shop quote gets high, compare it to the cost of a later trans.
+
+[Next LS swap, start to finish](https://app.obsstepbrothers.com/guides/ls-swap/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

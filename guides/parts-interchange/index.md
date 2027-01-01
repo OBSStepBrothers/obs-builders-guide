@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/parts-interchange/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # What fits what
 
 Before you buy a part off a different truck, look here. When owners disagree, we say so.
+
+[Chapter 6](https://app.obsstepbrothers.com/#wiring-c6)
 
 ## Usually swaps
 
@@ -31,3 +33,5 @@ Before you buy a part off a different truck, look here. When owners disagree, we
 Got one that worked or didn't? Tell the Step Brothers and we'll add it.
 
 Where this came from: Compiled from the pages in this guide and owner reports.
+
+[Chapter 7 The 90s](https://app.obsstepbrothers.com/#wiring-c7)

@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/check-engine-codes-88-95/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Check engine light on an 88 to 95: pull the codes with a paper clip
 
 Covers: 88 to 95 You need: A paper clip
+
+[Won't start, or dies](https://app.obsstepbrothers.com/#wiring-s1)
 
 ## How it works
 
@@ -50,3 +52,5 @@ You're done whenYou fixed the cause, cleared the codes by unhooking the battery 
 Still stuck?96 and newer trucks use a plug-in scanner instead. The paper clip won't work on those.
 
 Every wire on this circuit[Distributor and coil](https://app.obsstepbrothers.com/guides/distributor-coil-wiring/)[Engine sensors](https://app.obsstepbrothers.com/guides/tbi-engine-sensor-wiring/)[Diagnostic plug, 88 to 95](https://app.obsstepbrothers.com/guides/aldl-diagnostic-plug/)
+
+[Back to Won't start, or dies](https://app.obsstepbrothers.com/#wiring-s1)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

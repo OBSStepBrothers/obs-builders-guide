@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/frame/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # The GMT400 frame
 
 What GM says, what owners have measured, and where you can and can't drill.
+
+[Chapter 3](https://app.obsstepbrothers.com/#wiring-c3)
 
 ## How it's built
 
@@ -35,3 +37,5 @@ GM's public book doesn't give the rail size, so these are from owners with a tap
 Cutting, notching or C-ing the frame is its own job. A bad weld here can split the truck in half. If you don't weld for a living, pay somebody who does.
 
 Where this came from: GM Upfitter C/K body builder book, 1999. Rail sizes from owners on gmt400.com.
+
+[Next Paint codes](https://app.obsstepbrothers.com/guides/paint-codes/)

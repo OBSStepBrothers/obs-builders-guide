@@ -1,10 +1,10 @@
 Source: https://app.obsstepbrothers.com/guides/wire-colors-95-98/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Wire colors, 95 to 98
 
-The ones people ask about most, for gas trucks. Use these to put a cut up harness back together.
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)The ones people ask about most, for gas trucks. Use these to put a cut up harness back together.
 
 Test it before you splice it. These trucks are 30 years old, and somebody may have changed a wire.
 
@@ -112,3 +112,5 @@ No high speed? Look at the red wire first. It melts at the plug behind the glove
 The speaker wires at the factory amp, and rear doors on Suburbans and Tahoes. We haven't found those yet.
 
 Where this came from: GM's body builder book for the back of the truck and the trailer wires, the12volt.com matched to the 1993 factory diagrams, and owners reading from the 95 and 98 service manuals.
+
+[Back to Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)

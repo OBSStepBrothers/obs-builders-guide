@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/vortec-intake-gasket/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Vortec intake gaskets
 
 For 96 to 98 trucks losing coolant. A weekend job if you're careful.
+
+[Runs bad or hot](https://app.obsstepbrothers.com/#wiring-s2)
 
 | Plan on | |
 |---|---|
@@ -24,3 +26,5 @@ For 96 to 98 trucks losing coolant. A weekend job if you're careful.
 Too much torque cracks the intake or squeezes the gasket out. Use an inch pound wrench.
 
 Where this came from: Torque numbers from GM's manual as quoted on gmt400.com.
+
+[Back to Runs bad or hot](https://app.obsstepbrothers.com/#wiring-s2)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

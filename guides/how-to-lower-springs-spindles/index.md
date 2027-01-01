@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/how-to-lower-springs-spindles/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # How to lower it with springs and spindles
 
 The most common drop on these trucks. Every kit is a little different, so the kit's instructions win.
+
+[Build](https://app.obsstepbrothers.com/#build)
 
 | Plan on | |
 |---|---|
@@ -48,3 +50,5 @@ The most common drop on these trucks. Every kit is a little different, so the ki
 A coil spring can kill you if it gets loose under compression. If you don't own the right compressor, have a shop do the springs.
 
 Where this came from: Written for this guide from general practice. Juston and Gary will check it against a real install.
+
+[Next Ball joints, step by step](https://app.obsstepbrothers.com/guides/ball-joint-replacement/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

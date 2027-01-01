@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/rear-wheel-abs-wiring/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Rear wheel ABS wiring
 
 Where Module on the driver's side near the master cylinder.Covers 1993
+
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)
 
 ## What each wire does
 
@@ -18,3 +20,5 @@ Where Module on the driver's side near the master cylinder.Covers 1993
 Something not working?[ABS or brake light is on](https://app.obsstepbrothers.com/guides/abs-light-codes/)
 
 Cutting this plug off?Read [before you cut a plug off](https://app.obsstepbrothers.com/guides/#swaps).
+
+[Something not working? ABS or brake light is on](https://app.obsstepbrothers.com/guides/abs-light-codes/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

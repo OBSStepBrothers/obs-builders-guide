@@ -1,10 +1,10 @@
 Source: https://app.obsstepbrothers.com/guides/fuse-list/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Every fuse and what it runs
 
-The fuse block is on the left end of the dash. This is a 1993. Read the label on your door too, since some moved.
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)The fuse block is on the left end of the dash. This is a 1993. Read the label on your door too, since some moved.
 
 [Got a 95 to 98? Use this list](https://app.obsstepbrothers.com/guides/fuse-list-95-98/)
 - STOP/HAZ, 15 amp Always. Orange wire. Runs: brake lights, hazards, rear ABS, chime [No brake lights](https://app.obsstepbrothers.com/guides/no-brake-lights/)
@@ -34,3 +34,5 @@ These are short pieces of special wire near the battery that burn before the har
 - Black Ignition switch, headlight switch and the CTSY fuse
 - Gray Fuel pump relay, computer memory, ABS pump
 - Rust Low blower relay, and a second battery if you have one
+
+[Back to Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)

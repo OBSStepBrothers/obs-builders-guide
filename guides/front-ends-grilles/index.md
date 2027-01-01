@@ -1,12 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/front-ends-grilles/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Front ends and grilles
 
 There are two front ends on these trucks, and a lot of mixing and matching.
 
-Not sure which grille you have? Go to [Which grille is it?](https://app.obsstepbrothers.com/guides/which-grille/)
+[Chapter 2](https://app.obsstepbrothers.com/#wiring-c2)Not sure which grille you have? Go to [Which grille is it?](https://app.obsstepbrothers.com/guides/which-grille/)
 
 ## Which one you have
 
@@ -38,3 +38,5 @@ The 1999 and 2000 Escalade and Yukon Denali are built on this same platform, so 
 Headlights are a safety part. Aim them after any swap. A parts store or tire shop can do it.
 
 Where this came from: GM 1994 order guide, gmt400.com grille swap threads, The Drive.
+
+[Chapter 3 Walk down the side](https://app.obsstepbrothers.com/#wiring-c3)

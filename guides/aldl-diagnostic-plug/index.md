@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/aldl-diagnostic-plug/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Diagnostic plug (ALDL), 88 to 95
 
 Where Under the dash on the driver's side. 12 pins.Covers 1993
+
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)
 
 ## What each wire does
 
@@ -21,3 +23,5 @@ Where Under the dash on the driver's side. 12 pins.Covers 1993
 Something not working?[Check engine light is on](https://app.obsstepbrothers.com/guides/check-engine-codes-88-95/)
 
 Cutting this plug off?Read [before you cut a plug off](https://app.obsstepbrothers.com/guides/#swaps).
+
+[Something not working? Check engine light is on](https://app.obsstepbrothers.com/guides/check-engine-codes-88-95/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

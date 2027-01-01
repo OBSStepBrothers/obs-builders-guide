@@ -1,12 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/1995-one-year-truck/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # The 1995: what only fits a 1995
 
 Inside, it's the new truck. Under the hood, it's still the old one. That's why so many parts only fit a 1995.
 
-Like an 88 to 94
+[Chapter 6](https://app.obsstepbrothers.com/#wiring-c6)Like an 88 to 94
 - Throttle body fuel injection
 - The old style computer. No OBD2
 - Grille and front end carried over from 94
@@ -73,3 +73,5 @@ Unhook the battery and wait ten minutes before you work on the steering wheel or
 [Dash: factory or billet, 95 and 96](https://app.obsstepbrothers.com/#dash-95)[Door panel and trim parts](https://app.obsstepbrothers.com/#repair-inside)
 
 Where this came from: Edmunds, Consumer Guide, LS Fabrication, Fesler, gmt400.com and other owner forums, and parts listings. Where owners don't agree, we said so.
+
+[Next 1994 half ton, from GM's own book](https://app.obsstepbrothers.com/guides/1994-c1500-specs/)

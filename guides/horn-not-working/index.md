@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/horn-not-working/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # The horn doesn't work
 
@@ -81,8 +81,9 @@ Good looks like: It lights, so the relay is bad. Replace it.
 
 If not: The button isn't grounding it.
 
-1. Check the turn signal switch plug at the bottom of the column. The horn wire goes through it.
-2. Then it's the contact under the steering wheel.
+1. Opening the column on a 95 or newer? There's an air bag in the wheel, so unhook the battery and wait ten minutes first.
+2. Check the turn signal switch plug at the bottom of the column. The horn wire goes through it.
+3. Then it's the contact under the steering wheel.
 
 ## You're done when
 

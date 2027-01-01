@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/fuel-pump-relay-wiring/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Fuel pump relay wiring
 
 Where Passenger side of the firewall, under a cover.Covers 1993 gas
+
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)
 
 ## What each wire does
 
@@ -17,3 +19,5 @@ Where Passenger side of the firewall, under a cover.Covers 1993 gas
 Something not working?[Cranks but gets no fuel](https://app.obsstepbrothers.com/guides/cranks-but-wont-start-no-fuel/)
 
 Cutting this plug off?Read [before you cut a plug off](https://app.obsstepbrothers.com/guides/#swaps).
+
+[Something not working? Cranks but gets no fuel](https://app.obsstepbrothers.com/guides/cranks-but-wont-start-no-fuel/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

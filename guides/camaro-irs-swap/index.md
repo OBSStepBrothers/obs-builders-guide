@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/camaro-irs-swap/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Putting a Camaro IRS under an OBS
 
 Putting the independent rear from a 2010 to 2015 Camaro under an 88 to 98.
+
+[Build](https://app.obsstepbrothers.com/#build)
 
 ## What it is
 
@@ -66,3 +68,5 @@ PSI's own 1994 C1500, called Project Tan Lines. It has the rear from a 2014 Cama
 - You don't want to deal with two bolt patterns.
 
 Where this came from: PSI Conversion, Camaro5 forum, GM's 2010 Camaro spec sheet and carspecs.us. Researched by Gemini, checked by Claude.
+
+[Back to Build](https://app.obsstepbrothers.com/#build)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

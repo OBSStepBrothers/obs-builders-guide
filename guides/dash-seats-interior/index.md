@@ -1,12 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/dash-seats-interior/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Dash, seats and interior
 
 There are really two interiors: 88 to 94 and 95 to 98. Then GM changed small things inside each one, and that's what gets people when they buy parts.
 
-88 to 94, the square dash
+[Chapter 5](https://app.obsstepbrothers.com/#wiring-c5)88 to 94, the square dash
 - Boxy, with hard corners
 - Radio up high, next to the gauges
 - No air bag
@@ -39,3 +39,5 @@ There are really two interiors: 88 to 94 and 95 to 98. Then GM changed small thi
 Before you buy a part, find out the year of the truck it came off. Two parts can look the same in a picture and not plug in.
 
 Where this came from: Auto Metal Direct, Street Trucks, and owners on gmt400.com who have done the swaps.
+
+[Next Which dash do you have?](https://app.obsstepbrothers.com/guides/which-dash-88-94-95-98/)

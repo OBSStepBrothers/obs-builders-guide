@@ -1,12 +1,14 @@
 Source: https://app.obsstepbrothers.com/guides/master-cylinder-swap/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # The newer master cylinder swap
 
 Covers: 88 to 98 
 
 People put a 99 to 06 master cylinder on these for a firmer pedal. Owners love it or hate it, and there's a reason.
+
+[Build](https://app.obsstepbrothers.com/#build)
 
 ## Why they fight about it
 
@@ -31,3 +33,5 @@ Red: the brake line ports. Illustration, not to scale.
 - Rear drums like a little pressure held in the line. Some owners say the 99 to 04 ones don't hold it, so read up on yours before you buy.
 
 These are your brakes. If you aren't sure, have a brake shop look at it with you.
+
+[Next Rear disc brake conversion](https://app.obsstepbrothers.com/guides/rear-disc-brake-conversion/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

@@ -1,12 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/hidden-problems-buying-obs-truck/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # What's hiding in that truck?
 
 These trucks are around 30 years old, and most of them have had a few owners. You don't really know what you're getting until it comes apart. Here's what we run into, so you know what to look for.
 
-This crew cab dually is in our shop now. White is worth saving. Red has to be replaced. The wiring and the interior have to be redone too.
+[Chapter 8](https://app.obsstepbrothers.com/#wiring-c8)This crew cab dually is in our shop now. White is worth saving. Red has to be replaced. The wiring and the interior have to be redone too.
 
 ## The wiring is the big one
 
@@ -57,3 +57,5 @@ Add it all up before you pay. The truck that costs more and needs less is usuall
 [Am I buying a bad one?](https://app.obsstepbrothers.com/#buy)[See the dually build](https://app.obsstepbrothers.com/#dually)[New radio, no sound or no power](https://app.obsstepbrothers.com/#wiring-radio)[I need a body or interior part](https://app.obsstepbrothers.com/#repair)
 
 Where this came from: What we see in our own shop.
+
+[Next Will my wheels tuck?](https://app.obsstepbrothers.com/guides/will-my-wheels-tuck/)

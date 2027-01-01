@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/paint-codes/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Factory paint codes
 
 The 1994 chart straight from GM, then the common codes from other years.
+
+[Chapter 3](https://app.obsstepbrothers.com/#wiring-c3)
 
 | Color | Code |
 |---|---|
@@ -55,3 +57,5 @@ Order paint by the WA number, not the name or the two digit code. GM reused two 
 3. Dropped for 1994: Beige Metallic and Slate Metallic. New: the two Autumnwoods.
 
 Where this came from: GM Heritage Archive 1994 Chevrolet Truck kit, PaintScratch and AutomotiveTouchup paint lists, Build Price Option.
+
+[Chapter 4 Open the hood](https://app.obsstepbrothers.com/#wiring-c4)

@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/seat-swap/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Seats: what bolts in
 
 Most of these seats swap. What changes is how many holes you have to drill.
+
+[Chapter 5](https://app.obsstepbrothers.com/#wiring-c5)
 
 ## What you've got
 
@@ -42,3 +44,5 @@ Your seat is what holds you in a wreck. Use grade 8 or better bolts with big bac
 [Seat belts](https://app.obsstepbrothers.com/#wiring-h-ibelt)[Power seat won't move](https://app.obsstepbrothers.com/#wiring-seat)
 
 Where this came from: gmt400.com and 67-72chevytrucks.com owners who have swapped them.
+
+[Next Seat belts](https://app.obsstepbrothers.com/guides/seat-belts/)

@@ -1,12 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/gauge-cluster-wiring-92-94/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # 92 to 94 gauge cluster wiring
 
 Where Behind the gauges. One big plug.Covers Colors from a 1993
 
-Go by color on this one. The pins are lettered, and the only letter we could confirm is T, the tach, on a 1993.
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)Go by color on this one. The pins are lettered, and the only letter we could confirm is T, the tach, on a 1993.
 
 ## What each wire does
 
@@ -31,3 +31,5 @@ Go by color on this one. The pins are lettered, and the only letter we could con
 Something not working?[Gauges are dead or wrong](https://app.obsstepbrothers.com/guides/gauges-not-working/)
 
 Swapping the gauges?[See where each wire goes on a Dakota Digital box](https://app.obsstepbrothers.com/guides/dakota-digital-wiring/)
+
+[Something not working? Gauges are dead or wrong](https://app.obsstepbrothers.com/guides/gauges-not-working/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

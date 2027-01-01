@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/body-panels-rust/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Body, rust and panels
 
 The body barely changed from 1988 to 1998, so panels are easy to find. Rust is the enemy.
+
+[Chapter 3](https://app.obsstepbrothers.com/#wiring-c3)
 
 ## Where they rust
 
@@ -41,3 +43,5 @@ Shop prices are from one parts seller's estimate and vary a lot by area.
 Rust at the cab mounts or the frame is a safety problem, not a looks problem. Fix it before you lower it.
 
 Where this came from: Parts makers' listings, Holley and In The Garage Media how-tos, go-parts cost estimate.
+
+[Next Sizes, weights and payload](https://app.obsstepbrothers.com/guides/dimensions-weight-payload/)

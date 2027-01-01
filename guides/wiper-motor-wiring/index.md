@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/wiper-motor-wiring/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Wiper motor and washer wiring
 
 Where Firewall, driver's side.Covers 1993
+
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)
 
 ## What each wire does
 
@@ -19,3 +21,5 @@ Where Firewall, driver's side.Covers 1993
 Something not working?[Wipers or washer don't work](https://app.obsstepbrothers.com/guides/wipers-not-working/)
 
 Cutting this plug off?Read [before you cut a plug off](https://app.obsstepbrothers.com/guides/#swaps).
+
+[Something not working? Wipers or washer don't work](https://app.obsstepbrothers.com/guides/wipers-not-working/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

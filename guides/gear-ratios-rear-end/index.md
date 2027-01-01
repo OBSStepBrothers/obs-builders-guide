@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/gear-ratios-rear-end/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Gear ratios and your rear end
 
 Which axle you have, what gears are in it, and what taller or shorter tires do.
+
+[Chapter 4](https://app.obsstepbrothers.com/#wiring-c4)
 
 ## Glove box sticker codes
 
@@ -68,3 +70,5 @@ On a 4WD, the front and rear gears have to match. If they don't, the two axles f
 Don't do a burnout on a G80 with one tire on dirt. It locks all at once when a wheel spins, and that hit is what breaks them.
 
 Where this came from: FullSizeChevy, gmt400.com, GMT400.info, Lugnut4x4, BillaVista, Quick Performance and PSI Conversion. Researched by Gemini, checked by Claude.
+
+[Next Manual transmissions: which one is it?](https://app.obsstepbrothers.com/guides/manual-transmission-identification/)

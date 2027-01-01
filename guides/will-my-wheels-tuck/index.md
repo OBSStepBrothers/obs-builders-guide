@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/will-my-wheels-tuck/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Will your wheels tuck?
 
 How to tell before you buy, on a lowered or bagged 88 to 98.
+
+[Chapter 8](https://app.obsstepbrothers.com/#wiring-c8)
 
 ## What tucking means
 
@@ -89,3 +91,5 @@ Look at the wiring near the driver's side liner before you go low. A tire that r
 Bagging it? Book a 1-on-1 with Juston before you order wheels.
 
 Where this came from: gmt400.com, PerformanceTrucks.net and the Custom Offsets gallery. Researched by Gemini, checked by Claude.
+
+[Next Lowering, wheels and sizes](https://app.obsstepbrothers.com/#size)

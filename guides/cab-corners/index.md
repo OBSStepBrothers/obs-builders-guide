@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/cab-corners/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Cab corner replacement
 
 The fix every one of these trucks needs eventually.
+
+[Body, parts and wrecks](https://app.obsstepbrothers.com/#wiring-s9)
 
 | Plan on | |
 |---|---|
@@ -22,3 +24,5 @@ The fix every one of these trucks needs eventually.
 Take the fuel tank out first if it's under the cab on your truck. Keep a fire extinguisher right there.
 
 Where this came from: Written from body shop how-tos by Holley and In The Garage Media.
+
+[Back to Body, parts and wrecks](https://app.obsstepbrothers.com/#wiring-s9)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

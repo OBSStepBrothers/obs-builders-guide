@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/90s-street-trucks/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # 90s street trucks
 
 How a work truck turned into the thing every kid wanted.
+
+[Chapter 7](https://app.obsstepbrothers.com/#wiring-c7)
 
 ## Before the OBS
 
@@ -40,3 +42,5 @@ South Texas, the Rio Grande Valley most of all, kept building these when everybo
 The kids who had the poster on the garage wall can afford the truck. The wheels got bigger, air ride got reliable and the 350 turned into an LS. The stance is the same idea it always was.
 
 Where this came from: Street Trucks, The Shop magazine talking with Duane Mayer of Boyd's shop, the ODB Life, Wikipedia. Were you there? Tell OBS Step Brothers what we missed.
+
+[Chapter 8 Make it yours](https://app.obsstepbrothers.com/#wiring-c8)

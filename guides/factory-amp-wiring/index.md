@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/factory-amp-wiring/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Factory amp and relay wiring
 
 Where Amp under the driver's seat. Relay under the dash, left of the pedals.Covers 1993
+
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)
 
 ## What each wire does
 
@@ -20,3 +22,5 @@ Where Amp under the driver's seat. Relay under the dash, left of the pedals.Cove
 Something not working?[New radio, no sound or no power](https://app.obsstepbrothers.com/guides/new-radio-no-sound/)
 
 Cutting this plug off?Read [before you cut a plug off](https://app.obsstepbrothers.com/guides/#swaps).
+
+[Something not working? New radio, no sound or no power](https://app.obsstepbrothers.com/guides/new-radio-no-sound/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

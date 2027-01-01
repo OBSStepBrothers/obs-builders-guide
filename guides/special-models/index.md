@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/special-models/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # 454 SS, Indy, Sport and the other special trucks
 
 The ones people fake, and how to check.
+
+[Chapter 6](https://app.obsstepbrothers.com/#wiring-c6)
 
 ## 454 SS, 1990 to 1993
 
@@ -38,3 +40,5 @@ The stripped one, with a V6, vinyl and steel wheels. The code is X81. Light and 
 A different truck under the skin. Straight frame, a solid front axle and disc brakes at all four corners.
 
 Where this came from: gmt400.info, Wikipedia, GM 1994 order guide, dealer listings for the Indy counts.
+
+[Next Conversion trucks](https://app.obsstepbrothers.com/guides/conversion-trucks/)

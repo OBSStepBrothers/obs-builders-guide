@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/front-wheel-bearings/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Front wheel bearings, light and heavy duty
 
 Measure the front rotor first. That's what decides which bearings you need.
+
+[Chapter 3](https://app.obsstepbrothers.com/#wiring-c3)
 
 ## Which one do you have?
 
@@ -74,3 +76,5 @@ Don't leave the nut tight. The bearing has no room, gets hot and locks up or bur
 If the nut only grabs a few threads after a spindle swap, stop. You have light duty spindles under heavy duty rotors, and nothing is holding that wheel on but those few threads.
 
 Where this came from: Timken and National catalogs, 1A Auto, Detroit Axle, gmt400.com and The Drop Shop. Researched by Gemini, checked by Claude.
+
+[Next The frame](https://app.obsstepbrothers.com/guides/frame/)

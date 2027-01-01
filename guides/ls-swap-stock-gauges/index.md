@@ -1,12 +1,14 @@
 Source: https://app.obsstepbrothers.com/guides/ls-swap-stock-gauges/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Stock gauges on an LS swap
 
 Covers: 88 to 94 clusters, Gen 3 LS 
 
 Keep your factory gauges and wire them straight in. No OBD2 reader, no screen. Every gauge gets its own sender or its own signal.
+
+[Build](https://app.obsstepbrothers.com/#build)
 
 ## How it works
 
@@ -66,3 +68,5 @@ Don't split the transmission's speed sensor between the LS computer and your clu
 The tach and speedometer need the LS computer set up for them in the tune. Wiring alone won't fix them. Tell your tuner it's going into a truck with the factory cluster.
 
 These steps are for 88 to 94 clusters. 95 to 98 clusters are on their way. Every engine harness has its own colors, so go by its diagram on the engine side.
+
+[Next 1991 to 93 4L80E behind an LS](https://app.obsstepbrothers.com/guides/early-4l80e-ls-swap/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

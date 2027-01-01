@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/blinkers-dont-work/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # The blinkers don't work right
 
@@ -63,8 +63,9 @@ Good looks like: The test light flashes.
 
 If not: Power isn't getting back there.
 
-1. Look under the bed for trailer wiring spliced in. That's where these break.
-2. No splices? Check the turn signal switch plug at the bottom of the column.
+1. Opening the column on a 95 or newer? There's an air bag in the wheel, so unhook the battery and wait ten minutes first.
+2. Look under the bed for trailer wiring spliced in. That's where these break.
+3. No splices? Check the turn signal switch plug at the bottom of the column.
 
 ### The ground Black wire
 

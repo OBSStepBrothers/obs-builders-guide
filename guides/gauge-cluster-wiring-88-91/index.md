@@ -1,12 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/gauge-cluster-wiring-88-91/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # 88 to 91 gauge cluster wiring
 
 Where Behind the gauges. 34 pins in two rows, A and B.Covers Pins from a 1991 K1500. 88 to 90 uses the same plug with a few pins moved
 
-The speed sensor box is built into this cluster. Take the cluster out and the computer, cruise and rear ABS lose their speed signal too.
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)The speed sensor box is built into this cluster. Take the cluster out and the computer, cruise and rear ABS lose their speed signal too.
 
 This one came from an owner's post, not our diagrams.
 
@@ -38,3 +38,5 @@ This one came from an owner's post, not our diagrams.
 Something not working?[Gauges are dead or wrong](https://app.obsstepbrothers.com/guides/gauges-not-working/)
 
 Swapping the gauges?[See where each wire goes on a Dakota Digital box](https://app.obsstepbrothers.com/guides/dakota-digital-wiring/)
+
+[Something not working? Gauges are dead or wrong](https://app.obsstepbrothers.com/guides/gauges-not-working/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

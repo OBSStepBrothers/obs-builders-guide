@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/door-panels-trim/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Door panels and trim, by year
 
 Three styles of door panel, and the switches and handles go with them.
+
+[Chapter 5](https://app.obsstepbrothers.com/#wiring-c5)
 
 ## Which ones you have
 
@@ -39,3 +41,5 @@ Match the dash first, then the door panels, then the color. A mismatched color c
 [Door panel and trim parts](https://app.obsstepbrothers.com/#repair-inside)[Power windows or locks quit](https://app.obsstepbrothers.com/#wiring-win)
 
 Where this came from: Owners on gmt400.com and chevytalk.org, cross-checked between threads.
+
+[Next Find your build date](https://app.obsstepbrothers.com/guides/build-date/)

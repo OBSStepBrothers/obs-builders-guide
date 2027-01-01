@@ -1,12 +1,14 @@
 Source: https://app.obsstepbrothers.com/guides/dies-after-a-few-minutes-gas-cap/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # It runs a while, then dies: check the gas cap
 
 Covers: 88 to 98, gas engines You need: Nothing, or a new gas cap
 
 The truck starts and runs fine, then stumbles and dies after a few minutes or a few miles. Loosen the gas cap and it runs again. That's a bad gas cap, and it's an easy fix.
+
+[Won't start, or dies](https://app.obsstepbrothers.com/#wiring-s1)
 
 ## Why a gas cap can kill the engine
 
@@ -38,3 +40,5 @@ Don't drive around with the cap loose or off as the fix. Why: fuel fumes come ou
 An 89 K1500 with a 350 in a GMT400 Facebook group would run a while and die whenever the cap was tightened all the way. He'd just put in a new fuel pump and filter. A new gas cap fixed it. Owners on gmsquarebody.com, ford-trucks.com and ih8mud.com report the same thing on their trucks.
 
 Where this came from: GMT400 Facebook group (89 K1500), gmsquarebody.com fuel tank pressure threads, ford-trucks.com and ih8mud.com gas cap vacuum threads, Stant fuel cap specs.
+
+[Back to Won't start, or dies](https://app.obsstepbrothers.com/#wiring-s1)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

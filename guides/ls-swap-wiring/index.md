@@ -1,12 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/ls-swap-wiring/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Which wires to hook up for an LS swap
 
 Covers: Truck side from a 1993 You need: Wiring diagram for your engine harness
 
-Colors are for the truck's side. Your engine harness has its own colors, so go by its diagram, not by matching colors.
+[Build](https://app.obsstepbrothers.com/#build)Colors are for the truck's side. Your engine harness has its own colors, so go by its diagram, not by matching colors.
 
 ## How it works
 
@@ -42,3 +42,5 @@ Your truck only needs a few things from the new engine: key power, a signal to r
 You're done whenIt starts with the key, every gauge reads right, and it shuts off when it should.
 
 Still stuck?If it keeps running with the key off, power is feeding back through the alternator's brown wire. Put a diode or the bulb in line.
+
+[Next Stock gauges on an LS swap](https://app.obsstepbrothers.com/guides/ls-swap-stock-gauges/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

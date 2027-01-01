@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/electric-swap/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Electric swapping an OBS truck
 
 Can you put a Tesla motor in an OBS? What we found, and what we didn't.
+
+[Build](https://app.obsstepbrothers.com/#build)
 
 ## The honest answer
 
@@ -51,3 +53,5 @@ The voltage in these packs can kill you, even with the truck off. Don't touch or
 Call your state's motor vehicle office and your insurance company. Rules for changing the fuel type and getting inspected are different in every state.
 
 Where this came from: WKU Innovation Campus news, Bergen Community College STEM and Fuel2Electric. Researched by Gemini, checked by Claude.
+
+[Back to Build](https://app.obsstepbrothers.com/#build)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

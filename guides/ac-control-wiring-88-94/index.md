@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/ac-control-wiring-88-94/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # A/C control wiring, 88 to 94 digital
 
 Where Center of the dash.Covers 1993
+
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)
 
 ## What each wire does
 
@@ -31,3 +33,5 @@ Where Center of the dash.Covers 1993
 Something not working?[A/C control is flashing](https://app.obsstepbrothers.com/guides/ac-control-flashing/)
 
 Cutting this plug off?Read [before you cut a plug off](https://app.obsstepbrothers.com/guides/#swaps).
+
+[Something not working? A/C control is flashing](https://app.obsstepbrothers.com/guides/ac-control-flashing/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

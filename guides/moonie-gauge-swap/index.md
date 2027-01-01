@@ -1,12 +1,14 @@
 Source: https://app.obsstepbrothers.com/guides/moonie-gauge-swap/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Needle gauges in an 88 to 91 (the moonie swap)
 
 Covers: 88 to 91 trucks with the half-moon cluster You need: Terminal tool, test light or meter, soldering iron for the 92 to 94 way
 
 The 88 to 91 trucks came with the half-moon "moonie" gauges. Lots of owners want needles. There's an easy way and a harder way, and it all comes down to which needle cluster you find.
+
+[Build](https://app.obsstepbrothers.com/#build)
 
 ## Which cluster is which
 
@@ -52,3 +54,5 @@ We don't have a pin by pin diagram we've checked yet, so we're not giving one he
 [Moonie gauge swap to 1992-1994 needle cluster (gmt400.com)](https://www.gmt400.com/threads/moonie-gauge-swap-to-1992-1994-needle-cluster.82093/)
 
 Where this came from: gmt400.com cluster swap threads (moonie to needle, 89 to 94 cluster swap, 88 to 91 gauge swap, cluster compatibility), the reposted 2003 moonie swap write-up, OBS ONLY Facebook group.
+
+[Next Swapping square for round](https://app.obsstepbrothers.com/guides/dash-swap-square-round/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

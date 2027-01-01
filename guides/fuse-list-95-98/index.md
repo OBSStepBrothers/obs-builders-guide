@@ -1,10 +1,10 @@
 Source: https://app.obsstepbrothers.com/guides/fuse-list-95-98/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Fuse list, 95 to 98
 
-There are two fuse boxes. One is on the driver's end of the dash behind a cover, and the other is under the hood.
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)There are two fuse boxes. One is on the driver's end of the dash behind a cover, and the other is under the hood.
 
 Get the amps off your own truck. They're printed on the fuse and the cover. Put the same size back in, never bigger.
 
@@ -55,3 +55,5 @@ This one is from a 1998. We haven't checked it against a 95, so read the lid on 
 - RR DEFOG Rear defogger
 
 Where this came from: GM's 1998 C/K owner's manual and two 1995 fuse lists.
+
+[Back to Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)

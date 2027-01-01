@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/check-engine-codes-96-98/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Check engine codes on a 96 to 98
 
 Covers: 96 to 98, gas engines You need: A cheap plug-in scanner
+
+[Won't start, or dies](https://app.obsstepbrothers.com/#wiring-s1)
 
 ## How it works
 
@@ -48,3 +50,5 @@ A code tells you which circuit the computer is mad about. It doesn't tell you wh
 You're done whenThe light stays off for a week of driving.
 
 Still stuck?88 to 95 trucks flash their codes with a paper clip. Go to [Check engine light is on](https://app.obsstepbrothers.com/guides/check-engine-codes-88-95/).
+
+[Back to Won't start, or dies](https://app.obsstepbrothers.com/#wiring-s1)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

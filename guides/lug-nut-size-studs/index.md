@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/lug-nut-size-studs/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Lug nut size and wheel studs
 
 The size you need at the parts counter, for every one of these trucks.
+
+[Chapter 3](https://app.obsstepbrothers.com/#wiring-c3)
 
 ## Short answer
 
@@ -61,3 +63,5 @@ Fewer than 9 turns and the threads can strip, and the wheel comes off. Don't dri
 Don't finish them with an impact. It tightens them unevenly, which can stretch studs and make the brakes shake.
 
 Where this came from: Dorman listings at finditparts.com, partcatalog.com, Vivid Racing, Summit and O'Reilly. Researched by Gemini, checked by Claude.
+
+[Next Wheel bearings, light and heavy duty](https://app.obsstepbrothers.com/guides/front-wheel-bearings/)

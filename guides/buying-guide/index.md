@@ -1,12 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/buying-guide/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Should you buy this truck?
 
 Twenty minutes in somebody's driveway. Take a magnet, a flashlight and a friend.
 
-[Going to look at one? Take the checklist with you](https://app.obsstepbrothers.com/#buy)
+[Chapter 8](https://app.obsstepbrothers.com/#wiring-c8)[Going to look at one? Take the checklist with you](https://app.obsstepbrothers.com/#buy)
 
 ## Walk away, or pay a lot less
 
@@ -39,3 +39,5 @@ Twenty minutes in somebody's driveway. Take a magnet, a flashlight and a friend.
 - Extended cabs are cheaper and ride nicer.
 - 96 to 98 has more power. 88 to 95 is simpler to work on.
 - 95 is a one-year truck for a lot of dash and wiring parts.
+
+[Next What's hiding in that truck?](https://app.obsstepbrothers.com/guides/hidden-problems-buying-obs-truck/)

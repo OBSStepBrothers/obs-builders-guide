@@ -1,10 +1,10 @@
 Source: https://app.obsstepbrothers.com/guides/ground-locations/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Ground locations
 
-When two things that have nothing to do with each other act up together, they probably share a ground. Find them both in here.
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)When two things that have nothing to do with each other act up together, they probably share a ground. Find them both in here.
 
 - Passenger inner fender, by the battery Feeds: The battery, right side headlight and blinker, right horn When it goes bad: No crank, dim right headlight
 - Front of the engine, passenger side Feeds: The main battery cable When it goes bad: Slow crank, or a click and nothing
@@ -16,3 +16,5 @@ When two things that have nothing to do with each other act up together, they pr
 - Frame at the rear, driver's side, by the hitch Feeds: Taillights and the trailer plug When it goes bad: Blinkers and brake lights doing strange things
 - Below the back window, passenger side Feeds: Rear defogger glass When it goes bad: Defogger doesn't clear
 - Passenger side rear pillar, Suburban and Tahoe Feeds: Rear wiper, rear A/C, tailgate, rear defogger When it goes bad: Everything in the back quits
+
+[Back to Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)

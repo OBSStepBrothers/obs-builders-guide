@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/engines/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Every gas engine and how much power it made
 
 Gas engines. Power moved around by year and by how heavy the truck was, so some of these are a range.
+
+[Chapter 4](https://app.obsstepbrothers.com/#wiring-c4)
 
 ## 88 to 95, throttle body
 
@@ -34,3 +36,5 @@ Gas engines. Power moved around by year and by how heavy the truck was, so some 
 - Vortec heads flow a lot better than the older ones, but the intake bolts don't match.
 
 Where this came from: GM Heritage Archive 1994 kit, GMT Central, gmt400.info, published fluid charts.
+
+[Next How the wiring works](https://app.obsstepbrothers.com/guides/wiring-basics/)

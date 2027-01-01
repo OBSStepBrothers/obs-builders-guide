@@ -1,12 +1,14 @@
 Source: https://app.obsstepbrothers.com/guides/relay-wiring/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # How relays work, and how to wire in lights
 
 Covers: Any 4 pin relay, any year You need: Test light or meter, two jumper wires, crimper
 
 A relay lets a little switch run something big. It's how you add lights the right way, and a bad one can leave you stranded. Once you know what the four pins do, you can wire one or test one.
+
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)
 
 ## What a relay is
 
@@ -58,3 +60,5 @@ Use a fused jumper and only leave it in to test. Why: a jumped relay stays on no
 - Some factory relays on these trucks are marked with letters instead of numbers. Go by the drawing on the relay and the page for that circuit in here, not these numbers.
 - A bad fuel pump relay is a common reason these trucks crank but won't start. Go to [Cranks but gets no fuel](https://app.obsstepbrothers.com/guides/cranks-but-wont-start-no-fuel/).
 - A dead horn is more often the parts inside the steering column than the relay. Click test the relay first, then go to [Horn doesn't work](https://app.obsstepbrothers.com/guides/horn-not-working/).
+
+[Next Add lights the right way](https://app.obsstepbrothers.com/guides/add-lights-wiring/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

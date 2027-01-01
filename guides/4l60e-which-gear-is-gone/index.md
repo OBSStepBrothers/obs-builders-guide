@@ -1,12 +1,14 @@
 Source: https://app.obsstepbrothers.com/guides/4l60e-which-gear-is-gone/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Which gear is gone on your 4L60?
 
 Covers: 4L60 and 4L60-E 
 
 Which gears you lost tells a transmission guy what broke. Know this before you get a quote.
+
+[Transmission and 4WD](https://app.obsstepbrothers.com/#wiring-s3)
 
 | What it does | What usually broke |
 |---|---|
@@ -21,3 +23,5 @@ Which gears you lost tells a transmission guy what broke. Know this before you g
 - Check the fluid hot and running. Pink is good. Brown that smells burnt is not.
 - Check the cable from the throttle body on a 4L60 or 700R4. If it's off or wrong, it burns up the transmission. The 4L60-E doesn't have one.
 - Electronic ones started in 93. Trace the wiring first, go to [Electronic transmission won't shift right](https://app.obsstepbrothers.com/guides/4l60e-4l80e-shift-problems/).
+
+[Back to Transmission and 4WD](https://app.obsstepbrothers.com/#wiring-s3)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

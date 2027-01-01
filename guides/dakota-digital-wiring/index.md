@@ -1,12 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/dakota-digital-wiring/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Wiring Dakota Digital gauges in an 88 to 94
 
 Covers 88 to 94 trucks, HDX and VHX kits
 
-88 to 91 trucks: your speed sensor box is inside the factory cluster. Take the cluster out and the engine computer, cruise and rear ABS lose their speed signal, and you can get code 24. Plan for that before you cut. Some guys add the separate box from a 92 to 94. On 92 to 94 trucks that box is behind the glove box, so it keeps working.
+[Build](https://app.obsstepbrothers.com/#build)88 to 91 trucks: your speed sensor box is inside the factory cluster. Take the cluster out and the engine computer, cruise and rear ABS lose their speed signal, and you can get code 24. Plan for that before you cut. Some guys add the separate box from a 92 to 94. On 92 to 94 trucks that box is behind the glove box, so it keeps working.
 
 ## How it works
 
@@ -44,3 +44,5 @@ You're done whenEvery gauge reads, the blinkers and high beam light up, and the 
 Still stuck?Leave the factory oil pressure switch on the engine. It's also the fuel pump's backup. One owner put the new sensor in its place and the truck wouldn't start.
 
 Look up the plugs[Gauge cluster, 92 to 94](https://app.obsstepbrothers.com/guides/gauge-cluster-wiring-92-94/)[Gauge cluster, 88 to 91](https://app.obsstepbrothers.com/guides/gauge-cluster-wiring-88-91/)[Speed sensor box](https://app.obsstepbrothers.com/guides/drac-vssb-wiring/)
+
+[Back to Build](https://app.obsstepbrothers.com/#build)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

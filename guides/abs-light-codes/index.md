@@ -1,12 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/abs-light-codes/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # The ABS or brake light is on
 
 Covers: 88 to 94, and any 95 with rear wheel ABS only You need: A paper clip
 
-Check the brake fluid and the parking brake first. If the pedal is soft or goes low, don't drive it. That's the brakes, not the wiring.
+[Brakes, steering and ride](https://app.obsstepbrothers.com/#wiring-s4)Check the brake fluid and the parking brake first. If the pedal is soft or goes low, don't drive it. That's the brakes, not the wiring.
 
 ## How it works
 
@@ -41,3 +41,5 @@ You're done whenYou fixed the cause, pulled the STOP/HAZ fuse for five seconds t
 Still stuck?Trucks with four wheel ABS have their own ANTILOCK light and a different list of codes. For those, see [1995, a truck of its own](https://app.obsstepbrothers.com/guides/1995-one-year-truck/). Trucks built after August 1994 may need a scanner.
 
 Every wire on this circuit[Rear wheel ABS](https://app.obsstepbrothers.com/guides/rear-wheel-abs-wiring/)[Four wheel ABS](https://app.obsstepbrothers.com/guides/four-wheel-abs-wiring/)
+
+[Back to Brakes, steering and ride](https://app.obsstepbrothers.com/#wiring-s4)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

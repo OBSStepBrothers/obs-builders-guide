@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/blower-motor-resistor-wiring/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Blower relays, resistor and motor wiring
 
 Where Under the dash on the passenger side.Covers 1993. Trucks with A/C unless it says different
+
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)
 
 ## What each wire does
 
@@ -23,3 +25,5 @@ Where Under the dash on the passenger side.Covers 1993. Trucks with A/C unless i
 Something not working?[Blower only works on some speeds](https://app.obsstepbrothers.com/guides/blower-motor-only-works-on-high/)
 
 Cutting this plug off?Read [before you cut a plug off](https://app.obsstepbrothers.com/guides/#swaps).
+
+[Something not working? Blower only works on some speeds](https://app.obsstepbrothers.com/guides/blower-motor-only-works-on-high/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

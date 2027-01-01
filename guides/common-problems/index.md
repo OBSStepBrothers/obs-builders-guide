@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/common-problems/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Known problems, and the real fix
 
 The stuff that goes wrong on all of them. Look here before you throw parts at it.
+
+[Runs bad or hot](https://app.obsstepbrothers.com/#wiring-s2)
 
 ## Engine and electrical
 
@@ -36,3 +38,5 @@ The stuff that goes wrong on all of them. Look here before you throw parts at it
 | Door hinges | Worn pins. Lift the door. If it moves, do the pins before it ruins the latch |
 | Tailgate | Broken cables and handles |
 | Rear wheel wells and bed supports | Rust under the bedliner. Pull it and look |
+
+[Back to Runs bad or hot](https://app.obsstepbrothers.com/#wiring-s2)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

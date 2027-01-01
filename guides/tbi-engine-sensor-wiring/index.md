@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/tbi-engine-sensor-wiring/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # TBI engine sensor wiring
 
 Where On and around the throttle body and intake.Covers 1993 gas TBI
+
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)
 
 ## What each wire does
 
@@ -29,3 +31,5 @@ Where On and around the throttle body and intake.Covers 1993 gas TBI
 Something not working?[Check engine light is on](https://app.obsstepbrothers.com/guides/check-engine-codes-88-95/)
 
 Cutting this plug off?Read [before you cut a plug off](https://app.obsstepbrothers.com/guides/#swaps).
+
+[Something not working? Check engine light is on](https://app.obsstepbrothers.com/guides/check-engine-codes-88-95/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

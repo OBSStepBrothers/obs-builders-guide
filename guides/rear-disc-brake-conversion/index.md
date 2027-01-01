@@ -1,45 +1,47 @@
 Source: https://app.obsstepbrothers.com/guides/rear-disc-brake-conversion/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Rear disc brake conversion for a half ton
 
 Covers: 88 to 98 half ton, 5 lug 
 
-Swap the rear drums for discs using S10 front calipers, weld-on brackets and Impala SS rear rotors. This is the parts list from the OBS Step Brothers video done with Carport Customs.
+Take the drums off and hang S10 front calipers and Impala SS rotors in their place.
 
-## How it works
+[Build](https://app.obsstepbrothers.com/#build)
 
-GM used the same style of caliper, called a metric caliper, on S10s and a lot of cars. Weld-on brackets hold that caliper on your rear axle. The 94 to 96 Caprice and Impala SS rear rotor has the same 5 on 5 inch lug pattern as a 5 lug truck, so it slides right over your studs.
+## What you're getting into
 
-## What it fits
+GM used the same style of caliper, called a metric caliper, on S10s and a lot of cars. A bracket on each end of your rear axle holds one, and the 94 to 96 Impala SS rotor slides right over your studs.
 
-- 5 lug half ton trucks.
-- 6 lug and 8 lug trucks need a different rotor. This list won't work on them.
+The bracket is the only thing here you might weld. It's made to be welded on. You can also mark the holes on the axle to match the bracket, drill them, and bolt it on instead. Everything else bolts or screws on.
 
-## Parts list
+Your parking brake is inside the drums, so it goes away with these calipers. If you want to keep one, there's another caliper made with the parking brake built in. Decide that before you buy.
+
+## What you need
 
 | Part | Number | Notes |
 |---|---|---|
-| Caliper brackets (2) | Allstar 42102 | Weld-on, for a GM metric caliper. Sold for a 3 inch axle tube, so measure yours first |
-| Calipers | GM 19362843 (ACDelco 18FR625N) and GM 19362844 (ACDelco 18FR626N) | One for each side. S10 front calipers, sold without pads |
+| 2 caliper brackets | Allstar 42102 | For a GM metric caliper. Sold for a 3 inch axle tube, so measure yours first |
+| 2 calipers | GM 19362843 and GM 19362844 | S10 fronts, one for each side. ACDelco 18FR625N and 18FR626N. They come without pads |
 | Pads | Bosch BC154 | Ceramic, hardware included. Same pad as ACDelco 17D154 |
-| Rotors | Baer 55017-020 | 94 to 96 Caprice and Impala SS rear. 5 on 5 inch, 11.61 inch across |
-| Brake hoses (2) | Carquest BHA380280 | Same number for both sides |
+| 2 rotors | Baer 55017-020 | 94 to 96 Caprice and Impala SS rear. 5 on 5 inch, 11.61 inch across. Some rotors have to be drilled to fit, so check yours before you start |
+| 2 brake hoses | Carquest BHA380280 | S10 hoses, new. Same number for both sides |
 
-The brackets weld onto your axle tubes. Get each one square to the axle flange and the caliper centered on the rotor before the final weld. Keep the heat down near the axle seals. If you aren't a confident welder, have a shop weld them. These hold your brakes on.
+This list is for 5 lug half tons. A 6 or 8 lug truck needs a different rotor.
 
-These calipers have no parking brake. Your parking brake is in the rear drums, so it's gone when the drums come off. Plan how you'll hold the truck before you drive it.
+## When you put it on
 
-Check that each caliper's bleeder screw ends up on top. Front calipers moved to the rear can end up upside down, and then you can't bleed the air out.
+- Get each bracket square to the axle flange, with the caliper centered on the rotor, before you weld it or drill anything. These hold your brakes on. If you're welding, keep the heat down near the axle seals.
+- The bleeder screw goes on top. If it's on the bottom, you've got the calipers on the wrong sides, and you'll never get the air out.
+- Spin each wheel by hand and make sure nothing rubs. Let the axle hang all the way down and see that the hoses don't pull.
 
 ## Before you drive it
 
 - Bleed the whole system, not just the back.
-- Rear discs change how the brakes balance front to rear. If the master cylinder holds pressure for drums, the new rear pads can drag. Go to [Newer master cylinder swap](https://app.obsstepbrothers.com/guides/master-cylinder-swap/) to read about the master cylinder side.
-- Make sure nothing rubs: spin each wheel by hand, and check the hose doesn't pull when the axle drops all the way down.
-- Bed in the pads with a few easy stops, then a few firm ones, in an empty lot before you trust it on the road.
-
-These are your brakes. If you aren't sure, have a brake shop look it over before you drive.
+- If the new pads drag, the master cylinder may still be holding pressure for drums. Go to [Newer master cylinder swap](https://app.obsstepbrothers.com/guides/master-cylinder-swap/).
+- Find an empty lot. A few easy stops, then a few firm ones, until you trust it.
 
 Parts and part numbers come from the OBS Step Brothers rear disc video done with Carport Customs. Look up @obs_step_brothers on TikTok to watch it. Rotor fit is from Baer's listing.
+
+[Next Newer master cylinder swap](https://app.obsstepbrothers.com/guides/master-cylinder-swap/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/no-brake-lights/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # The brake lights don't work
 
@@ -90,9 +90,10 @@ Good looks like: Both light up.
 
 If not: The turn signal switch isn't passing it on.
 
-1. Check the turn signal switch's plug at the bottom of the column.
-2. Plug good? Replace the turn signal switch.
-3. If only one side is dead, look for trailer wiring spliced in under the bed first.
+1. Opening the column on a 95 or newer? There's an air bag in the wheel, so unhook the battery and wait ten minutes first.
+2. Check the turn signal switch's plug at the bottom of the column.
+3. Plug good? Replace the turn signal switch.
+4. If only one side is dead, look for trailer wiring spliced in under the bed first.
 
 ### The ground Black wire
 

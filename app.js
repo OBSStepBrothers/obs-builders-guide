@@ -626,7 +626,7 @@ const VIEWS=["home","wiring","area","tools","builder","tires","offset",...LOOKS,
 /* the cards banner on the opening screen: says whether a pack is waiting, or how many cards they have */
 let PK=null;async function packs(){let o=[],n=0;try{o=JSON.parse(localStorage.getItem("obspk"))||[];n=+localStorage.getItem("obscardn")||0}catch{}try{PK=(await(await fetch("packs.json",{cache:"no-cache"})).json()).packs}catch{}const ids=new Set([...(PK||[]).map(p=>p.id),...(window.OBSDBP||[]).map(p=>p.id)]),w=[...ids].filter(i=>!o.includes(i)).length,s=$("rip").querySelector("span"),b=document.createElement("b");b.textContent=w?(w===1?"1 pack waiting":w+" packs waiting"):"My truck cards";$("rip").hidden=!w;s.replaceChildren(b,w?"Rip it and keep what's inside":n?`${n} in your collection. Make one from any truck photo`:"Make one from any truck photo")}
 /* an area that lives on another page (suspension is the stance builder) goes there, never home */
-function route(top){const al=AREAS.find(x=>x.to&&"#area-"+x.k===location.hash);if(al){location.replace("#"+al.to);return}if(sheet)shutTool();const h=location.hash.slice(1),a=AREAS.find(x=>"area-"+x.k===h&&!x.to),v=a?"area":/^wiring(-|$)/.test(h)?"wiring":/^parts([-.]|$)/.test(h)?"parts":/^repair(-|$)/.test(h)?"repair":/^dash-/.test(h)?"dash":VIEWS.includes(h)&&h!=="area"?h:"home";if(a)area(a);if(v==="bulbs")LOOK.draw(v);if(v==="lists"){pull();lists()}else gone=null;for(const k of VIEWS)$("v-"+k).hidden=k!==v;if(v==="cards"){if(window.obsCards)obsCards.home();else openCards()}if(v==="wiring")openWiring();if(v==="parts")partsV();if(v==="garage")window.garageV?.();window.gbar?.();if(v==="home")packs();if(v==="crew")enter();else $("door").hidden=true;document.querySelectorAll("nav a").forEach(x=>x.getAttribute("href")==="#"+NAV[v]?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));if(top)scrollTo(0,0);quick();if(v==="home")sweep();else light(null)}
+function route(top){const al=AREAS.find(x=>x.to&&"#area-"+x.k===location.hash);if(al){location.replace("#"+al.to);return}if(sheet)shutTool();const h=location.hash.slice(1),a=AREAS.find(x=>"area-"+x.k===h&&!x.to),v=a?"area":/^wiring(-|$)/.test(h)?"wiring":/^parts([-.]|$)/.test(h)?"parts":/^repair(-|$)/.test(h)?"repair":/^dash-/.test(h)?"dash":VIEWS.includes(h)&&h!=="area"?h:"home";if(a)try{area(a)}catch{setTimeout(()=>area(a),0)}if(v==="bulbs")LOOK.draw(v);if(v==="lists"){pull();lists()}else gone=null;for(const k of VIEWS)$("v-"+k).hidden=k!==v;if(v==="cards"){if(window.obsCards)obsCards.home();else openCards()}if(v==="wiring")openWiring();if(v==="parts")partsV();if(v==="garage")window.garageV?.();window.gbar?.();if(v==="home")packs();if(v==="crew")enter();else $("door").hidden=true;const nv=v==="wiring"&&window.OBSHOME&&(/^wiring-c\d$/.test(h)||OBSHOME(h.slice(7))[0]==="book")?"guide":NAV[v];document.querySelectorAll("nav a").forEach(x=>x.getAttribute("href")==="#"+nv?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));if(top)scrollTo(0,0);quick();if(v==="home")sweep();else light(null)}
 /* open one section of the suspension page and bring it into view */
 function showSec(k){if(S.mode==="g")ACT.mode("mine");if(!S.open.includes(k))S.open=[...S.open,k];if(k==="track")see("top","arms");later=()=>{const e=$("sec-"+k),st=document.querySelector(".stg");scrollTo(0,e.getBoundingClientRect().top+scrollY-(innerWidth<900?st.offsetHeight:78))};location.hash="builder"}
 let later=null;
@@ -858,7 +858,7 @@ const nm=k=>{if(SHORT[k]&&k!=="wiring-truck"&&k!=="sb")return SHORT[k];if(k==="s
  let h=null;try{h=document.querySelector(`#v-${CSS.escape(k)} h1`)}catch{}if(!h)return k;h=h.cloneNode(true);h.querySelectorAll("a,button,svg").forEach(x=>x.remove());return h.textContent.replace(/\s+/g," ").trim()||k}; /* a page title can hold buttons, like Settings. Read only the title */
 const cur=()=>sheet||location.hash.slice(1)||"home";
 const favable=k=>!["home","cards","crew","tools","area","lists",""].includes(k)&&!/^(map|cards-|control|signin|privacy|acct-|take=|install$|badges$|show=|showpage=|stop=|award=)/.test(k);
-const DEF=[["tires","Tire size"],["wiring-rough","Runs rough"],["wiring","Fix it"],["codes","Glove box code and VIN lookup"]];
+const DEF=[];/* nobody starts with favorites they never picked */
 const favs=()=>J("obsfav",DEF).map(f=>f[0]==="codes"?[f[0],"Glove box & VIN",...f.slice(2)]:f[0]==="garage"||f[1]===f[0]&&SHORT[f[0]]?[f[0],SHORT[f[0]],...f.slice(2)]:f),isFav=k=>favs().some(f=>f[0]===k);
 const goK=k=>{if(STAND.includes(k))openTool(k);else if(location.hash.slice(1)===k)route(true);else location.hash=k};
 const money=v=>"$"+Math.round(v).toLocaleString("en-US"),amz=u=>/amzn\.to|amazon\.com/.test(u||""),url=u=>{const x=/^https?:\/\//.test(u)?u:/^[\w-]+\.(com|net|org)$/.test(u||"")?"https://"+u:null;return x&&paid(x)?x:null},
@@ -917,7 +917,7 @@ function hx(){const hm=document.querySelector("#v-home .hm");if(!hm)return;let b
  if(!b){b=document.createElement("div");b.id="hx";b.innerHTML=`<div id="hwo"></div><div id="hfav"></div><div id="hpick"></div>`;hm.querySelector("h1").after(b)}
  const s=hm.querySelector(".seek");if(s&&s.parentNode!==b)b.prepend(s);
  $("hwo").innerHTML="";
- const l=J("obslast",null);if(l&&/^dash-/.test(l[1]))l[1]=nm(l[0]);$("hpick").innerHTML=l&&l[0]&&!/^owner/.test(l[0])?`<button class="pick" data-a="kgo" data-v="${esc(l[0])}"><span>Last visited</span><b>${esc(l[0]==="garage"||l[1]===l[0]?SHORT[l[0]]||l[1]:l[1])}</b></button>`:"";
+ const l=J("obslast",null);if(l&&/^dash-/.test(l[1]))l[1]=nm(l[0]);$("hpick").innerHTML=l&&l[0]&&!/^owner/.test(l[0])?`<button class="pick" data-a="kgo" data-v="${esc(l[0])}"><span>Last page:</span><b>${esc(l[0]==="garage"||l[1]===l[0]?SHORT[l[0]]||l[1]:l[1])}</b></button>`:"";
  const f=favs();$("hfav").innerHTML=`<div class="fh"><h2>Favorites</h2>${f.length?`<button class="lnk" data-a="fedit">${fEdit?"Done":"Edit"}</button>`:""}</div><div class="fg">${f.map(([k,n])=>`<div class="ft"><button data-a="kgo" data-v="${esc(k)}">${icoFor(k)}<span>${esc(n)}</span></button>${fEdit?`<button class="ffx" data-a="funfav" data-v="${esc(k)}" aria-label="Remove ${esc(n)}">&times;</button>`:""}</div>`).join("")}</div><p class="sm fhint">Tap ${IC.star} Favorite at the top of any page to keep it here.</p>`;
  $("hareas").querySelector('[data-v="garren"]')?.remove();
  let r=$("hsb");/* lives on the Step Brothers page now */
@@ -1102,14 +1102,14 @@ Object.assign(ACT,{dpin:v=>{dsel=dsel===v?null:v;const o=$("dashbox");if(o){o.in
 
 /* hook into app.js */
 S.pop=false;if(S.early!==true&&S.rot==="1.00")S.rot="1.25";render();
-VIEWS.push("dually","buy","wreck","repair","dash","build","new","sb","sbj","sbg","sbh","lsp","ttool","maint");NAV.wreck="home";NAV.dually="home";NAV.buy="guide";NAV.repair="home";NAV.dash="home";NAV.sbj="home";NAV.sbg="home";NAV.sbh="home";NAV.build="home";NAV.new="home";NAV.lsp="home";NAV.ttool="tools";NAV.maint="tools";NAV.sb="home";
+VIEWS.push("size","broke","dually","buy","wreck","repair","dash","build","new","sb","sbj","sbg","sbh","lsp","ttool","maint");NAV.wreck="home";NAV.broke="home";NAV.size="guide";NAV.dually="home";NAV.buy="guide";NAV.repair="home";NAV.dash="home";NAV.sbj="home";NAV.sbg="home";NAV.sbh="home";NAV.build="home";NAV.new="home";NAV.lsp="home";NAV.ttool="tools";NAV.maint="tools";NAV.sb="home";
 const _home=home;home=function(){_home();hx()};
 const _route=route;route=function(t){_route(t);if(location.hash==="#sb")sbr();if(location.hash==="#sbj")sbj();if(location.hash==="#sbg")sbg();if(location.hash==="#sbh")sbh();if(location.hash==="#dually")window.duallyV?.();if(location.hash==="#build")window.buildV?.();if(location.hash==="#new")window.newV?.();if(location.hash==="#lsp")lsp();if(location.hash==="#maint")maint();if(location.hash==="#ttool")$("ttoolout").innerHTML=`<h1>Transmission check</h1><p class="lead">Make sure a 4L60E will bolt to an LS before you pay for it.</p>${TTAG()}<p><button class="lnk" data-a="kgo" data-v="lsp">The full LS swap, step by step</button></p>`;if(!$("v-home").hidden)hx();rec();star()};
 const _ot=openTool;openTool=function(k){_ot(k);rec();star()};
 const _st=shutTool;shutTool=function(){_st();star()};
 const _lists=lists;lists=function(){_lists();$("lout").insertAdjacentHTML("afterbegin",plHTML())};
 window.obsHome=hx;addEventListener("scroll",()=>{if(!$("v-builder").hidden)document.body.classList.toggle("cmp",scrollY>40);else document.body.classList.remove("cmp")},{passive:true});
-hx();if(/^#(dually|buy|wreck|repair(-[a-z.]+)?|dash(-\d\d)?|build|new|sb|sbj|sbg|sbh|lsp|ttool|maint)$/.test(location.hash))route(false);
+hx();if(/^#(area-[a-z]+|size|broke|dually|buy|wreck|repair(-[a-z.]+)?|dash(-\d\d)?|build|new|sb|sbj|sbg|sbh|lsp|ttool|maint)$/.test(location.hash))route(false);
 })();
 
 /*H2END*/
@@ -1146,7 +1146,7 @@ function partsV(){const h=location.hash.slice(1),m=h.match(/^parts(?:-([a-z]+))?
  if(was.size){o.querySelectorAll('.pgrp').forEach(d=>{if(was.has(d.querySelector('summary b').textContent))d.open=true});scrollTo(0,sy)}
  if(sk){const e=$("pp-"+cid(sk));if(e){e.classList.add("hit");setTimeout(()=>e.scrollIntoView({block:"center"}),60)}}}
 var PA={front:["front"],body:["cab","bed"],interior:["dash","inside"],engine:["under"]};
-function amdArea(k){const z=PA[k],o=$("aout");if(!z||!o)return;o.insertAdjacentHTML("beforeend",`<h3>Replacement parts</h3><div class="cards">${z.map(x=>{const q=PZ.find(y=>y[0]===x);return card("go","parts-"+x,q[1]+" parts",q[2])}).join("")}</div><p class="sm">Sold by Auto Metal Direct. Shown so you know what's out there.</p>`)}
+function amdArea(k){const z=PA&&PA[k],o=$("aout");if(!z||!o)return;o.insertAdjacentHTML("beforeend",`<h3>Replacement parts</h3><div class="cards">${z.map(x=>{const q=PZ.find(y=>y[0]===x);return card("go","parts-"+x,q[1]+" parts",q[2])}).join("")}</div><p class="sm">Sold by Auto Metal Direct. Shown so you know what's out there.</p>`)}
 
 /* one clear Back button on every screen past a main section. It goes back to the step they came from,
    or up one level if they opened the page straight from a link. The main sections (bottom bar) don't get one */

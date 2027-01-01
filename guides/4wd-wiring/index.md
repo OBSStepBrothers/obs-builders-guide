@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/4wd-wiring/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # 4WD wiring
 
 Where Transfer case and front axle.Covers 1993 K truck
+
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)
 
 ## What each wire does
 
@@ -16,3 +18,5 @@ Where Transfer case and front axle.Covers 1993 K truck
 Something not working?[4WD won't engage](https://app.obsstepbrothers.com/guides/4wd-wont-engage/)
 
 Cutting this plug off?Read [before you cut a plug off](https://app.obsstepbrothers.com/guides/#swaps).
+
+[Something not working? 4WD won't engage](https://app.obsstepbrothers.com/guides/4wd-wont-engage/)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

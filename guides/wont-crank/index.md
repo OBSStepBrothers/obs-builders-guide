@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/wont-crank/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Your OBS Chevy or GMC won't crank at all
 
@@ -58,9 +58,10 @@ Good looks like: It lights while the key is held.
 
 If not: The signal isn't getting to the starter.
 
-1. On a manual, check both wires at the clutch pedal switch. Power in on yellow but none out on purple means the switch is bad or out of adjustment.
-2. On an automatic, the 1993 diagram shows purple running straight from the key, so the ignition switch on the column is next.
-3. Wiggle the key while somebody watches the light. If it flickers, the switch is worn or loose.
+1. Opening the column on a 95 or newer? There's an air bag in the wheel, so unhook the battery and wait ten minutes first.
+2. On a manual, check both wires at the clutch pedal switch. Power in on yellow but none out on purple means the switch is bad or out of adjustment.
+3. On an automatic, the 1993 diagram shows purple running straight from the key, so the ignition switch on the column is next.
+4. Wiggle the key while somebody watches the light. If it flickers, the switch is worn or loose.
 
 ### The big cable
 

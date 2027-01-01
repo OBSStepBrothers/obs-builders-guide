@@ -1,12 +1,14 @@
 Source: https://app.obsstepbrothers.com/guides/fenders-hood-wont-line-up-cab-mounts/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Fenders and hood won't line up? Check your cab mounts
 
 Covers: 88 to 98 You need: Jack, a block of wood, sockets, a helper
 
 Stop forcing it. If you're chipping paint to make a panel fit, something behind it is off. A lot of the time it's the cab mounts, which some people call body mounts.
+
+[Body, parts and wrecks](https://app.obsstepbrothers.com/#wiring-s9)
 
 ## The front end lines up to the cab
 
@@ -54,3 +56,5 @@ We didn't see a kit for a crew cab at Auto Metal Direct. Prices are what AMD lis
 Check these before you blame the frame. A hard hit can tear a good mount, and a bad one can look like a bent frame. If the mounts are good and the gaps are still off, have the frame measured.
 
 Where this came from: Garren and Gary, from Project Nomad. Mount sizes checked against owners on gmt400.com and the parts makers' listings.
+
+[Back to Body, parts and wrecks](https://app.obsstepbrothers.com/#wiring-s9)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/history/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # The story of the GMT400
 
 How GM built it, and why it ended up lowered in every parking lot in America.
+
+[Chapter 1](https://app.obsstepbrothers.com/#wiring-c1)
 
 ## Where it came from
 
@@ -32,3 +34,5 @@ The old squarebody stayed around as the R and V series through 1991, mostly for 
 The new Silverado came out in 1998 as a 1999. The old truck kept selling next to it, and parts counters needed a way to tell them apart. Old Body Style. OBS. Half tons were about done by 1999, and the heavy ones ran through 2000. The 3500HD work truck lasted to 2002.
 
 Where this came from: Wikipedia, gmt400.com's history thread, State of Speed, Street Trucks.
+
+[Next GM's own papers, free](https://app.obsstepbrothers.com/guides/gm-dealer-information-kits/)

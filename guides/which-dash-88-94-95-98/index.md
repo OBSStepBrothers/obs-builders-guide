@@ -1,12 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/which-dash-88-94-95-98/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Which dash do you have?
 
 Four versions, and only two of them look different from across the parking lot. Match yours before you buy one.
 
-88 to 94, the square dash
+[Chapter 5](https://app.obsstepbrothers.com/#wiring-c5)88 to 94, the square dash
 - Boxy, with hard corners
 - Radio up high, next to the gauges
 - No air bag
@@ -99,3 +99,5 @@ Unhook the battery and wait ten minutes before you work around an air bag. If a 
 [Dash parts](https://app.obsstepbrothers.com/#repair-dash)[Dash: factory or billet](https://app.obsstepbrothers.com/#dash)[Gauges are dead or wrong](https://app.obsstepbrothers.com/#wiring-gauge)
 
 Where this came from: gmt400.com owners who have swapped them, cross-checked between threads, and Auto Metal Direct's part listings.
+
+[Next Seats: what bolts in](https://app.obsstepbrothers.com/guides/seat-swap/)

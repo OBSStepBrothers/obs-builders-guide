@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/chime-wont-stop/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # The door chime won't stop, or never works
 
@@ -46,7 +46,8 @@ What to do: Take the key out with the door open.
 
 If not: That's normal, unless it chimes with the key out.
 
-1. Key out and still chiming means the small switch inside the lock is stuck.
+1. Opening the column on a 95 or newer? There's an air bag in the wheel, so unhook the battery and wait ten minutes first.
+2. Key out and still chiming means the small switch inside the lock is stuck.
 
 ### STOP/HAZ fuse, 15 amp Orange wire
 

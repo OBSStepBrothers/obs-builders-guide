@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/cranks-but-wont-start-no-fuel/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Your 88-95 Chevy cranks but gets no fuel
 
@@ -60,7 +60,7 @@ If not: The trouble is on the tank side.
 
 1. Check the 20 amp fuse in the gray wire near the relay.
 2. Keep the jumper on and check for power on gray at the tank plug. No power there means gray is broken in between.
-3. Power there but no hum? Clean the black wire with the white stripe where it grounds.
+3. Power there but no hum? Clean the pump's own ground at the tank. The black wire with the white stripe back there is only for the gas gauge.
 4. Good power and good ground and still no hum means the pump is bad.
 
 ### The computer's signal Dark green with white wire

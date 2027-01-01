@@ -1,12 +1,14 @@
 Source: https://app.obsstepbrothers.com/guides/fuse-box-diagram/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Fuse box and convenience center
 
 Covers: 1988 to 98 You need: Test light, add-a-fuse taps, fuse puller
 
 What every fuse does, what the convenience center is, and which fuses you can tap for key-on or always-on power when you add a remote wire, a dash cam or a switch for lights.
+
+[Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)
 
 ## Where they are
 
@@ -105,3 +107,5 @@ Big loads don't go through the fuse box. Why: amp power wire, light bars and fan
 Go to [Relays: what the pins do, and wiring in lights](https://app.obsstepbrothers.com/guides/relay-wiring/).
 
 Where this came from: 1993 GM C/K fuse block list, 92 to 94 K1500 and 93 to 94 Suburban lists, 95 to 99 Tahoe and C/K lists, gmt400.com and silveradosierra.com owner tests, gm-trucks.com, Crutchfield.
+
+[Back to Fuses, plugs, wire colors](https://app.obsstepbrothers.com/#wiring-s10)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

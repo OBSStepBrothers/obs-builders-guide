@@ -1,12 +1,14 @@
 Source: https://app.obsstepbrothers.com/guides/discontinued-plastic-parts/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Broken plastics GM doesn't sell anymore
 
 Covers: 88 to 98 
 
 Some pieces aren't made anymore, and a junkyard one is just as old as yours.
+
+[Body, parts and wrecks](https://app.obsstepbrothers.com/#wiring-s9)
 
 ## What breaks
 
@@ -21,3 +23,5 @@ Some pieces aren't made anymore, and a junkyard one is just as old as yours.
 - Plastic welding works on some pieces if you have the patience.
 
 Where this came from: OBS Step Brothers and Carport Customs, shop-obssb.bigcartel.com.
+
+[Back to Body, parts and wrecks](https://app.obsstepbrothers.com/#wiring-s9)[Know a better way? Send it in ›](https://app.obsstepbrothers.com/#wiring-tip)

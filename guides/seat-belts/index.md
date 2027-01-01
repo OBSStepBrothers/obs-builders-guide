@@ -1,10 +1,12 @@
 Source: https://app.obsstepbrothers.com/guides/seat-belts/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 # Seat belts, and why they don't always swap
 
 This is the one people don't think about until the new seat is bolted in and the belt won't click.
+
+[Chapter 5](https://app.obsstepbrothers.com/#wiring-c5)
 
 ## What changed
 
@@ -36,3 +38,5 @@ GM bought belts from two companies, Bendix and TRW. The metal ends are shaped di
 Universal belts mount different, and the part that locks has to sit straight up. If it's tilted, it might not catch you. Use factory style belts, factory mounting holes and factory bolts.
 
 Where this came from: Owners on gmt400.com, cross-checked between threads. Check fit on your own truck before you count on it.
+
+[Next Door panels and trim](https://app.obsstepbrothers.com/guides/door-panels-trim/)
