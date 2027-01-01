@@ -14,7 +14,7 @@ Take the drums off and hang S10 front calipers and Impala SS rotors in their pla
 
 GM used the same style of caliper, called a metric caliper, on S10s and a lot of cars. A bracket on each end of your rear axle holds one, and the 94 to 96 Impala SS rotor slides right over your studs.
 
-The bracket is the only thing here you might weld. It's made to be welded on. You can also mark the holes on the axle to match the bracket, drill them, and bolt it on instead. Everything else bolts or screws on.
+The bracket is the only thing here you might weld. It's made to be welded on. You can also mark the holes to match, drill them, and bolt it on instead. That's what the old bolts are for. Everything else bolts or screws on.
 
 Your parking brake is inside the drums, so it goes away with these calipers. If you want to keep one, there's another caliper made with the parking brake built in. Decide that before you buy.
 
@@ -29,6 +29,12 @@ Your parking brake is inside the drums, so it goes away with these calipers. If 
 | 2 brake hoses | Carquest BHA380280 | S10 hoses, new. Same number for both sides |
 
 This list is for 5 lug half tons. A 6 or 8 lug truck needs a different rotor.
+
+## The bolts
+
+Don't buy any. We used the two big bolts that held the drum's backing plate to the axle, and they went right back in to hold the bracket.
+
+Save them when you take the drums apart. If yours are rusted or the threads are chewed up, get new ones in the same size and grade.
 
 ## When you put it on
 

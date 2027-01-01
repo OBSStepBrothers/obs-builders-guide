@@ -102,6 +102,9 @@ Every guide has a plain text copy: add index.md to its address. The full list as
 ## Swaps and add-ons
 
 - [OBS Chevy LS Swap Wiring: Which Wires to Hook Up](https://app.obsstepbrothers.com/guides/ls-swap-wiring/index.md): Your truck only needs a few things from the new engine: key power, a signal to run the fuel pump, and the wires that move your gauges.
+- [88-89 Chevy Quad Headlight H4 Conversion: How to Install It](https://app.obsstepbrothers.com/guides/h4-quad-headlight-conversion/index.md): Put the bigger H4 lights, the style you'd find on a square body, in an early quad headlight truck. This is our kit, and this is how we put it in.
+- [88-98 Chevy Truck Fog Light Shrouds: Fix the Valance Gap](https://app.obsstepbrothers.com/guides/fog-light-shrouds/index.md): GM left a big ugly gap in the valance around the fog lights. We got tired of looking at it, so we make the piece that fixes it.
+- [88-94 Chevy Truck Dash Speaker Grilles Without Clips](https://app.obsstepbrothers.com/guides/dash-speaker-grilles/index.md): The factory ones have little plastic clips that are 30 years old. You lift one up and it snaps. So we made one without clips.
 - [88-98 Chevy C1500 Rear Disc Brake Conversion](https://app.obsstepbrothers.com/guides/rear-disc-brake-conversion/index.md): Take the drums off and hang S10 front calipers and Impala SS rotors in their place. For 1988-98 Chevy and GMC trucks.
 - [91-93 4L80E Behind an LS: What Has to Change](https://app.obsstepbrothers.com/guides/early-4l80e-ls-swap/index.md): An early 4L80E bolts right up to an LS, but it won't shift right with the LS computer until it's updated inside.
 - [GMT400 Master Cylinder Swap (99-06): Is It Worth It?](https://app.obsstepbrothers.com/guides/master-cylinder-swap/index.md): People put a 99 to 06 master cylinder on these for a firmer pedal. Owners love it or hate it, and there's a reason. For 1988-98 Chevy and GMC trucks.

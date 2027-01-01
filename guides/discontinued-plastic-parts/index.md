@@ -19,8 +19,12 @@ Some pieces aren't made anymore, and a junkyard one is just as old as yours.
 ## Ways to fix it
 
 - Junkyard parts, if you can find one that isn't cracked too.
-- Replacements made for these trucks. OBS Step Brothers and Carport Customs make 88 to 94 dash speaker grilles, dash slot covers (blank, custom, or a glasses holder), an ashtray switch plate, fog light shrouds, a bumper fog light housing and a quad headlight H4 conversion for 88 to 98. 88 to 94 seat belt buckle covers are coming soon. Some of these are on Garren's truck.
+- Replacements made for these trucks. OBS Step Brothers and Carport Customs make 88 to 94 dash speaker grilles, dash slot covers (blank, custom, or a glasses holder), an ashtray switch plate, fog light shrouds, a bumper fog light housing and an H4 conversion for quad headlight trucks. 88 to 94 seat belt buckle covers are coming soon. Some of these are on Garren's truck.
 - Plastic welding works on some pieces if you have the patience.
+
+## How ours go on
+
+[H4 headlights in a quad truck](https://app.obsstepbrothers.com/#wiring-h4q)[Fog light shrouds](https://app.obsstepbrothers.com/#wiring-fogs)[Dash speaker grilles](https://app.obsstepbrothers.com/#wiring-spkg)
 
 Where this came from: OBS Step Brothers and Carport Customs, shop-obssb.bigcartel.com.
 

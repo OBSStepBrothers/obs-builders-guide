@@ -6,7 +6,9 @@ Updated: 2027-01-01
 
 Covers 88 to 94 trucks, HDX and VHX kits
 
-[Build](https://app.obsstepbrothers.com/#build)88 to 91 trucks: your speed sensor box is inside the factory cluster. Take the cluster out and the engine computer, cruise and rear ABS lose their speed signal, and you can get code 24. Plan for that before you cut. Some guys add the separate box from a 92 to 94. On 92 to 94 trucks that box is behind the glove box, so it keeps working.
+[Build](https://app.obsstepbrothers.com/#build)
+
+88 to 91 trucks: your speed sensor box is inside the factory cluster. Take the cluster out and the engine computer, cruise and rear ABS lose their speed signal, and you can get code 24. Plan for that before you cut. Some guys add the separate box from a 92 to 94. On 92 to 94 trucks that box is behind the glove box, so it keeps working.
 
 ## How it works
 
