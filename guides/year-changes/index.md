@@ -36,4 +36,4 @@ GM made changes in the middle of years. Your build date matters more than the ye
 
 Where this came from: gmt400.com's history thread, Wikipedia, and GM's 1994 order guide for the 1994 line.
 
-[Next 1995, a truck of its own](https://app.obsstepbrothers.com/guides/1995-one-year-truck/)
+[Next Your truck when it was new](https://app.obsstepbrothers.com/guides/what-your-truck-was-when-new/)

@@ -74,4 +74,4 @@ Unhook the battery and wait ten minutes before you work on the steering wheel or
 
 Where this came from: Edmunds, Consumer Guide, LS Fabrication, Fesler, gmt400.com and other owner forums, and parts listings. Where owners don't agree, we said so.
 
-[Next 1994 half ton, from GM's own book](https://app.obsstepbrothers.com/guides/1994-c1500-specs/)
+[Next Special trucks](https://app.obsstepbrothers.com/guides/special-models/)

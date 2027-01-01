@@ -13,8 +13,8 @@ Gas engines. Power moved around by year and by how heavy the truck was, so some 
 | Engine | Code | Horsepower | Torque |
 |---|---|---|---|
 | 4.3 V6 | LB4 | 160 to 165 | 235 |
-| 5.0 V8 | L03 | 175 | Still checking |
-| 5.7 V8 | L05 | 190 to 210 | 300 |
+| 5.0 V8 | L03 | 175 | 265 to 270 |
+| 5.7 V8 | L05 | 185 to 210 | 295 to 310 |
 | 7.4 V8, 1990 454 SS | L19 | 230 | 385 |
 | 7.4 V8, 91 to 93 454 SS | L19 | 255 | 405 |
 

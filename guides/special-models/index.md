@@ -33,7 +33,7 @@ Painted bumpers and grille with the nicer interior. On a 1994 the code is BYP.
 
 ## W/T work truck
 
-The stripped one, with a V6, vinyl and steel wheels. The code is X81. Light and cheap, which is why so many ended up slammed.
+The stripped one, with a V6, vinyl and steel wheels. The code is VLA through 1993 and X81 from 1994 on. Light and cheap, which is why so many ended up slammed.
 
 ## 3500HD, 1991 on
 
