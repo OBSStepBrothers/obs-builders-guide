@@ -36,9 +36,9 @@ Check in this order: Power at the headlights, then the headlight ground. If they
 
 Where: Sit in the truck facing a wall.
 
-What to do: Let it idle, then have somebody rev it.
+What to do: Let it idle, then have somebody rev it. A little brighter is normal.
 
-Answer this: Do the headlights get brighter when it's revved?
+Answer this: Do the headlights get a lot brighter when it's revved?
 
 If yes: It's the charging system, not the lights.
 

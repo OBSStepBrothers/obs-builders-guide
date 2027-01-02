@@ -36,17 +36,19 @@ Check in this order: the battery, then the engine ground. If they all check out:
 
 ### The battery
 
-Where: Under the hood.
+Where: Anywhere you can see the headlights.
 
-What to do: Turn the headlights on and watch them while somebody turns the key to start.
+What to do: Turn the headlights on and watch them while somebody turns the key to start. They'll dim some. That's normal, because the starter pulls a lot of power.
 
-Answer this: Do the headlights stay bright?
+Answer this: Do the headlights almost go out, or never come on at all?
 
-If no: The battery or a cable is weak.
+If yes: The battery or a cable is weak.
 
-1. Charge the battery and have it tested.
-2. Clean both ends of both cables, down to bright metal.
-3. Check where the ground cable bolts to the engine.
+1. Got a meter? Put it on the battery posts while somebody turns the key. Under about 9.6 volts, the battery is weak.
+2. Charge the battery and have it tested.
+3. Clean both ends of both cables, down to bright metal.
+4. Check where the ground cable bolts to the engine.
+5. Battery and cables all good, and the lights still almost go out? The starter is pulling hard and can't turn. Have the starter tested.
 
 ### The start signal Purple wire
 
