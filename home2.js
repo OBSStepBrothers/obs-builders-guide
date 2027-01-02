@@ -138,7 +138,7 @@ const BG=[["Stance",[["builder","Suspension and stance","Get it low, and know wh
  ["Gauges, lights and wiring",[["wiring-swap-dakota","Dakota Digital gauges","Every wire, and where it goes"],["wiring-swap-relay","Add lights or anything big","Use a relay so you don't cook the switch"],["wiring-swaps","Before you cut a plug off","Do this first, every time"]]],
  ["Inside",[["dash","Dash: factory or billet","Put it back like GM built it, or dress it up"],["wiring-clsw","Needle gauges in an 88 to 91","The moonie cluster swap"],["wiring-h-iswap","Square dash to round, or back","What has to change"],["parts-billet","Billet parts","Dash vents, handles, knobs, pedals and trim"],["area-interior","Interior","Tap a part of the dash"]]],
  ["Outside",[["area-front","Front end","Grilles, lights and what fits what"],["area-body","Body and bed","Rust, panels and trimming for low"]]],
- ["Step Brothers builds",[["sb","Redemption","Garren's 1994 Sportside"],["sbj","Grandpa's Hand Me Down","Juston's bagged 1990 stepside"],["sbg","Project Nomad","Gary's cammed LS 1988 stepside"],["sbh","El Matador","Hector's bagged LS 1990 stepside"]]]];
+ ["Meet the crew",[["sb","Redemption","Garren's 1994 Sportside"],["sbj","Grandpa's Hand Me Down","Juston's bagged 1990 stepside"],["sbg","Project Nomad","Gary's cammed LS 1988 stepside"],["sbh","El Matador","Hector's bagged LS 1990 stepside"]]]];
 window.buildV=()=>{$("buildout").innerHTML=`<h1>Build</h1>
  ${BG.map(([g,l])=>`<section class="bgp"><h2>${g}</h2><div class="bgl cl2">${l.map(([v,n,s])=>`<a href="#${v}"><b>${esc(n)}</b><span>${esc(s)}</span><i aria-hidden="true">›</i></a>`).join("")}</div></section>`).join("")}`;px()};
 
