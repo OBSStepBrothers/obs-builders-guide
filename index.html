@@ -750,6 +750,13 @@ main :is(.opt,.seg button,.chip,button)[aria-pressed=true] :is(small,span){color
 main#v-build #buildout h1{margin:0 0 20px!important}.tool>h3:has(+.cards){margin-bottom:10px!important}
 main .newt{background:#e0241b!important;color:#fff!important;font:800 12px/22px AR,sans-serif!important}
 .trnow div b{color:var(--go)!important}.trnow div span{color:#4a4843!important}
+/* buttons on the colored show card: white so they can be read */
+.calp .acbtn,#hshow .acbtn,main#v-crew #tour .calp .acbtn{position:relative;background:#fff!important;color:#1f4a68!important;font-size:15px!important;padding:10px 6px!important;white-space:nowrap}
+.calp .acbtn.calon,#hshow .acbtn.calon,main#v-crew #tour .calp .acbtn.calon{background:#cfe0ec!important;color:#173a53!important}
+.calp .acbtn:has(em),#hshow .acbtn:has(em){overflow:visible!important}
+.calp .acbtn em,#hshow .acbtn em{position:absolute;top:-8px;right:-5px;background:#1f4a68!important;color:#fff!important;margin:0;box-shadow:0 0 0 2px #fff}
+@media(max-width:420px){.calp .acbtn.calon,#hshow .acbtn.calon,main#v-crew #tour .calp .acbtn.calon{font-size:14px!important;padding:10px 2px!important}}
+@media(max-width:350px){.calp .acbtn,#hshow .acbtn,main#v-crew #tour .calp .acbtn{font-size:13px!important;padding:10px 1px!important}.calp .acbtn.calon,#hshow .acbtn.calon,main#v-crew #tour .calp .acbtn.calon{font-size:12px!important}}
 .acsheet{border:0!important;border-radius:18px!important;background:#fffefb!important;box-shadow:0 0 0 .5px rgba(130,110,70,.28),0 8px 24px rgba(80,60,25,.14)!important}
 .actile{border:0!important;border-radius:16px!important;background:#fbf9f4!important;box-shadow:0 0 0 .5px rgba(130,110,70,.22),0 4px 14px rgba(80,60,25,.08)!important}
 }
@@ -757,4 +764,4 @@ main .newt{background:#e0241b!important;color:#fff!important;font:800 12px/22px 
 /* pick a year */
 .gnw{display:block!important;margin-top:6px!important;text-align:left!important}
 </style><script src="look.js"></script><script src="sbdata.js"></script><script src="side.js"></script><script src="pages.js"></script><script src="app.js"></script><script src="home2.js"></script><script src="calm.js"></script><script src="dually.js"></script><script src="repair.js"></script><script src="install.js"></script><script src="todo.js"></script><script src="share.js"></script><script>if(!(window.OBSSAFE>=4))document.write('<script type="module" src="acct.js"><\/script>')</script>
-<script>if(!(window.OBSSAFE>=1)&&"serviceWorker"in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}))</script><script>window.OBSV="e8ead4cebe60";window.OBST=1798869574</script><script src="update.js"></script></body></html>
+<script>if(!(window.OBSSAFE>=1)&&"serviceWorker"in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}))</script><script>window.OBSV="f5b689bc0fbb";window.OBST=1798909531</script><script src="update.js"></script></body></html>

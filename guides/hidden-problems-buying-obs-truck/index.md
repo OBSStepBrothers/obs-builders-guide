@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/hidden-problems-buying-obs-truck/
 Publisher: OBS Step Brothers
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 # What's hiding in that truck?
 
