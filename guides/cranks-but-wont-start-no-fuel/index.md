@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/cranks-but-wont-start-no-fuel/
 Publisher: OBS Step Brothers
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 # Your 88-95 Chevy cranks but gets no fuel
 
@@ -40,9 +40,9 @@ Where: Fuel pump relay, passenger side of the firewall under the hood.
 
 What to do: Touch your test light to the orange wire.
 
-Good looks like: It lights all the time, even with the key off.
+Answer this: Does the test light stay on, even with the key off?
 
-If not: The relay has no power to send.
+If no: The relay has no power to send.
 
 1. Follow orange back to the gray fusible link near the battery junction block.
 2. Tug the link gently. If it stretches, it's burnt inside.
@@ -54,9 +54,9 @@ Where: The single red wire near the relay. It's there just for testing. It's als
 
 What to do: Run a fused jumper from battery positive to the red wire. Listen at the gas tank.
 
-Good looks like: The pump hums. That means the pump, the gray wire and the tank ground all work.
+Answer this: Do you hear the pump hum in the tank?
 
-If not: The trouble is on the tank side.
+If no: The trouble is on the tank side.
 
 1. Check the 20 amp fuse in the gray wire near the relay.
 2. Keep the jumper on and check for power on gray at the tank plug. No power there means gray is broken in between.
@@ -69,9 +69,9 @@ Where: Same relay.
 
 What to do: Put the test light on dark green with white. Have somebody turn the key on.
 
-Good looks like: It lights for about two seconds, then goes out.
+Answer this: Does the test light come on for about two seconds, then go out?
 
-If not: The computer isn't asking for the pump.
+If no: The computer isn't asking for the pump.
 
 1. Check the ECM/IGN fuse, 10 amp.
 2. See if the check engine light comes on with the key. No light means the computer has no power or ground.
@@ -83,9 +83,9 @@ Where: Same relay.
 
 What to do: Clip the test light to battery positive and touch black with white.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: The relay can't ground.
+If no: The relay can't ground.
 
 1. Follow the black and white wire to where it bolts down.
 2. Clean it to bare metal and tighten it.
@@ -96,9 +96,9 @@ Where: Same relay.
 
 What to do: Swap in a new relay and turn the key on.
 
-Good looks like: You hear the pump, and you're fixed.
+Answer this: Do you hear the pump now?
 
-If not: It's not the relay.
+If no: It's not the relay.
 
 1. Check that the relay's plug isn't loose or burnt.
 2. Go back and check orange while the relay is plugged in. A weak wire can light a test light and still not run a pump.
@@ -109,9 +109,9 @@ Where: On the engine, behind the distributor.
 
 What to do: Unplug it and look inside the plug.
 
-Good looks like: It's dry, with no oil in it.
+Answer this: Is there oil inside the plug?
 
-If not: The switch is leaking.
+If yes: The switch is leaking.
 
 1. Replace the switch.
 2. Clean the oil out of the plug.
@@ -122,9 +122,9 @@ Where: Look down the throttle body with the air cleaner off.
 
 What to do: Have somebody crank it while you watch. Keep your face back.
 
-Good looks like: Both injectors spray a cone of fuel.
+Answer this: Do both injectors spray a cone of fuel?
 
-If not: Fuel isn't getting sprayed.
+If no: Fuel isn't getting sprayed.
 
 1. Check the INJ A and INJ B fuses, 10 amp each.
 2. Check for power on both injectors' feed wires with the key on.

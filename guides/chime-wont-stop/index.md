@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/chime-wont-stop/
 Publisher: OBS Step Brothers
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 # The door chime won't stop, or never works
 
@@ -34,7 +34,9 @@ Where: Driver's door jamb.
 
 What to do: Pull the switch and unplug it.
 
-If not: It's the door switch.
+Answer this: Did the chime stop?
+
+If yes: It's the door switch.
 
 1. Replace it. Your dome light was probably staying on too.
 
@@ -44,7 +46,9 @@ Where: Bottom of the column.
 
 What to do: Take the key out with the door open.
 
-If not: That's normal, unless it chimes with the key out.
+Answer this: Did the chime stop?
+
+If yes: That's normal, unless it chimes with the key out.
 
 1. Opening the column on a 95 or newer? There's an air bag in the wheel, so unhook the battery and wait ten minutes first.
 2. Key out and still chiming means the small switch inside the lock is stuck.
@@ -55,9 +59,9 @@ Where: Fuse block, left end of the dash.
 
 What to do: Test both tabs.
 
-Good looks like: It lights on both.
+Answer this: Does the test light come on at both tabs?
 
-If not: The chime has no power.
+If no: The chime has no power.
 
 1. Put in a new 15 amp. Check your brake lights too, because they share it.
 

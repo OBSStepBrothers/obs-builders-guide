@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/no-brake-lights/
 Publisher: OBS Step Brothers
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 # The brake lights don't work
 
@@ -40,7 +40,7 @@ Where: Behind the truck.
 
 What to do: Turn on the hazards. They use the same fuse, bulbs and rear wires.
 
-Good looks like: Both rear lights flash, so all of that is good.
+Answer this: Do both rear lights flash?
 
 ### STOP/HAZ fuse, 15 amp Orange wire
 
@@ -48,9 +48,9 @@ Where: Fuse block, left end of the dash.
 
 What to do: Touch the test light to both metal tabs on top of the fuse.
 
-Good looks like: It lights on both.
+Answer this: Does the test light come on at both tabs?
 
-If not: The fuse is blown.
+If no: The fuse is blown.
 
 1. Put in a new 15 amp, never bigger.
 2. If it blows again, orange or white is rubbing on metal. Look at the pedal and down the column.
@@ -61,9 +61,9 @@ Where: The switch at the top of the brake pedal.
 
 What to do: Touch the test light to orange.
 
-Good looks like: It's always hot.
+Answer this: Does the test light come on, even with the key off?
 
-If not: Orange is broken.
+If no: Orange is broken.
 
 1. Follow it from the fuse block to the pedal.
 
@@ -73,9 +73,9 @@ Where: Same switch.
 
 What to do: Touch white and push the pedal.
 
-Good looks like: It lights with the pedal down.
+Answer this: Does the test light come on with the pedal down?
 
-If not: It's the brake switch.
+If no: It's the brake switch.
 
 1. See if the pedal is really moving the switch. It can slide out of place.
 2. If it is, replace the switch.
@@ -86,9 +86,9 @@ Where: The plug behind each taillight.
 
 What to do: Pedal down, check yellow on the left and dark green on the right.
 
-Good looks like: Both light up.
+Answer this: Does the test light come on at both wires?
 
-If not: The turn signal switch isn't passing it on.
+If no: The turn signal switch isn't passing it on.
 
 1. Opening the column on a 95 or newer? There's an air bag in the wheel, so unhook the battery and wait ten minutes first.
 2. Check the turn signal switch's plug at the bottom of the column.
@@ -101,9 +101,9 @@ Where: Same plug.
 
 What to do: Clip the test light to battery positive and touch black.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. Follow black to the frame and clean it to bare metal.
 

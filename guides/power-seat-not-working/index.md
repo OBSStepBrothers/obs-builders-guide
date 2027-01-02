@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/power-seat-not-working/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The power seat won't move
 
@@ -32,9 +32,9 @@ Where: Back of the seat switch.
 
 What to do: Check orange with black.
 
-Good looks like: It's always hot.
+Answer this: Does the test light come on, even with the key off?
 
-If not: The seat has no power.
+If no: The seat has no power.
 
 1. Check the ACC/BATT breaker. Your locks will be dead too.
 2. Look under the seat for a pinched wire.
@@ -45,9 +45,9 @@ Where: Same switch.
 
 What to do: Clip the test light to battery positive and touch black.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. Follow black to where it bolts down and clean it to bare metal.
 
@@ -57,9 +57,9 @@ Where: Under the seat.
 
 What to do: Push the switch both ways and check both wires on that motor.
 
-Good looks like: One lights each way.
+Answer this: Does one wire light each way?
 
-If not: It's the switch.
+If no: It's the switch.
 
 1. Replace it, or try swapping to the other side to be sure.
 

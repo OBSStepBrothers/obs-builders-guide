@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/suburban-rear-ac-heat/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The rear heat or A/C doesn't blow in a Suburban
 
@@ -32,9 +32,9 @@ Where: Passenger side rear pillar, behind the trim.
 
 What to do: Clip the test light to battery positive and touch the bolt.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the rear ground.
+If no: It's the rear ground.
 
 1. Clean it to bare metal. The rear wiper and tailgate use it too.
 
@@ -44,9 +44,9 @@ Where: The rear blower relays.
 
 What to do: Key on, check brown.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: The relays have no power.
+If no: The relays have no power.
 
 1. Check the A/C HTR fuse.
 
@@ -56,9 +56,9 @@ Where: The plug on the rear blower.
 
 What to do: Rear fan on high, check white.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: It's the high relay or the control.
+If no: It's the high relay or the control.
 
 1. Swap relays with one that works, then try the control.
 
@@ -68,9 +68,9 @@ Where: On the rear blower box.
 
 What to do: Unplug it and look for burnt plastic.
 
-Good looks like: It looks clean.
+Answer this: Is the plug burnt or melted?
 
-If not: It's the resistor and plug.
+If yes: It's the resistor and plug.
 
 1. Replace both.
 

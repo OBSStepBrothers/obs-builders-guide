@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/tahoe-suburban-rear-wiper-glass/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The rear wiper or window release quit
 
@@ -32,9 +32,9 @@ Where: Driver's seat.
 
 What to do: Set the parking brake, put it in park and try it again.
 
-Good looks like: Still nothing.
+Answer this: Does the window pop open now?
 
-If not: It was locked out on purpose.
+If yes: It was locked out on purpose.
 
 1. If it only works with the parking brake, the park switch on the column needs adjusting.
 
@@ -44,9 +44,9 @@ Where: Passenger side rear pillar, behind the trim.
 
 What to do: Clip the test light to battery positive and touch the bolt.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the rear ground.
+If no: It's the rear ground.
 
 1. Clean it to bare metal.
 
@@ -56,9 +56,9 @@ Where: The latch in the tailgate or liftgate.
 
 What to do: Have somebody push the button. Check dark green.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: The relay isn't sending it.
+If no: The relay isn't sending it.
 
 1. Check the CTSY fuse, then the relay.
 2. Check the harness where the gate hinges. Those wires break like the door wires do.
@@ -69,9 +69,9 @@ Where: The rear wiper motor.
 
 What to do: Wiper on, check gray and light blue.
 
-Good looks like: One lights.
+Answer this: Does the test light come on at one of them?
 
-If not: The switch or the gate harness.
+If no: The switch or the gate harness.
 
 1. Look for a broken wire at the gate's hinge first.
 

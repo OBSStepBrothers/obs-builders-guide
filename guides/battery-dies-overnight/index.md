@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/battery-dies-overnight/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The battery dies overnight
 
@@ -34,9 +34,9 @@ Where: The battery.
 
 What to do: Key off, doors shut. Take off the negative cable. Put the meter between the cable and the battery post, set to 10 amps DC.
 
-Good looks like: More than about 0.05 amps means something's on.
+Answer this: Does the meter read more than 0.05 amps?
 
-If not: Your draw is normal.
+If no: Your draw is normal.
 
 1. Have the battery tested. An old one can go flat by itself.
 2. Make sure it's charging when you drive.
@@ -47,7 +47,9 @@ Where: Under the dash and at the battery.
 
 What to do: Unhook alarms, amps, phone chargers and trailer brake boxes one at a time.
 
-If not: It's the part you just unhooked.
+Answer this: Did the number on the meter drop?
+
+If yes: It's the part you just unhooked.
 
 1. Move its power wire to something that shuts off with the key.
 
@@ -57,7 +59,9 @@ Where: Fuse block, left end of the dash.
 
 What to do: Pull the fuse and watch the meter.
 
-If not: It's the dome, cargo or vanity light, the lighter or the radio memory.
+Answer this: Did the number on the meter drop?
+
+If yes: It's the dome, cargo or vanity light, the lighter or the radio memory.
 
 1. Put the fuse back and look for a light that's on. Check the visor mirror and the cargo light.
 2. Unplug the radio and watch the meter again.
@@ -68,7 +72,9 @@ Where: Back of the alternator.
 
 What to do: Take the meter off and unhook the battery. Take the red wire off the alternator and tape the end. Hook the meter back up.
 
-If not: The alternator is draining it.
+Answer this: Is the number on the meter lower now?
+
+If yes: The alternator is draining it.
 
 1. A part inside has failed. Replace the alternator.
 
@@ -78,7 +84,9 @@ Where: Same fuse block.
 
 What to do: Pull it and watch the meter.
 
-If not: It's the brake light side.
+Answer this: Did the number on the meter drop?
+
+If yes: It's the brake light side.
 
 1. See if the brake lights are stuck on.
 2. Adjust or replace the switch at the top of the pedal.
@@ -89,7 +97,9 @@ Where: Same fuse block.
 
 What to do: Pull it and watch the meter.
 
-If not: It's the park lights or the horn relay.
+Answer this: Did the number on the meter drop?
+
+If yes: It's the park lights or the horn relay.
 
 1. Check the headlight switch and the horn relay under the dash.
 
@@ -99,7 +109,9 @@ Where: Same fuse block.
 
 What to do: Pull it and watch the meter.
 
-If not: It's the locks, power seat, mirrors or defogger.
+Answer this: Did the number on the meter drop?
+
+If yes: It's the locks, power seat, mirrors or defogger.
 
 1. Unplug them one at a time until the meter drops.
 

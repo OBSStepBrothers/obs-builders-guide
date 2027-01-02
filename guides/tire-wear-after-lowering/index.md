@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/tire-wear-after-lowering/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # It's eating front tires after you lowered it
 
@@ -42,9 +42,9 @@ Where: Both front tires. Turn the wheel all the way so you can see the inside ed
 
 What to do: Look across the tread from the inside shoulder to the outside one. Then run your hand across the tread both ways. Feathered tread feels smooth one way and sharp the other.
 
-Good looks like: It's worn flat all the way across.
+Answer this: Is the tread worn flat all the way across?
 
-If not: The wear pattern points at the angle.
+If no: The wear pattern points at the angle.
 
 1. Inside edge on both fronts (1 in the drawing): the wheels are toed out, leaned in at the top (negative camber), or both. That's the most common one on lowered trucks.
 2. Feathered tread (2): toe. Ask the shop to start there.
@@ -56,9 +56,9 @@ Where: The frame brackets that hold each upper control arm, two bolts per side.
 
 What to do: From the factory, an OBS can't be adjusted there. Each mount has a steel slug, called a knockout, that holds the bolt in one spot. Camber and caster can only be set after the slugs are punched out and cam bolts go in. Ask your shop, or pull a bolt with the lower arm supported and look: a round hole means the knockout is still there, a slot means it's out.
 
-Good looks like: They're out and it has cam bolts.
+Answer this: Are the knockouts out, with cam bolts in? If you're not sure, answer no.
 
-If not: It can't be aligned right yet.
+If no: It can't be aligned right yet.
 
 1. Have the knockouts punched out and a caster and camber cam bolt kit put in. GM, Moog, Aldan American (Stone Fab), Belltech and others sell them for 88 to 98.
 2. Classic Performance Products makes a knockout tool so the bracket doesn't get bent.
@@ -70,9 +70,9 @@ Where: Ball joints, tie rods, idler and pitman arms, lower arm bushings.
 
 What to do: Front wheels off the ground, rock each tire top to bottom, then side to side. Watch each joint while a helper rocks it.
 
-Good looks like: It's all tight.
+Answer this: Is anything loose?
 
-If not: Something's worn.
+If yes: Something's worn.
 
 1. Replace it, then align again. A loose part lets the toe change going down the road even if the sheet looked good.
 2. Old lower arm bushings get missed a lot on high mile trucks.
@@ -83,9 +83,9 @@ Where: Your alignment printout. Ask the shop to print SAI and included angle too
 
 What to do: SAI is how far the steering axis leans in, and it can't be adjusted. Included angle is SAI plus camber. Both should match closely left to right.
 
-Good looks like: Left and right match closely.
+Answer this: Do the left and right numbers match closely?
 
-If not: Something may be bent.
+If no: Something may be bent.
 
 1. A big split side to side in SAI or included angle usually means a bent spindle, arm or frame bracket, not a setting. Adjusting won't fix it.
 2. Aftermarket spindles can do this too. Make sure both sides are the same brand and part.
@@ -96,9 +96,9 @@ Where: Watch the front tires in a slow, full lock turn on concrete.
 
 What to do: In a turn the inside wheel has to turn a little sharper than the outside one. That's called toe out on turns, and it's set by the steering arms on the spindle, not by the alignment. A shop with turn plates can measure it.
 
-Good looks like: It turns smooth, no chirp or drag.
+Answer this: Does the tire chirp or drag in a tight turn?
 
-If not: Toe out on turns is off.
+If yes: Toe out on turns is off.
 
 1. Check that both spindles are the same brand and part, and that neither steering arm is bent.
 2. This can't be dialed in on an alignment rack. Tell the shop what you feel so they check it.

@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/second-battery-not-charging/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The second battery isn't charging
 
@@ -26,7 +26,7 @@ Where: At the battery.
 
 What to do: Engine running, meter on DC volts.
 
-Good looks like: 13.5 volts or more.
+Answer this: Does the meter read 13.5 volts or more?
 
 It's charging. The relay is working. Have the battery tested.
 
@@ -36,9 +36,9 @@ Where: The battery relay under the hood.
 
 What to do: Key on, check brown.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: The relay isn't being turned on.
+If no: The relay isn't being turned on.
 
 1. Follow brown back to the block under the dash.
 
@@ -48,9 +48,9 @@ Where: Same relay.
 
 What to do: Clip the test light to battery positive and touch black.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. Follow black to where it bolts down and clean it to bare metal.
 
@@ -60,9 +60,9 @@ Where: The two big studs on the relay.
 
 What to do: Engine running. Check the voltage on each stud.
 
-Good looks like: They match.
+Answer this: Do both studs read the same?
 
-If not: It's the relay.
+If no: It's the relay.
 
 1. Replace it with one made to stay on all the time. A starter relay will burn up.
 

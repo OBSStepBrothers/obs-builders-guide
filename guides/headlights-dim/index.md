@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/headlights-dim/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The headlights are dim or dead
 
@@ -38,9 +38,9 @@ Where: Sit in the truck facing a wall.
 
 What to do: Let it idle, then have somebody rev it.
 
-Good looks like: The lights stay the same.
+Answer this: Do the headlights get brighter when it's revved?
 
-If not: It's the charging system, not the lights.
+If yes: It's the charging system, not the lights.
 
 1. Go to [Not charging](https://app.obsstepbrothers.com/guides/not-charging/).
 
@@ -50,9 +50,9 @@ Where: The plug on the back of a headlight.
 
 What to do: Lights on. Run a jumper from the black wire to battery negative.
 
-Good looks like: No change.
+Answer this: Did the headlights get brighter?
 
-If not: That was it. The ground is bad.
+If yes: That was it. The ground is bad.
 
 1. Find where black bolts down behind the headlight.
 2. Clean it to bare metal.
@@ -63,9 +63,9 @@ Where: Back of the headlight switch.
 
 What to do: Touch the test light to red.
 
-Good looks like: It's always hot.
+Answer this: Does the test light come on, even with the key off?
 
-If not: The switch isn't getting power.
+If no: The switch isn't getting power.
 
 1. Check the black fusible link near the battery.
 2. If it's burnt, find the short first.
@@ -76,9 +76,9 @@ Where: Same switch.
 
 What to do: Lights on, touch yellow.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: It's the headlight switch.
+If no: It's the headlight switch.
 
 1. Look for a melted plug.
 2. Replace the switch, and the plug too if it's cooked.
@@ -89,9 +89,9 @@ Where: The headlight plug.
 
 What to do: Check tan on low beam, then light green on high beam.
 
-Good looks like: Each one lights.
+Answer this: Does the test light come on for low beam and for high beam?
 
-If not: It's the dimmer switch.
+If no: It's the dimmer switch.
 
 1. Power goes in on yellow and doesn't come out. Check its plug, then replace it.
 

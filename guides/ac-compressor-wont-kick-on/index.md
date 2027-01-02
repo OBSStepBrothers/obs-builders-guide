@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/ac-compressor-wont-kick-on/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The A/C compressor won't kick on
 
@@ -38,9 +38,9 @@ Where: Fuse block, left end of the dash.
 
 What to do: Key on. Test both tabs on the fuse.
 
-Good looks like: It lights on both.
+Answer this: Does the test light come on at both tabs?
 
-If not: The fuse is blown.
+If no: The fuse is blown.
 
 1. Put in a new one, the same size and never bigger.
 2. Blows again? The clutch may be shorted inside.
@@ -51,9 +51,9 @@ Where: The A/C relay.
 
 What to do: Key on, A/C on. Clip the test light to battery positive and touch dark blue with white.
 
-Good looks like: It lights, so the control is asking for A/C.
+Answer this: Does the test light come on?
 
-If not: The control isn't turning it on.
+If no: The control isn't turning it on.
 
 1. Look at the screen. If A/C is flashing, the control has shut it off. Go to [A/C control is flashing](https://app.obsstepbrothers.com/guides/ac-control-flashing/).
 2. Not flashing? Check the wire from the control to the relay.
@@ -64,9 +64,9 @@ Where: The pressure switch, on the metal can by the firewall.
 
 What to do: Unplug it. A/C on, check light green.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: It's the relay.
+If no: It's the relay.
 
 1. Swap in a new relay.
 
@@ -76,9 +76,9 @@ Where: Same switch, plugged back in.
 
 What to do: A/C on, check dark green.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: The switch is open.
+If no: The switch is open.
 
 1. Put gauges on it first. Low refrigerant opens it, and that's the switch doing its job.
 2. Pressure is good? The switch is bad. Most of them screw off without losing the charge.
@@ -89,9 +89,9 @@ Where: The plug on the compressor.
 
 What to do: Engine off. Run a fused jumper from the battery to dark green for a second.
 
-Good looks like: You hear it clunk.
+Answer this: Do you hear the clutch clunk?
 
-If not: The clutch isn't grabbing.
+If no: The clutch isn't grabbing.
 
 1. Check its black ground wire first.
 2. Good ground? The clutch coil is bad, or the gap is worn too wide.

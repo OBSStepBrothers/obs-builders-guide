@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/trailer-lights-not-working/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The trailer lights don't work
 
@@ -38,9 +38,9 @@ Where: Behind the truck, trailer unplugged.
 
 What to do: Check the taillights, brakes and both blinkers.
 
-Good looks like: They all work.
+Answer this: Do all the truck's own lights work?
 
-If not: Fix the truck first.
+If no: Fix the truck first.
 
 1. Go to [Blinkers don't work right](https://app.obsstepbrothers.com/guides/blinkers-dont-work/) or [No brake lights](https://app.obsstepbrothers.com/guides/no-brake-lights/).
 
@@ -50,9 +50,9 @@ Where: The trailer plug.
 
 What to do: Clip the test light to battery positive and touch white.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. Find where white bolts to the frame and clean it to bare metal.
 2. Use a ring terminal, not a screw into a painted bumper.
@@ -63,9 +63,9 @@ Where: Same plug.
 
 What to do: Park lights on, check brown.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: Brown isn't getting there.
+If no: Brown isn't getting there.
 
 1. Look at the splices under the bed. Clip-on taps corrode. Cut them out and splice it right.
 
@@ -75,9 +75,9 @@ Where: Same plug.
 
 What to do: Try the left blinker on yellow, then the right on dark green.
 
-Good looks like: Each one flashes.
+Answer this: Does the test light flash on both sides?
 
-If not: That side's splice is bad.
+If no: That side's splice is bad.
 
 1. Fix the splice under the bed.
 
@@ -87,9 +87,9 @@ Where: Where white bolts to the trailer.
 
 What to do: Run a jumper from the trailer's frame to the truck's frame.
 
-Good looks like: Nothing changes.
+Answer this: Do the trailer lights work now?
 
-If not: The trailer's ground is bad.
+If yes: The trailer's ground is bad.
 
 1. Clean it. Don't count on the hitch ball to be the ground.
 

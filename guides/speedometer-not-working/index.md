@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/speedometer-not-working/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The speedometer is dead or jumping
 
@@ -40,9 +40,9 @@ Where: Driver's side, back of the transmission.
 
 What to do: Unplug it and look.
 
-Good looks like: It's dry and tight, and both wires are solid.
+Answer this: Is the plug dry and tight, with both wires solid?
 
-If not: It's the plug or the wires.
+If no: It's the plug or the wires.
 
 1. Clean out the oil, or splice in a new plug.
 2. Look where the wires run near the exhaust.
@@ -53,9 +53,9 @@ Where: The sensor itself, unplugged.
 
 What to do: Meter on AC volts, one lead on each pin. Rear wheels off the ground, in neutral, and spin the driveshaft by hand.
 
-Good looks like: You see a small voltage that goes up as you spin faster.
+Answer this: Do you see a small voltage that goes up as you spin it faster?
 
-If not: It's the sensor.
+If no: It's the sensor.
 
 1. One bolt holds it in. Put a new O-ring on the new one.
 
@@ -65,9 +65,9 @@ Where: The box behind the glove box.
 
 What to do: Key on, check brown.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: The box has no power.
+If no: The box has no power.
 
 1. Check the BRAKE fuse, 15 amp.
 
@@ -77,9 +77,9 @@ Where: Same box.
 
 What to do: Clip the test light to battery positive and touch black with white.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. Follow it down and clean it.
 
@@ -89,9 +89,9 @@ Where: From the box to the cluster.
 
 What to do: Unplug both ends. Set the meter to ohms, one lead on each end of the wire.
 
-Good looks like: It reads close to zero.
+Answer this: Does the meter read close to zero?
 
-If not: The wire is broken.
+If no: The wire is broken.
 
 1. Run a new one from the box to the cluster.
 

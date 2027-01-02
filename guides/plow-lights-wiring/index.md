@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/plow-lights-wiring/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # Plow lights and blinkers
 
@@ -26,9 +26,9 @@ Where: The plow relay under the hood, pin A.
 
 What to do: Check red.
 
-Good looks like: It's always hot.
+Answer this: Does the test light come on, even with the key off?
 
-If not: The relay has no power.
+If no: The relay has no power.
 
 1. Follow red to the gray fusible link.
 
@@ -38,9 +38,9 @@ Where: Same relay, pin B.
 
 What to do: Clip the test light to battery positive and touch black.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. Follow black to where it bolts down and clean it to bare metal.
 
@@ -50,9 +50,9 @@ Where: Same relay, pin D.
 
 What to do: Blinker on, check it.
 
-Good looks like: It flashes.
+Answer this: Does the test light flash?
 
-If not: The truck isn't telling it to flash.
+If no: The truck isn't telling it to flash.
 
 1. Go to [Blinkers don't work right](https://app.obsstepbrothers.com/guides/blinkers-dont-work/).
 

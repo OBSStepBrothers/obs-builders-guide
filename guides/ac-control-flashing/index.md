@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/ac-control-flashing/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The A/C control is flashing, and what it means
 
@@ -50,9 +50,9 @@ Where: Back of the control.
 
 What to do: Key off. Pull the control, unplug it and look at the metal contacts.
 
-Good looks like: They're shiny on both sides.
+Answer this: Are the contacts shiny on both sides?
 
-If not: Clean the contacts.
+If no: Clean the contacts.
 
 1. Rub both sides with a pink pencil eraser. Don't use sandpaper.
 2. Put a little dielectric grease in the plug, not on the control.
@@ -64,9 +64,9 @@ Where: Driver's end of the heater box, right of the gas pedal.
 
 What to do: Meter on DC volts, one lead on each wire. Have somebody change the vents.
 
-Good looks like: You see voltage while it's trying to move.
+Answer this: Do you see voltage while it's trying to move?
 
-If not: The control isn't driving it.
+If no: The control isn't driving it.
 
 1. Check the same two wires at the back of the control.
 2. Voltage there means a broken wire in between.
@@ -78,9 +78,9 @@ Where: Same actuator.
 
 What to do: Put your hand on it while somebody works the button.
 
-Good looks like: It turns and the door moves with it.
+Answer this: Does the motor turn and move the door with it?
 
-If not: It's the actuator or a stuck door.
+If no: It's the actuator or a stuck door.
 
 1. Take the actuator off and turn the door by hand.
 2. Door moves easily? The actuator is bad.
@@ -92,9 +92,9 @@ Where: Same plug.
 
 What to do: Meter from red to ground. Move the vents through every setting.
 
-Good looks like: The voltage changes smoothly, somewhere between 0 and 5.
+Answer this: Does the voltage change smoothly, somewhere between 0 and 5?
 
-If not: The actuator can't tell where it is.
+If no: The actuator can't tell where it is.
 
 1. Check for 5 volts on tan first.
 2. Tan is good? The position sensor inside the actuator is worn out. Replace the actuator.
@@ -105,9 +105,9 @@ Where: Middle of the heater box, behind the center vents.
 
 What to do: Meter on DC volts, one lead on each wire. Have somebody go from hot to cold.
 
-Good looks like: You see voltage while it's trying to move.
+Answer this: Do you see voltage while it's trying to move?
 
-If not: The control isn't driving it.
+If no: The control isn't driving it.
 
 1. Check the same two wires at the back of the control.
 2. Voltage there means a broken wire in between.
@@ -119,9 +119,9 @@ Where: Same plug.
 
 What to do: Meter from dark blue to ground. Go from full cold to full hot.
 
-Good looks like: The voltage changes smoothly, somewhere between 0 and 5.
+Answer this: Does the voltage change smoothly, somewhere between 0 and 5?
 
-If not: The actuator can't tell where it is.
+If no: The actuator can't tell where it is.
 
 1. Check for 5 volts on tan first.
 2. Tan is good? The position sensor inside the actuator is worn out. Replace the actuator.
@@ -132,9 +132,9 @@ Where: Under the hood.
 
 What to do: Put gauges on it, or have a shop do it.
 
-Good looks like: The pressure is good.
+Answer this: Is the pressure good?
 
-If not: It's low.
+If no: It's low.
 
 1. Find the leak and fix it, then recharge it.
 2. Unhook the battery for a minute to reset the control.
@@ -145,9 +145,9 @@ Where: From the pressure switch to the control.
 
 What to do: Look for a rub or a bad plug.
 
-Good looks like: The wire and plug look good.
+Answer this: Do the wire and the plug look good?
 
-If not: The wire is giving a false warning.
+If no: The wire is giving a false warning.
 
 1. Fix the wire.
 2. GM had a bulletin on 91 to 93 trucks for false warnings from this wire.
@@ -158,9 +158,9 @@ Where: Any actuator plug.
 
 What to do: Key on, meter from tan to ground.
 
-Good looks like: About 5 volts.
+Answer this: Does the meter read about 5 volts?
 
-If not: Something killed the 5 volts.
+If no: Something killed the 5 volts.
 
 1. Unplug all three actuators and check again.
 2. It came back? Plug them in one at a time. The one that kills it is bad.
@@ -172,9 +172,9 @@ Where: Passenger side, by the blower.
 
 What to do: Unplug it and turn the key off and on.
 
-Good looks like: Still flashing.
+Answer this: Did the flashing stop?
 
-If not: It's the recirculation actuator.
+If yes: It's the recirculation actuator.
 
 1. Replace it. It's the one people forget.
 
@@ -184,9 +184,9 @@ Where: The plug on the one that isn't working.
 
 What to do: Key on, check brown.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: The actuator has no power.
+If no: The actuator has no power.
 
 1. Check the heater and A/C fuse.
 
@@ -196,9 +196,9 @@ Where: Same plug.
 
 What to do: Clip the test light to battery positive and touch black.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. All the actuators share a ground at the back of the passenger side cylinder head. Clean it.
 
@@ -208,9 +208,9 @@ Where: Same plug.
 
 What to do: Meter from white to ground. Turn the knob slowly.
 
-Good looks like: The voltage changes smoothly.
+Answer this: Does the voltage change smoothly as you turn the knob?
 
-If not: The knob's signal isn't getting there.
+If no: The knob's signal isn't getting there.
 
 1. Check the same wire at the back of the control.
 2. Changes there? The wire is broken.

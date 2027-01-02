@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/power-windows-locks/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The power windows or locks quit
 
@@ -44,9 +44,9 @@ Where: Fuse block, left end of the dash.
 
 What to do: Key on. Test both sides.
 
-Good looks like: It lights on both.
+Answer this: Does the test light come on at both sides?
 
-If not: It's the breaker.
+If no: It's the breaker.
 
 1. Swap in a new 30 amp breaker.
 2. If it clicks off again, a window motor is jammed.
@@ -57,9 +57,9 @@ Where: The rubber boot between the door and the body.
 
 What to do: Pull the boot back. Tug each wire gently. Bend the door back and forth while somebody holds the switch.
 
-Good looks like: They're all solid.
+Answer this: Are all the wires solid?
 
-If not: A wire is broken in the hinge.
+If no: A wire is broken in the hinge.
 
 1. Splice in new wire with some slack.
 2. Put each splice in a different spot so the bundle still bends.
@@ -70,9 +70,9 @@ Where: The switch in the door.
 
 What to do: Key on, check pink.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: Power isn't getting into the door.
+If no: Power isn't getting into the door.
 
 1. Go back and check the hinge again. It's usually there.
 
@@ -82,9 +82,9 @@ Where: Same switch.
 
 What to do: Clip the test light to battery positive and touch black.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. The windows and locks ground under the center of the dash. Clean it to bare metal.
 
@@ -94,9 +94,9 @@ Where: The plug on the motor.
 
 What to do: Check dark blue while you push one way, then brown the other way.
 
-Good looks like: One lights for up, the other for down.
+Answer this: Does one wire light for up and the other for down?
 
-If not: It's the switch.
+If no: It's the switch.
 
 1. It isn't sending power one way or both ways. Replace it.
 
@@ -106,9 +106,9 @@ Where: Fuse block, and at the lock switch.
 
 What to do: Check the breaker, then orange with black at the switch.
 
-Good looks like: It's always hot.
+Answer this: Does the test light come on, even with the key off?
 
-If not: The locks have no power.
+If no: The locks have no power.
 
 1. Swap the ACC/BATT breaker.
 2. Breaker good? Check the hinge.
@@ -119,9 +119,9 @@ Where: The plug on the lock motor.
 
 What to do: Check tan and gray while somebody works the switch.
 
-Good looks like: One lights for lock, the other for unlock.
+Answer this: Does one wire light for lock and the other for unlock?
 
-If not: It's the switch.
+If no: It's the switch.
 
 1. Replace the lock switch on that side.
 

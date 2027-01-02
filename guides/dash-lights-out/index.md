@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/dash-lights-out/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The dash lights are out
 
@@ -34,9 +34,9 @@ Where: By the headlight switch.
 
 What to do: Park lights on. Roll the wheel up and down a few times.
 
-Good looks like: Still dark.
+Answer this: Did the dash lights come on?
 
-If not: It was the wheel.
+If yes: It was the wheel.
 
 1. If it flickers, the wheel is dirty or worn. Work it back and forth, or replace it.
 
@@ -46,9 +46,9 @@ Where: Behind the truck.
 
 What to do: Park lights on. Look at the taillights.
 
-Good looks like: They're lit.
+Answer this: Are the taillights lit?
 
-If not: The park light circuit is dead.
+If no: The park light circuit is dead.
 
 1. Check the PARK LP fuse, 20 amp.
 2. Fuse good? Check the headlight switch.
@@ -59,9 +59,9 @@ Where: Fuse block, left end of the dash.
 
 What to do: Park lights on, wheel up. Test both tabs.
 
-Good looks like: It lights on both.
+Answer this: Does the test light come on at both tabs?
 
-If not: The fuse or the dimmer.
+If no: The fuse or the dimmer.
 
 1. Power on one side only means the fuse is blown.
 2. No power on either side means the dimmer isn't passing it.
@@ -72,9 +72,9 @@ Where: The plug behind the gauges.
 
 What to do: Park lights on, check gray.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: Gray is broken.
+If no: Gray is broken.
 
 1. Look where it runs behind the radio. Radio installs cut this one a lot.
 

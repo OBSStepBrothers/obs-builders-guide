@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/wipers-not-working/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The wipers or washer don't work
 
@@ -56,9 +56,9 @@ Where: Fuse block, left end of the dash.
 
 What to do: Key on. Test both tabs on the fuse.
 
-Good looks like: It lights on both.
+Answer this: Does the test light come on at both tabs?
 
-If not: The fuse is blown.
+If no: The fuse is blown.
 
 1. Put in a new one, the same size and never bigger.
 2. Blows again? The blades may be frozen or the linkage is bound up.
@@ -69,9 +69,9 @@ Where: The plug on the wiper motor, on the firewall.
 
 What to do: Key on, check white.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: White is broken.
+If no: White is broken.
 
 1. Follow it back through the firewall.
 
@@ -81,9 +81,9 @@ Where: Same plug.
 
 What to do: Clip the test light to battery positive and touch black.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. Follow black to where it bolts down and clean it to bare metal.
 
@@ -93,9 +93,9 @@ Where: The black wire at the wiper motor's plug, on the firewall.
 
 What to do: Run a jumper wire from black at the plug to battery negative. Try the wipers.
 
-Good looks like: They act the same as before.
+Answer this: Do the wipers work right now?
 
-If not: It's the ground.
+If yes: It's the ground.
 
 1. If the truck's black wire is bad, follow it to the back of the passenger side cylinder head and clean it. Or run a new ground wire from black to clean metal and leave it there for good.
 2. OBS Step Brothers fixed theirs by rewiring the ground.
@@ -107,9 +107,9 @@ Where: Same plug.
 
 What to do: Wipers on low, check gray.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: It's the wiper switch.
+If no: It's the wiper switch.
 
 1. It's in the column. Check its plug at the bottom first.
 
@@ -119,9 +119,9 @@ Where: The wiper motor and its plug, on the firewall.
 
 What to do: Turn the wipers on delay. Tap the plastic cover on the motor with a screwdriver handle, then wiggle the plug.
 
-Good looks like: Nothing changes.
+Answer this: Do the wipers come to life when you tap or wiggle?
 
-If not: It's the board's solder joints.
+If yes: It's the board's solder joints.
 
 1. If tapping or wiggling wakes them up, the board's solder is cracked. Go to the circuit board check, or put a new board in.
 
@@ -131,9 +131,9 @@ Where: Under the cover on the wiper motor. Unplug it, take out three T20 Torx sc
 
 What to do: Look close at where the plug's pins are soldered to the board. Look for a ring or crack around each pin, the edge one first.
 
-Good looks like: Every pin is solid and shiny.
+Answer this: Do you see a crack or a ring around any pin?
 
-If not: It's cracked solder on the board.
+If yes: It's cracked solder on the board.
 
 1. Heat each pin and add a little fresh electronics solder. Don't use plumbing solder, the acid eats the board.
 2. Don't solder? You can buy just the board. It goes in with the motor still on the truck.
@@ -150,9 +150,9 @@ Where: Same plug.
 
 What to do: Wipers on high, check purple.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: It's the wiper switch.
+If no: It's the wiper switch.
 
 1. It's in the column. Check its plug at the bottom first.
 
@@ -162,9 +162,9 @@ Where: The pump on the washer tank.
 
 What to do: Have somebody push the washer button. Check pink.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: The washer signal isn't getting there.
+If no: The washer signal isn't getting there.
 
 1. Check the plug at the wiper motor, then the switch.
 
@@ -174,9 +174,9 @@ Where: Same plug. It bolts down behind the driver's headlight.
 
 What to do: Clip the test light to battery positive and touch black.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. Follow black to where it bolts down and clean it to bare metal.
 

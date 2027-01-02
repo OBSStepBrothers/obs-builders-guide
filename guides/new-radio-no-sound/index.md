@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/new-radio-no-sound/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # You put in a new radio and there's no sound
 
@@ -38,9 +38,9 @@ Where: Reach up past your right knee. On trucks with the big factory stereo, loo
 
 What to do: Look for a box with a bundle of small wires.
 
-Good looks like: There isn't one.
+Answer this: Did you find a box like that?
 
-If not: The amp is in the way.
+If yes: The amp is in the way.
 
 1. The easy way is to run new speaker wire from the radio to the speakers and skip the old amp.
 2. If you keep the amp under the seat, hook your radio's blue amp wire to pink.
@@ -51,9 +51,9 @@ Where: The radio plug.
 
 What to do: Touch a 9 volt battery to each pair for a second.
 
-Good looks like: Each speaker pops.
+Answer this: Does every speaker pop?
 
-If not: That speaker or its wire is bad.
+If no: That speaker or its wire is bad.
 
 1. Check the door hinge for a broken wire.
 2. Try the battery right at the speaker.
@@ -64,9 +64,9 @@ Where: The plug behind the radio.
 
 What to do: Key on, check yellow.
 
-Good looks like: It lights with the key and goes out without it.
+Answer this: Does the test light come on with the key and go out without it?
 
-If not: No key power.
+If no: No key power.
 
 1. Check the RADIO fuse, 10 amp, or 15 on a 94.
 
@@ -76,9 +76,9 @@ Where: Same plug.
 
 What to do: Key off, check orange.
 
-Good looks like: It's always hot.
+Answer this: Does the test light come on with the key off?
 
-If not: No memory power.
+If no: No memory power.
 
 1. Check the CTSY fuse, 20 amp. It also runs the dome light.
 
@@ -88,9 +88,9 @@ Where: Same plug.
 
 What to do: Clip the test light to battery positive and touch black.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. Clean the ground in the center of the dash, or run a new one to bare metal.
 

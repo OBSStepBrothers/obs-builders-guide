@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/fog-lights-not-working/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The factory fog lights don't work
 
@@ -32,9 +32,9 @@ Where: The dash.
 
 What to do: Park lights on, high beams off, fog switch on.
 
-Good looks like: Still nothing.
+Answer this: Did the fog lights come on?
 
-If not: They're working the way GM made them.
+If yes: They're working the way GM made them.
 
 1. They need the park lights on and the high beams off.
 
@@ -44,9 +44,9 @@ Where: Fog light relay, under the dash.
 
 What to do: Check orange with black.
 
-Good looks like: It's always hot.
+Answer this: Does the test light come on, even with the key off?
 
-If not: The relay has no power.
+If no: The relay has no power.
 
 1. Check the ACC/BATT breaker. Your locks will be dead too.
 
@@ -56,9 +56,9 @@ Where: The plug on the fog light.
 
 What to do: Fogs on, check purple.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: The relay isn't sending it.
+If no: The relay isn't sending it.
 
 1. Swap the relay first.
 2. Still nothing? Check yellow from the switch to the relay.
@@ -69,9 +69,9 @@ Where: Same plug.
 
 What to do: Clip the test light to battery positive and touch black.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. Follow black to where it bolts down and clean it to bare metal.
 

@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/runs-rough/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # It runs rough, stumbles or misfires
 
@@ -44,9 +44,9 @@ Where: Battery to the engine, and the small wires bolted to the top front of the
 
 What to do: Clip a jumper cable from battery negative to clean metal on the engine. Drive it or rev it.
 
-Good looks like: It runs the same.
+Answer this: Does it run better now?
 
-If not: It was a bad ground.
+If yes: It was a bad ground.
 
 1. Take each ground loose, clean it to bright metal and tighten it.
 
@@ -56,9 +56,9 @@ Where: The distributor, at the back of the engine.
 
 What to do: Pull the cap. Look for cracks, black tracks, burnt tips or wetness. Wiggle the rotor shaft side to side.
 
-Good looks like: It's clean and dry, and the shaft has almost no wobble.
+Answer this: Is it all clean and dry, with almost no wobble in the shaft?
 
-If not: It's the cap, rotor or wires.
+If no: It's the cap, rotor or wires.
 
 1. Replace them as a set. Get brass terminals, not aluminum.
 2. If the shaft wobbles, the distributor is worn out and no tune-up will fix that.
@@ -69,9 +69,9 @@ Where: On top of the engine.
 
 What to do: In the dark, with it running, look for blue sparks jumping around the coil and wires. Keep your hands off it.
 
-Good looks like: No stray sparks.
+Answer this: Do you see any sparks jumping around?
 
-If not: Spark is leaking out.
+If yes: Spark is leaking out.
 
 1. Replace whichever part it's jumping from.
 2. A coil that leaks can kill the ignition module, so check that next.
@@ -82,9 +82,9 @@ Where: 88 to 95: under the distributor cap and rotor. Two small screws and two p
 
 What to do: Get the truck acting up, then swap in a module you know is good. A parts store can test yours too. Have them run the test several times, since a bad one can pass cold and fail hot.
 
-Good looks like: It runs the same.
+Answer this: Does it run right with the good module?
 
-If not: It was the ignition control module.
+If yes: It was the ignition control module.
 
 1. Wipe the mounting spot clean and put a thin coat of heat sink paste on the back of the new one. Without it the module cooks and you'll do this again.
 2. Change or test the coil too. A weak coil is the usual reason a new module dies.
@@ -97,9 +97,9 @@ Where: 88 to 95: in the line at the throttle body. 96 to 98: the test port at th
 
 What to do: Put a gauge on it, key on. No sparks or smoking, and catch the gas in a rag.
 
-Good looks like: 88 to 95: 9 to 13 psi. 96 to 98: 60 to 66 psi, and it holds after the pump stops.
+Answer this: Does the gauge read 9 to 13 psi on an 88 to 95, or 60 to 66 psi that holds on a 96 to 98?
 
-If not: It's a fuel problem.
+If no: It's a fuel problem.
 
 1. Change the fuel filter first.
 2. Low on a 96 to 98 that won't hold pressure? It's the pump, or the injector spider leaking inside the intake.
@@ -111,9 +111,9 @@ Where: Every rubber hose on the engine, and under the throttle body or intake.
 
 What to do: Engine idling, listen for a hiss. Pinch off one hose at a time and listen for the idle to change.
 
-Good looks like: Nothing changes.
+Answer this: Did you hear a hiss, or did the idle change?
 
-If not: It's a vacuum leak.
+If yes: It's a vacuum leak.
 
 1. Replace the hose or the gasket.
 2. On 88 to 95, the gasket under the throttle body is a common one. Check that its bolts are snug.
@@ -125,9 +125,9 @@ Where: On the throttle body, four wires.
 
 What to do: Take it out and look at the tip and the hole it sits in.
 
-Good looks like: It's clean.
+Answer this: Are the tip and the hole clean?
 
-If not: It's gummed up.
+If no: It's gummed up.
 
 1. Clean the tip and the hole with throttle body cleaner. Don't push or pull on the tip.
 2. After it's back in, let the truck idle a couple of minutes so the computer learns it again.
@@ -138,9 +138,9 @@ Where: On the intake.
 
 What to do: Engine off and cool. Push the valve's diaphragm up and let go.
 
-Good looks like: It moves and snaps back shut.
+Answer this: Does the valve move, then snap back shut?
 
-If not: It's stuck open.
+If no: It's stuck open.
 
 1. Clean out the carbon or replace it. Stuck open, it lets exhaust in at idle and it'll shake.
 
@@ -150,9 +150,9 @@ Where: The distributor. 96 to 98 timing can't be set with a light.
 
 What to do: Follow Set the timing on an 88 to 95. Skip this check on 96 to 98.
 
-Good looks like: It's on the number, or you have a 96 to 98.
+Answer this: Is the timing on the number? On a 96 to 98, answer yes and move on.
 
-If not: The timing was off.
+If no: The timing was off.
 
 1. Set it, plug tan with black back in and clear the code.
 2. If it keeps moving, the distributor is loose or worn.

@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/wont-crank/
 Publisher: OBS Step Brothers
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 # Your OBS Chevy or GMC won't crank at all
 
@@ -40,9 +40,9 @@ Where: Under the hood.
 
 What to do: Turn the headlights on and watch them while somebody turns the key to start.
 
-Good looks like: They stay bright.
+Answer this: Do the headlights stay bright?
 
-If not: The battery or a cable is weak.
+If no: The battery or a cable is weak.
 
 1. Charge the battery and have it tested.
 2. Clean both ends of both cables, down to bright metal.
@@ -54,9 +54,9 @@ Where: The small wire on the starter.
 
 What to do: Put the test light on purple. Have somebody hold the key on start.
 
-Good looks like: It lights while the key is held.
+Answer this: Does the test light come on while the key is held?
 
-If not: The signal isn't getting to the starter.
+If no: The signal isn't getting to the starter.
 
 1. Opening the column on a 95 or newer? There's an air bag in the wheel, so unhook the battery and wait ten minutes first.
 2. On a manual, check both wires at the clutch pedal switch. Power in on yellow but none out on purple means the switch is bad or out of adjustment.
@@ -69,9 +69,9 @@ Where: Back of the starter.
 
 What to do: Touch the test light to the big stud. Don't let a tool touch the stud and the frame.
 
-Good looks like: It lights bright all the time.
+Answer this: Does the test light come on bright?
 
-If not: Power isn't reaching the starter.
+If no: Power isn't reaching the starter.
 
 1. Look for a loose nut or green corrosion up under the insulation.
 2. Replace the cable if it's swollen or stiff.
@@ -82,9 +82,9 @@ Where: Battery negative to the front of the engine.
 
 What to do: Clip one jumper cable from battery negative to clean metal on the engine. Try it again.
 
-Good looks like: Nothing changes.
+Answer this: Does it crank now?
 
-If not: That was it. The engine ground is bad.
+If yes: That was it. The engine ground is bad.
 
 1. Clean or replace the ground cable at both ends.
 

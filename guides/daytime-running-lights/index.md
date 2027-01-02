@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/daytime-running-lights/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # Daytime running lights: fix them or turn them off
 
@@ -30,9 +30,9 @@ Where: Left foot pedal.
 
 What to do: Make sure it's all the way up.
 
-Good looks like: It's up and the brake light in the dash is off.
+Answer this: Is it all the way up, with the brake light in the dash off?
 
-If not: That's what's shutting them off.
+If no: That's what's shutting them off.
 
 1. The lights stay off any time the parking brake is down, even one click.
 2. If the pedal is up and the dash light is on, adjust the parking brake switch.
@@ -43,9 +43,9 @@ Where: Fuse panel on the left end of the dash. Read the label on the door.
 
 What to do: Key on. Test both tabs.
 
-Good looks like: It lights on both.
+Answer this: Does the test light come on at both tabs?
 
-If not: The fuse is blown.
+If no: The fuse is blown.
 
 1. Replace it with the same size.
 
@@ -55,9 +55,9 @@ Where: Under the dash by the parking brake, left of the flasher.
 
 What to do: Have somebody turn the key on while you hold the relay.
 
-Good looks like: You feel it click.
+Answer this: Do you feel the relay click?
 
-If not: The box isn't telling it to.
+If no: The box isn't telling it to.
 
 1. Check the plug on the small box up under the dash, left side.
 2. Plug good? The box is bad.

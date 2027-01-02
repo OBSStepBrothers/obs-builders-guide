@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/horn-not-working/
 Publisher: OBS Step Brothers
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 # The horn doesn't work
 
@@ -40,9 +40,9 @@ Where: Fuse block, left end of the dash.
 
 What to do: Key on. Test both tabs on the fuse.
 
-Good looks like: It lights on both.
+Answer this: Does the test light come on at both tabs?
 
-If not: The fuse is blown.
+If no: The fuse is blown.
 
 1. Put in a new one, the same size and never bigger.
 2. This fuse also runs the park lights.
@@ -53,11 +53,11 @@ Where: The plug on the horn.
 
 What to do: Have somebody push the button. Check dark green.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
 It's the horn or its ground. Power gets there. Clean where the horn bolts on, since that's its ground. Still quiet? Replace the horn.
 
-If not: Power isn't leaving the relay. Keep going.
+If no: Power isn't leaving the relay. Keep going.
 
 ### The relay Black wire
 
@@ -65,9 +65,9 @@ Where: Horn relay, under the dash on the left.
 
 What to do: Pull it. Run a jumper from its orange socket to its dark green socket.
 
-Good looks like: The horn blows.
+Answer this: Does the horn blow?
 
-If not: Dark green is broken.
+If no: Dark green is broken.
 
 1. Follow it from the relay to the front.
 
@@ -77,9 +77,9 @@ Where: Relay socket, black wire.
 
 What to do: Clip the test light to battery positive. Touch black while somebody pushes the button.
 
-Good looks like: It lights, so the relay is bad. Replace it.
+Answer this: Does the test light come on when the button is pushed?
 
-If not: The button isn't grounding it.
+If no: The button isn't grounding it.
 
 1. Opening the column on a 95 or newer? There's an air bag in the wheel, so unhook the battery and wait ten minutes first.
 2. Check the turn signal switch plug at the bottom of the column. The horn wire goes through it.

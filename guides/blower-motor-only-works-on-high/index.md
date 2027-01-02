@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/blower-motor-only-works-on-high/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The blower only works on some speeds
 
@@ -38,9 +38,9 @@ Where: On the blower box, under the dash on the passenger side.
 
 What to do: Unplug it and look for brown or melted plastic.
 
-Good looks like: It looks clean.
+Answer this: Is the plug brown or melted?
 
-If not: The plug is burnt.
+If yes: The plug is burnt.
 
 1. Splice on a new plug, one wire at a time.
 2. Replace the resistor with it.
@@ -52,9 +52,9 @@ Where: Same plug.
 
 What to do: Key on, fan on a low speed, check yellow.
 
-Good looks like: It lights, so the resistor is bad. Replace it.
+Answer this: Does the test light come on?
 
-If not: Power isn't getting to the resistor.
+If no: Power isn't getting to the resistor.
 
 1. With A/C, check the low blower relay.
 2. Without A/C, check the fan switch.
@@ -65,9 +65,9 @@ Where: The relay with a purple wire going to the fan.
 
 What to do: Fan on high, check purple.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: The relay isn't kicking in.
+If no: The relay isn't kicking in.
 
 1. Swap in a new relay.
 2. No A/C? Your truck uses the fan switch instead. Check its orange wire.
@@ -78,9 +78,9 @@ Where: Fuse block, left end of the dash.
 
 What to do: Key on. Test both tabs on both fuses.
 
-Good looks like: They all light.
+Answer this: Does the test light come on at all four tabs?
 
-If not: A fuse is blown.
+If no: A fuse is blown.
 
 1. Put in a new 25 amp, never bigger.
 2. Blows again? The fan motor is dragging.
@@ -91,9 +91,9 @@ Where: The plug on the fan motor.
 
 What to do: Clip the test light to battery positive and touch black.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. Follow it up under the dash and clean it.
 
@@ -103,9 +103,9 @@ Where: Fan motor, unplugged.
 
 What to do: Run a fused jumper from the battery to the motor, plus a ground. Keep your fingers clear.
 
-Good looks like: It spins strong, so look at the relays or switch that feed it.
+Answer this: Does the motor spin strong?
 
-If not: It's the motor.
+If no: It's the motor.
 
 1. Replace it, and look at the resistor's plug for heat while you're there.
 

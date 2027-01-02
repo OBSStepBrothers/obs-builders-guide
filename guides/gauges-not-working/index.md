@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/gauges-not-working/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The gauges are dead or wrong
 
@@ -38,9 +38,9 @@ Where: Fuse block, left end of the dash.
 
 What to do: Key on. Test both tabs.
 
-Good looks like: It lights on both.
+Answer this: Does the test light come on at both tabs?
 
-If not: The fuse is blown.
+If no: The fuse is blown.
 
 1. Put in a new 20 amp.
 2. Blows again? Follow pink with black and look for a rub.
@@ -51,9 +51,9 @@ Where: Under the dash near the diagnostic plug.
 
 What to do: Clip the test light to battery positive and touch the ground bolt.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the dash ground.
+If no: It's the dash ground.
 
 1. Clean it to bare metal and tighten it. One bad ground here makes every gauge act crazy.
 
@@ -63,9 +63,9 @@ Where: The plug behind the gauges.
 
 What to do: Key on, check pink with black.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: The wire to the cluster is broken.
+If no: The wire to the cluster is broken.
 
 1. Follow it from the fuse block up to the dash.
 
@@ -75,9 +75,9 @@ Where: At that gauge's sender.
 
 What to do: Key on, engine off. Unplug the sender and touch its wire to clean metal for a second.
 
-Good looks like: The needle swings. The gauge and the wire both work.
+Answer this: Does the needle on the gauge swing?
 
-If not: The wire or the gauge is bad.
+If no: The wire or the gauge is bad.
 
 1. Do the same test on that wire at the cluster plug.
 2. Needle swings there? The wire is broken in between.

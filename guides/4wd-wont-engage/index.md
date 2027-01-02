@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/4wd-wont-engage/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # 4WD won't engage on a K1500
 
@@ -34,9 +34,9 @@ Where: Fuse block, left end of the dash.
 
 What to do: Key on. Test both tabs.
 
-Good looks like: It lights on both.
+Answer this: Does the test light come on at both tabs?
 
-If not: The fuse is blown.
+If no: The fuse is blown.
 
 1. Put in a new 25 amp.
 2. Blows again? Look for a rubbed wire down by the front axle.
@@ -47,9 +47,9 @@ Where: Driver's side, top of the transfer case.
 
 What to do: Key on, check brown.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: Brown is broken.
+If no: Brown is broken.
 
 1. Follow it up toward the dash.
 
@@ -59,9 +59,9 @@ Where: Same switch.
 
 What to do: Lever in 4WD, check light blue.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: It's the transfer case switch.
+If no: It's the transfer case switch.
 
 1. Make sure the lever is going all the way in.
 2. Then replace the switch. It just screws out.
@@ -72,9 +72,9 @@ Where: The actuator on the passenger side of the front axle.
 
 What to do: Lever in 4WD, check light blue at its plug.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: Light blue is broken under the truck.
+If no: Light blue is broken under the truck.
 
 1. Look where it runs along the frame.
 
@@ -84,9 +84,9 @@ Where: Same plug.
 
 What to do: Clip the test light to battery positive and touch black.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. Clean or replace it.
 
@@ -96,9 +96,9 @@ Where: The switch on the front axle.
 
 What to do: Axle locked in, check purple.
 
-Good looks like: It lights, so the dash bulb is out.
+Answer this: Does the test light come on?
 
-If not: It's the axle switch.
+If no: It's the axle switch.
 
 1. Replace the switch on the axle.
 

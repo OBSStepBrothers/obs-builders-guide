@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/dome-light-problems/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The dome light stays on, or never comes on
 
@@ -32,7 +32,9 @@ Where: By the headlight switch.
 
 What to do: Roll it all the way down.
 
-If not: The wheel was turned all the way up.
+Answer this: Did the light go out?
+
+If yes: The wheel was turned all the way up.
 
 1. That's the dome light switch. You're done.
 
@@ -42,7 +44,9 @@ Where: In the door jamb.
 
 What to do: Pull the switch and unplug it.
 
-If not: It's the driver's door switch.
+Answer this: Did the light go out?
+
+If yes: It's the driver's door switch.
 
 1. Put in a new switch.
 
@@ -52,7 +56,9 @@ Where: In the other door jamb.
 
 What to do: Pull it and unplug it.
 
-If not: It's the passenger's door switch.
+Answer this: Did the light go out?
+
+If yes: It's the passenger's door switch.
 
 1. Put in a new switch.
 
@@ -62,9 +68,9 @@ Where: Fuse block, left end of the dash.
 
 What to do: Test both tabs on the fuse.
 
-Good looks like: It lights on both.
+Answer this: Does the test light come on at both tabs?
 
-If not: The fuse is blown.
+If no: The fuse is blown.
 
 1. Put in a new 20 amp.
 2. Blows again? Look in the cigarette lighter for a coin. They share this fuse.
@@ -75,9 +81,9 @@ Where: Pull the dome light's lens and bulb.
 
 What to do: Touch the test light to the orange side.
 
-Good looks like: It's always hot.
+Answer this: Does the test light come on, even with the key off?
 
-If not: Orange is broken.
+If no: Orange is broken.
 
 1. Follow it up the windshield pillar.
 
@@ -87,9 +93,9 @@ Where: Same spot.
 
 What to do: Clip the test light to battery positive, touch white and open a door.
 
-Good looks like: It lights with the door open.
+Answer this: Does the test light come on with the door open?
 
-If not: The door switch isn't grounding.
+If no: The door switch isn't grounding.
 
 1. Clean the switch and where it screws into the body.
 2. Still nothing? Replace it.

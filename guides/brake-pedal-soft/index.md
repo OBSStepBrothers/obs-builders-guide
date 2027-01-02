@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/brake-pedal-soft/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The brake pedal sinks or feels soft
 
@@ -42,9 +42,9 @@ Where: Every wheel, every line and under the master cylinder.
 
 What to do: Look for wet spots. Pull back the carpet by the pedal too.
 
-Good looks like: It's all dry.
+Answer this: Do you see any wet spots?
 
-If not: It's leaking.
+If yes: It's leaking.
 
 1. Fix the leak and bleed it. Rusty lines along the frame are common.
 
@@ -54,9 +54,9 @@ Where: Driver's side firewall.
 
 What to do: Unhook the lines and plug both holes with the right fittings. Push the pedal.
 
-Good looks like: It's hard as a rock.
+Answer this: Is the pedal hard as a rock?
 
-If not: It's the master cylinder.
+If no: It's the master cylinder.
 
 1. Bleed the new one on the bench first. Skip that and you'll chase air for a week.
 
@@ -66,9 +66,9 @@ Where: Under the master cylinder, 88 to 94.
 
 What to do: Clamp the rubber hose at the rear axle with a hose clamp tool. Push the pedal.
 
-Good looks like: It still sinks.
+Answer this: Does the pedal hold now?
 
-If not: The fluid is going to the rear.
+If yes: The fluid is going to the rear.
 
 1. If the shoes are adjusted and nothing leaks, the valve is letting fluid by inside. It acts just like a bad master cylinder.
 
@@ -78,9 +78,9 @@ Where: Inside the rear drums.
 
 What to do: Pull both drums. Make sure nothing fell off, then turn the star wheels until the drum just drags.
 
-Good looks like: They were already snug.
+Answer this: Did the pedal come up?
 
-If not: The rear shoes were loose.
+If yes: The rear shoes were loose.
 
 1. Clean and grease the star wheel so it can turn. A few firm stops while backing up help keep them adjusted.
 2. Check the bar between the shoes. One owner's had fallen out, and that was his whole problem.
@@ -91,9 +91,9 @@ Where: Each wheel: right rear, left rear, right front, left front.
 
 What to do: Bleed it until no bubbles come out.
 
-Good looks like: No bubbles, and the pedal is the same.
+Answer this: Did the pedal firm up?
 
-If not: It was air.
+If yes: It was air.
 
 1. 95 and newer have four wheel ABS. Air in that box takes a scanner to get out.
 

@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/losing-coolant/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # It keeps losing coolant
 
@@ -28,9 +28,9 @@ Where: The dipstick and the fill cap.
 
 What to do: Look for tan milky goo.
 
-Good looks like: It's clean oil.
+Answer this: Do you see tan, milky goo in the oil?
 
-If not: Coolant is in the oil.
+If yes: Coolant is in the oil.
 
 1. Park it. It's most likely the intake gaskets. Change them, then change the oil and filter twice.
 
@@ -40,9 +40,9 @@ Where: Front and back corners, where the intake meets the block. Use a flashligh
 
 What to do: Look for wet spots or crusty stains.
 
-Good looks like: It's dry.
+Answer this: Do you see wet spots or crusty stains?
 
-If not: It's the intake gaskets.
+If yes: It's the intake gaskets.
 
 1. Use the updated metal frame gaskets, not plastic ones.
 2. Tighten in three rounds: 27 inch pounds, 106 inch pounds, then 11 foot pounds. The first two are INCH pounds. Too tight cracks things.
@@ -54,9 +54,9 @@ Where: The front of the engine.
 
 What to do: Look for a drip under the pump shaft.
 
-Good looks like: It's dry.
+Answer this: Do you see a drip under the pump?
 
-If not: It's the water pump.
+If yes: It's the water pump.
 
 1. Replace it.
 
@@ -66,9 +66,9 @@ Where: The passenger side floor.
 
 What to do: Feel the carpet. Smell for something sweet.
 
-Good looks like: It's dry.
+Answer this: Is the carpet wet, or do you smell something sweet?
 
-If not: It's the heater core.
+If yes: It's the heater core.
 
 1. You can loop the two heater hoses together to get home.
 

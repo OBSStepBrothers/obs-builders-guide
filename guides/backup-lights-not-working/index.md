@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/backup-lights-not-working/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The backup lights don't work
 
@@ -32,9 +32,9 @@ Where: Fuse block, left end of the dash.
 
 What to do: Key on. Test both tabs on the fuse.
 
-Good looks like: It lights on both.
+Answer this: Does the test light come on at both tabs?
 
-If not: The fuse is blown.
+If no: The fuse is blown.
 
 1. Put in a new one, the same size and never bigger.
 2. If your blinkers work, this fuse is good.
@@ -45,11 +45,11 @@ Where: The plug behind the taillight.
 
 What to do: Key on, engine off, parking brake set, in reverse. Check light green.
 
-Good looks like: It lights, so it's the bulb or socket.
+Answer this: Does the test light come on?
 
 It's the bulb, the socket or the ground. Power gets there. Put in a new bulb and clean the black ground wire.
 
-If not: Power isn't getting back there. Keep going.
+If no: Power isn't getting back there. Keep going.
 
 ### Power at the switch Dark blue wire
 
@@ -57,9 +57,9 @@ Where: On the column with an automatic, on the transmission with a manual.
 
 What to do: Key on, check dark blue.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: Dark blue is broken.
+If no: Dark blue is broken.
 
 1. Follow it back to the fuse block.
 
@@ -69,9 +69,9 @@ Where: Same switch.
 
 What to do: In reverse, check light green.
 
-Good looks like: It lights, so the wire to the back is broken.
+Answer this: Does the test light come on?
 
-If not: It's the switch.
+If no: It's the switch.
 
 1. On an automatic, it may just need to be moved a little on the column.
 2. Still nothing? Replace it.

@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/rear-defogger-not-working/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The rear defogger doesn't clear
 
@@ -30,9 +30,9 @@ Where: Behind the defogger switch.
 
 What to do: Check orange.
 
-Good looks like: It's always hot.
+Answer this: Does the test light come on, even with the key off?
 
-If not: No power.
+If no: No power.
 
 1. Check the ACC/BATT breaker.
 
@@ -42,9 +42,9 @@ Where: The tab on the side of the back window.
 
 What to do: Key on, defogger on. Check purple.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: The timer isn't sending it.
+If no: The timer isn't sending it.
 
 1. Check the GAGES fuse. The timer needs it.
 2. Fuse good? It's the switch and timer.
@@ -55,9 +55,9 @@ Where: The other side of the glass. It bolts down below the window on the passen
 
 What to do: Clip the test light to battery positive and touch black.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. Follow black to where it bolts down and clean it to bare metal.
 

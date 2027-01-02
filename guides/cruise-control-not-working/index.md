@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/cruise-control-not-working/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The cruise control quit
 
@@ -40,9 +40,9 @@ Where: Behind the truck.
 
 What to do: Push the pedal and let go.
 
-Good looks like: They come on and go off.
+Answer this: Do the brake lights come on, then go off when you let go?
 
-If not: Fix the brake lights first.
+If no: Fix the brake lights first.
 
 1. Go to [No brake lights](https://app.obsstepbrothers.com/guides/no-brake-lights/). If they're stuck on, cruise thinks you're braking.
 
@@ -52,9 +52,9 @@ Where: The dash.
 
 What to do: Drive it.
 
-Good looks like: It reads steady.
+Answer this: Does the speedometer read steady?
 
-If not: Cruise can't tell how fast you're going.
+If no: Cruise can't tell how fast you're going.
 
 1. Go to [Speedometer is dead or jumping](https://app.obsstepbrothers.com/guides/speedometer-not-working/).
 
@@ -64,9 +64,9 @@ Where: Fuse block, left end of the dash.
 
 What to do: Key on. Test both tabs on the fuse.
 
-Good looks like: It lights on both.
+Answer this: Does the test light come on at both tabs?
 
-If not: The fuse is blown.
+If no: The fuse is blown.
 
 1. Put in a new one, the same size and never bigger.
 2. If it blows again, look for a wire rubbing on metal.
@@ -77,9 +77,9 @@ Where: The cruise module under the hood, pin D.
 
 What to do: Key on, cruise switched on, foot off the brake.
 
-Good looks like: It lights, and goes out when you touch the brake.
+Answer this: Is the test light on, and does it go out when you touch the brake?
 
-If not: The release circuit is open.
+If no: The release circuit is open.
 
 1. Check the switch at the top of the brake pedal. Gray goes in and has to come out.
 2. On a manual, check the clutch pedal switch too.
@@ -90,9 +90,9 @@ Where: Same module, pin C.
 
 What to do: Cruise on. Push set.
 
-Good looks like: It lights while you hold it.
+Answer this: Does the test light come on while you hold the button?
 
-If not: It's the stalk.
+If no: It's the stalk.
 
 1. The wires inside the turn signal stalk break from bending. Replace the stalk.
 
@@ -102,9 +102,9 @@ Where: Same module, black with white.
 
 What to do: Clip the test light to battery positive and touch black.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. Follow black to where it bolts down and clean it to bare metal.
 

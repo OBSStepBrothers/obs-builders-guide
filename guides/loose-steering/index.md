@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/loose-steering/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # Loose steering or wandering
 
@@ -32,9 +32,9 @@ Where: Between the firewall and the steering box.
 
 What to do: Rock the wheel. Watch both ends of the shaft.
 
-Good looks like: Both ends move together.
+Answer this: Do both ends of the shaft move together?
 
-If not: It's the steering shaft.
+If no: It's the steering shaft.
 
 1. Replace the rag joint or the whole lower shaft. This gets missed all the time.
 2. Want it gone for good? See Steering shaft, get rid of the rag joint, in Swaps.
@@ -45,9 +45,9 @@ Where: Pitman is on the steering box. The idler is on the other frame rail.
 
 What to do: Same thing. Watch for the idler moving up and down.
 
-Good looks like: They only swing side to side.
+Answer this: Does either arm move up and down?
 
-If not: It's the pitman or idler arm.
+If yes: It's the pitman or idler arm.
 
 1. Replace both arms and get it aligned.
 
@@ -57,9 +57,9 @@ Where: At each front wheel and in the middle.
 
 What to do: Wheels on the ground, rock the wheel and put your hand on each joint.
 
-Good looks like: No clunk, no play.
+Answer this: Do you feel a clunk or any play?
 
-If not: It's a tie rod end.
+If yes: It's a tie rod end.
 
 1. Replace it. Count the turns coming off so it drives straight to the alignment shop.
 
@@ -69,9 +69,9 @@ Where: Front wheels off the ground.
 
 What to do: Grab the tire top and bottom and rock it. Then side to side.
 
-Good looks like: It's tight.
+Answer this: Does the tire move or feel loose?
 
-If not: It's a ball joint or bearing.
+If yes: It's a ball joint or bearing.
 
 1. Look to see which one moves. A loose ball joint can let the wheel fold under. Don't put it off.
 
@@ -81,9 +81,9 @@ Where: Driver's side frame.
 
 What to do: Rock the wheel and watch the shaft go in and the pitman arm come out.
 
-Good looks like: The arm moves as soon as the shaft does.
+Answer this: Does the arm move as soon as the shaft does?
 
-If not: The box has play.
+If no: The box has play.
 
 1. A quarter turn on the adjuster at most. Too tight and it won't come back to center, and it'll wear out fast.
 2. If that doesn't fix it, replace the box.

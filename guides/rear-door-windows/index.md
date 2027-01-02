@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/rear-door-windows/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The rear door windows quit
 
@@ -30,9 +30,9 @@ Where: The rubber boot on that rear door.
 
 What to do: Pull it back and tug each wire.
 
-Good looks like: They're all solid.
+Answer this: Are all the wires solid?
 
-If not: A wire is broken in the hinge.
+If no: A wire is broken in the hinge.
 
 1. Splice in new wire with some slack.
 
@@ -42,9 +42,9 @@ Where: The switch in the rear door.
 
 What to do: Key on, check pink.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: Power isn't getting there.
+If no: Power isn't getting there.
 
 1. See if the window lockout on the driver's door is on.
 2. Then go back to the hinge.
@@ -55,9 +55,9 @@ Where: The rear window motor.
 
 What to do: Check dark blue one way and brown the other.
 
-Good looks like: One lights each way.
+Answer this: Does one wire light each way?
 
-If not: It's the switch.
+If no: It's the switch.
 
 1. Replace the rear switch.
 

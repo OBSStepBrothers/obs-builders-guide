@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/96-98-vortec-cranks-wont-start/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # A 96 to 98 Vortec cranks but won't start
 
@@ -40,9 +40,9 @@ Where: On the dash. Mostly 98s.
 
 What to do: Try to start it and watch the light.
 
-Good looks like: It's off, or your truck doesn't have one.
+Answer this: Is the security light on or flashing?
 
-If not: The theft system shut off the fuel.
+If yes: The theft system shut off the fuel.
 
 1. Turn the key on and leave it there about 10 minutes, until the security light goes out.
 2. Turn it off for 10 seconds, then try it. You may have to do the whole thing three times.
@@ -54,9 +54,9 @@ Where: The test port at the back of the engine.
 
 What to do: Put a gauge on it. Key on, engine off.
 
-Good looks like: 60 to 66 psi, and it holds.
+Answer this: Does the gauge read 60 to 66 psi and hold there?
 
-If not: Not enough fuel pressure.
+If no: Not enough fuel pressure.
 
 1. Change the filter. Check the pump fuse and swap the pump relay with one like it.
 2. Knock on the bottom of the tank while somebody cranks it. If it fires up, the pump is done.
@@ -68,9 +68,9 @@ Where: The module next to the coil.
 
 What to do: Unplug it. Key on, check pink.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: The module has no power.
+If no: The module has no power.
 
 1. Check the ignition fuse, then follow pink back.
 
@@ -80,9 +80,9 @@ Where: Same plug.
 
 What to do: Clip the test light to battery positive and touch black with white.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: The module has no ground.
+If no: The module has no ground.
 
 1. Clean the ground bolts on the engine.
 
@@ -92,9 +92,9 @@ Where: Same plug.
 
 What to do: This one takes a scanner or an LED test light. Watch white, or watch RPM on the scanner, while somebody cranks it.
 
-Good looks like: It flickers, or the scanner shows RPM.
+Answer this: Does the light flicker, or does the scanner show RPM?
 
-If not: The computer isn't asking for spark.
+If no: The computer isn't asking for spark.
 
 1. Most likely the crank sensor, at the bottom front of the engine. Check its plug for oil and broken wires first.
 
@@ -104,9 +104,9 @@ Where: 88 to 95: under the distributor cap and rotor. Two small screws and two p
 
 What to do: Get the truck acting up, then swap in a module you know is good. A parts store can test yours too. Have them run the test several times, since a bad one can pass cold and fail hot.
 
-Good looks like: It runs the same.
+Answer this: Does it start with the good module?
 
-If not: It was the ignition control module.
+If yes: It was the ignition control module.
 
 1. Wipe the mounting spot clean and put a thin coat of heat sink paste on the back of the new one. Without it the module cooks and you'll do this again.
 2. Change or test the coil too. A weak coil is the usual reason a new module dies.

@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/roof-marker-lights/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The roof marker lights don't work
 
@@ -32,9 +32,9 @@ Where: Behind the truck.
 
 What to do: Park lights on.
 
-Good looks like: They're lit.
+Answer this: Are the taillights lit?
 
-If not: The park light circuit is dead.
+If no: The park light circuit is dead.
 
 1. Check the PARK LP fuse, then the headlight switch.
 
@@ -44,9 +44,9 @@ Where: Under a marker's lens.
 
 What to do: Park lights on, check white.
 
-Good looks like: It lights.
+Answer this: Does the test light come on?
 
-If not: White is broken.
+If no: White is broken.
 
 1. Check it at the block under the dash on the left, then up the windshield pillar.
 
@@ -56,9 +56,9 @@ Where: Same light.
 
 What to do: Clip the test light to battery positive and touch black.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. Follow black to where it bolts down and clean it to bare metal.
 

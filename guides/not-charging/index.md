@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/not-charging/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The alternator isn't charging
 
@@ -40,7 +40,7 @@ Where: Right at the battery.
 
 What to do: Set the meter to DC volts. Red to positive, black to negative, engine running.
 
-Good looks like: 13.5 to 14.5 volts.
+Answer this: Does the meter read 13.5 volts or more?
 
 It's charging fine. The alternator is doing its job. If the dash says different, the gauge or its wiring is off. Go to [Gauges are dead or wrong](https://app.obsstepbrothers.com/guides/gauges-not-working/).
 
@@ -50,9 +50,9 @@ Where: The dash.
 
 What to do: Key on, engine off. Look for the battery light.
 
-Good looks like: It's lit.
+Answer this: Is the battery light on?
 
-If not: The wake-up signal stops at the dash.
+If no: The wake-up signal stops at the dash.
 
 1. Check the GAGES fuse, 20 amp.
 2. Pull the cluster and replace the battery light bulb.
@@ -64,9 +64,9 @@ Where: The small plug on the alternator.
 
 What to do: Unplug it. Key on, engine off. Put the meter on brown.
 
-Good looks like: You see voltage, a little less than the battery.
+Answer this: Does the meter show voltage, a little less than the battery?
 
-If not: Brown is broken between the dash and the alternator.
+If no: Brown is broken between the dash and the alternator.
 
 1. Look where the harness crosses the engine and gets hot.
 2. Wiggle it while you watch the meter. A wire can be broken inside good insulation.
@@ -78,9 +78,9 @@ Where: The stud on the back of the alternator.
 
 What to do: Put the meter on the stud with the engine off.
 
-Good looks like: It reads the same as the battery.
+Answer this: Does it read the same as the battery?
 
-If not: The path to the battery is open.
+If no: The path to the battery is open.
 
 1. Two blue fusible links sit between the alternator and the battery. One is burnt.
 2. Find out why before you replace it.
@@ -91,9 +91,9 @@ Where: The alternator's case.
 
 What to do: Engine running. Red lead on battery negative, black lead on the alternator case.
 
-Good looks like: Less than 0.2 volts.
+Answer this: Does the meter read less than 0.2 volts?
 
-If not: The ground is weak.
+If no: The ground is weak.
 
 1. Clean the alternator's mount and the engine ground cable.
 

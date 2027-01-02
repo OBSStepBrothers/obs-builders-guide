@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/blinkers-dont-work/
 Publisher: OBS Step Brothers
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 # The blinkers don't work right
 
@@ -46,9 +46,9 @@ Where: Front and rear on the bad side.
 
 What to do: Pull them and look at the filament. Check the socket too.
 
-Good looks like: Both look good and the sockets are clean.
+Answer this: Are the bulbs good and the sockets clean?
 
-If not: It's a bulb or a socket.
+If no: It's a bulb or a socket.
 
 1. Put in a new bulb.
 2. Clean green sockets, or replace them if they're melted.
@@ -59,9 +59,9 @@ Where: The plug behind the taillight.
 
 What to do: Blinker on. Check yellow on the left side or dark green on the right.
 
-Good looks like: The test light flashes.
+Answer this: Does the test light flash?
 
-If not: Power isn't getting back there.
+If no: Power isn't getting back there.
 
 1. Opening the column on a 95 or newer? There's an air bag in the wheel, so unhook the battery and wait ten minutes first.
 2. Look under the bed for trailer wiring spliced in. That's where these break.
@@ -73,9 +73,9 @@ Where: Same plug.
 
 What to do: Clip the test light to battery positive and touch black.
 
-Good looks like: It lights bright.
+Answer this: Does the test light come on bright?
 
-If not: It's the ground.
+If no: It's the ground.
 
 1. Clean it to bare metal where it bolts down.
 
@@ -85,9 +85,9 @@ Where: The plug behind the front blinker.
 
 What to do: Blinker on, check light blue on the left or dark blue on the right.
 
-Good looks like: The test light flashes.
+Answer this: Does the test light flash?
 
-If not: The front wire is broken.
+If no: The front wire is broken.
 
 1. Follow it back along the fender. Look near the battery and headlight.
 
@@ -97,9 +97,9 @@ Where: Fuse block, left end of the dash.
 
 What to do: Key on. Test both tabs on the fuse.
 
-Good looks like: It lights on both.
+Answer this: Does the test light come on at both tabs?
 
-If not: The fuse is blown.
+If no: The fuse is blown.
 
 1. Put in a new 15 amp. If your backup lights died too, that fits, since they share it.
 
@@ -109,9 +109,9 @@ Where: Under the dash on the driver's side.
 
 What to do: Key on, blinker on. Check purple at the flasher.
 
-Good looks like: The light flashes.
+Answer this: Does the test light flash?
 
-If not: It's the flasher.
+If no: It's the flasher.
 
 1. Plug in a new one. It's cheap and takes a minute.
 

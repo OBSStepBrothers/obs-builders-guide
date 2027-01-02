@@ -1,6 +1,6 @@
 Source: https://app.obsstepbrothers.com/guides/4l60e-4l80e-shift-problems/
 Publisher: OBS Step Brothers
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 # The 4L60-E or 4L80-E won't shift right
 
@@ -40,9 +40,9 @@ Where: Fuse block, left end of the dash.
 
 What to do: Key on. Test both tabs on the fuse.
 
-Good looks like: It lights on both.
+Answer this: Does the test light come on at both tabs?
 
-If not: The fuse is blown.
+If no: The fuse is blown.
 
 1. Put in a new one, the same size and never bigger.
 2. Blows again? Look where the harness runs over the transmission, near the exhaust.
@@ -53,9 +53,9 @@ Where: The round plug on the side of the transmission.
 
 What to do: Unplug it. Look for fluid and bent pins. Key on, check pink.
 
-Good looks like: It's dry and pink lights up.
+Answer this: Is the plug dry, and does the test light come on at pink?
 
-If not: It's the plug or the power wire.
+If no: It's the plug or the power wire.
 
 1. Clean out any fluid. If fluid keeps coming back, the plug in the case is leaking.
 2. No power? Pink is broken between the fuse and here.
@@ -66,9 +66,9 @@ Where: Transmission side of the plug.
 
 What to do: Set the meter to ohms. Go from pin E to A, then E to B. On a 4L80-E, go from C to A, then C to B.
 
-Good looks like: About 20 to 30 ohms on each.
+Answer this: Does each one read about 20 to 30 ohms?
 
-If not: A shift valve is bad.
+If no: A shift valve is bad.
 
 1. The pan has to come off to change it. Do the filter while you're in there.
 
@@ -78,9 +78,9 @@ Where: The dash.
 
 What to do: Drive it and watch the speedometer.
 
-Good looks like: It reads steady.
+Answer this: Does the speedometer read steady?
 
-If not: The computer can't tell how fast you're going.
+If no: The computer can't tell how fast you're going.
 
 1. Go to [Speedometer is dead or jumping](https://app.obsstepbrothers.com/guides/speedometer-not-working/).
 
@@ -90,9 +90,9 @@ Where: On the throttle body.
 
 What to do: Key on, meter on dark blue. Open the throttle slowly by hand.
 
-Good looks like: It climbs smoothly from about half a volt to over 4.
+Answer this: Does it climb smoothly from about half a volt to over 4?
 
-If not: It's the throttle sensor.
+If no: It's the throttle sensor.
 
 1. Replace it. The computer uses it to decide when to shift and how hard.
 
@@ -102,9 +102,9 @@ Where: The switch at the top of the brake pedal.
 
 What to do: Key on, foot off the brake. Check purple, then step on it.
 
-Good looks like: It's lit with your foot off and goes out when you brake.
+Answer this: Is the test light on with your foot off, and does it go out when you brake?
 
-If not: It's the brake switch.
+If no: It's the brake switch.
 
 1. The computer thinks you're braking, so it won't lock the converter. Adjust or replace the switch.
 
@@ -114,9 +114,9 @@ Where: Transmission side of the plug.
 
 What to do: Meter on ohms. Go from pin E to T. On a 4L80-E, go from C to J.
 
-Good looks like: You get a reading, not OL.
+Answer this: Do you get a number on the meter, not OL?
 
-If not: The lockup valve is bad.
+If no: The lockup valve is bad.
 
 1. It's inside the pan.
 
