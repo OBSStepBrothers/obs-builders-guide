@@ -872,7 +872,7 @@ const nm=k=>{if(SHORT[k]&&k!=="wiring-truck"&&k!=="sb")return SHORT[k];if(k==="s
  if(/^parts/.test(k)){const z=PZ.find(x=>"parts-"+x[0]===k.split(".")[0]);return z?z[1]+" parts":"Find a part"}
  let h=null;try{h=document.querySelector(`#v-${CSS.escape(k)} h1`)}catch{}if(!h)return k;h=h.cloneNode(true);h.querySelectorAll("a,button,svg").forEach(x=>x.remove());return h.textContent.replace(/\s+/g," ").trim()||k}; /* a page title can hold buttons, like Settings. Read only the title */
 const cur=()=>sheet||location.hash.slice(1)||"home";
-const favable=k=>!["home","cards","crew","tools","area","lists",""].includes(k)&&!/^(lists-|map|cards-|control|signin|privacy|acct-|take=|install$|badges$|show=|showpage=|stop=|award=)/.test(k);
+const favable=k=>!["home","cards","crew","tools","area","lists",""].includes(k)&&!/^(lists-|me=|my-code|crew-scan|map|cards-|control|signin|privacy|acct-|take=|install$|badges$|show=|showpage=|stop=|award=)/.test(k);
 const DEF=[];/* nobody starts with favorites they never picked */
 const favs=()=>J("obsfav",DEF).map(f=>f[0]==="codes"?[f[0],"Glove box & VIN",...f.slice(2)]:f[0]==="garage"||f[1]===f[0]&&SHORT[f[0]]?[f[0],SHORT[f[0]],...f.slice(2)]:f),isFav=k=>favs().some(f=>f[0]===k);
 const goK=k=>{if(STAND.includes(k))openTool(k);else if(location.hash.slice(1)===k)route(true);else location.hash=k};
